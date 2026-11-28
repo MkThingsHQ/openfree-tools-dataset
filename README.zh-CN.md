@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**468 个项目 · 83 个二级分类 · 每日同步**
+**473 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -160,6 +160,7 @@
 | [Open Duet](https://openfree.tools/zh/open-duet) | 可自托管的 AI 同事，带记忆与审批 | 6.0K | Apache-2.0 | [官网](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
 | [claude-desktop-debian](https://openfree.tools/zh/claude-desktop-debian) | 面向 Linux 的非官方 Claude Desktop 打包 | 5.5K | Apache-2.0 | [官网](https://github.com/aaddrick/claude-desktop-debian) · [GitHub](https://github.com/aaddrick/claude-desktop-debian) |
 | [CrossDesk](https://openfree.tools/zh/crossdesk) | 免费、轻量的开源跨平台远程桌面软件 | 4.5K | GPL-3.0 | [官网](https://www.crossdesk.cn/) · [GitHub](https://github.com/kunkundi/crossdesk) |
+| [Nod](https://openfree.tools/zh/nod) | 开源个人代理，行动前先征询 | 4.3K | Apache-2.0 | [官网](https://osp.fyi/nod) · [GitHub](https://github.com/n8n-io/nod) |
 | [EAC-Desktop](https://openfree.tools/zh/eac-desktop) | 基于 DeepSeek Harness 的开源桌面工作台 | 3.1K | MIT | [官网](https://osp.fyi/eac-desktop) · [GitHub](https://github.com/Ebony-Vinyl/EAC-Desktop) |
 | [Lastbook](https://openfree.tools/zh/lastbook) | 离线知识、AI、地图与视频 | 2.8K | MIT | [官网](https://github.com/Immortal-Protocols/lastbook) · [GitHub](https://github.com/Immortal-Protocols/lastbook) |
 | [Yuvomi](https://openfree.tools/zh/yuvomi) | 自托管家庭规划工具 | 2.4K | MIT | [官网](https://osp.fyi/yuvomi) · [GitHub](https://github.com/ulsklyc/yuvomi) |
@@ -230,10 +231,12 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [CleanYourTV](https://openfree.tools/zh/cleanyourtv) | 让电视告别广告。 | 12.8K | Other | [官网](https://cleanyour.tv/) · [GitHub](https://github.com/Gathin23/cleanyourtv) |
+| [DiscordChatExporter](https://openfree.tools/zh/discordchatexporter) | 将 Discord 频道历史导出为文件 | 12.5K | MIT | [官网](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
 | [Nginx UI](https://openfree.tools/zh/nginx-ui) | 用于管理 Nginx 的 Web 控制面板 | 11.9K | AGPL-3.0 | [官网](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
 | [Homer](https://openfree.tools/zh/homer) | 面向服务器的简洁静态首页 | 11.7K | Apache-2.0 | [官网](https://osp.fyi/homer) · [GitHub](https://github.com/homer-dashboard/homer) |
 | [Windhawk](https://openfree.tools/zh/windhawk) | Windows 程序的自定义应用市场 | 10.0K | GPL-3.0 | [官网](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) |
 | [Floccus](https://openfree.tools/zh/floccus) | 在浏览器和设备间私密同步书签 | 8.7K | MPL-2.0 | [官网](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
+| [Zen](https://openfree.tools/zh/zen) | 系统级广告拦截与隐私防护 | 4.5K | MIT | [官网](https://osp.fyi/zen-desktop) · [GitHub](https://github.com/irbis-sh/zen-desktop) |
 | [Search](https://openfree.tools/zh/search) | 小巧安静的 macOS WebKit 浏览器 | 4.2K | MIT | [官网](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
 | [xnulinux](https://openfree.tools/zh/xnulinux) | 在 arm64 Linux 上无需虚拟机管理程序运行 macOS 桌面 | 3.4K | Other | [官网](https://osp.fyi/xnulinux) · [GitHub](https://github.com/AFK-surf/xnulinux) |
 | [PhoneBox](https://openfree.tools/zh/phonebox) | 把旧安卓手机变成电脑桌面面板与触控台 | 3.2K | MIT | [官网](https://ersinkoc.github.io/phonebox/) · [GitHub](https://github.com/ersinkoc/phonebox) |
@@ -406,6 +409,7 @@
 | [magpie](https://openfree.tools/zh/magpie) | 所有 agent 的模型，集中一处 | 3.9K | MIT | [官网](https://usemagpie.ai/) · [GitHub](https://github.com/yetone/magpie) |
 | [Cindy](https://openfree.tools/zh/cindy) | 开源、开箱即用的 AI Agent，想到就能做到 | 3.7K | Apache-2.0 | [官网](https://github.com/makecindy/cindy) · [GitHub](https://github.com/makecindy/cindy) |
 | [Plannotator](https://openfree.tools/zh/plannotator-2) | 为你的智能体提供计划与代码审查。 | 3.6K | MIT | [官网](https://plannotator.ai/) · [GitHub](https://github.com/plannotator/effective-html) |
+| [OpenGame](https://openfree.tools/zh/opengame) | 将本地编码智能体变为全栈 AI 游戏工作室 | 2.6K | Apache-2.0 | [官网](https://osp.fyi/opengame) · [GitHub](https://github.com/nexu-io/opengame) |
 | [dsh-superagent](https://openfree.tools/zh/dsh-superagent) | 面向单个 GitHub 仓库的主动式编程代理 | 2.5K | MIT | [官网](https://github.com/deepseek-ai/dsh-superagent-prototype) · [GitHub](https://github.com/deepseek-ai/dsh-superagent-prototype) |
 | [cinecode](https://openfree.tools/zh/cinecode) | AI 编程代理以代码制作影片 | 2.1K | MIT | [官网](https://github.com/sarpstar/cinecode) · [GitHub](https://github.com/sarpstar/cinecode) |
 | [Reason Network](https://openfree.tools/zh/reason-network) | 团队编码代理的点对点通信 | 1.3K | Apache-2.0 | [官网](https://reasonmachines.com/) · [GitHub](https://github.com/reason-machines/reason-network) |
@@ -1187,6 +1191,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [TrustGraph](https://openfree.tools/zh/trustgraph) | 图谱承载业务含义，运行时掌握业务授权 | 2.8K | Apache-2.0 | [官网](https://github.com/trustgraph-ai/trustgraph) · [GitHub](https://github.com/trustgraph-ai/trustgraph) |
+| [Tracekit](https://openfree.tools/zh/tracekit) | 面向 AI 代理的防篡改飞行记录器 | 0.9K | MIT | [官网](https://osp.fyi/tracekit) · [GitHub](https://github.com/Cygnux-Labs/Tracekit) |
 
 <a id="category-privacy-preserving-learning"></a>
 

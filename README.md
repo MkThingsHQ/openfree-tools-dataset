@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**468 projects · 83 subcategories · Synced daily**
+**473 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -161,6 +161,7 @@ No sponsors yet.
 | [Open Duet](https://openfree.tools/open-duet) | Self-hosted AI coworkers with memory and approvals | 6.0K | Apache-2.0 | [Website](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
 | [claude-desktop-debian](https://openfree.tools/claude-desktop-debian) | Unofficial Claude Desktop packaging for Linux | 5.5K | Apache-2.0 | [Website](https://github.com/aaddrick/claude-desktop-debian) · [GitHub](https://github.com/aaddrick/claude-desktop-debian) |
 | [CrossDesk](https://openfree.tools/crossdesk) | Free, lightweight open-source remote desktop | 4.5K | GPL-3.0 | [Website](https://www.crossdesk.cn/) · [GitHub](https://github.com/kunkundi/crossdesk) |
+| [Nod](https://openfree.tools/nod) | Open-source personal agent that asks before it acts | 4.3K | Apache-2.0 | [Website](https://osp.fyi/nod) · [GitHub](https://github.com/n8n-io/nod) |
 | [EAC-Desktop](https://openfree.tools/eac-desktop) | Open-source desktop workbench built on DeepSeek Harness | 3.1K | MIT | [Website](https://osp.fyi/eac-desktop) · [GitHub](https://github.com/Ebony-Vinyl/EAC-Desktop) |
 | [Lastbook](https://openfree.tools/lastbook) | Offline knowledge, AI, maps, and videos | 2.8K | MIT | [Website](https://github.com/Immortal-Protocols/lastbook) · [GitHub](https://github.com/Immortal-Protocols/lastbook) |
 | [Yuvomi](https://openfree.tools/yuvomi) | The self-hosted family planner | 2.4K | MIT | [Website](https://osp.fyi/yuvomi) · [GitHub](https://github.com/ulsklyc/yuvomi) |
@@ -231,10 +232,12 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [CleanYourTV](https://openfree.tools/cleanyourtv) | Your TV, minus the ads. | 12.8K | Other | [Website](https://cleanyour.tv/) · [GitHub](https://github.com/Gathin23/cleanyourtv) |
+| [DiscordChatExporter](https://openfree.tools/discordchatexporter) | Export Discord channel history to files | 12.5K | MIT | [Website](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
 | [Nginx UI](https://openfree.tools/nginx-ui) | Web-based control panel for Nginx | 11.9K | AGPL-3.0 | [Website](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
 | [Homer](https://openfree.tools/homer) | A simple static homepage for your server | 11.7K | Apache-2.0 | [Website](https://osp.fyi/homer) · [GitHub](https://github.com/homer-dashboard/homer) |
 | [Windhawk](https://openfree.tools/windhawk) | Customization marketplace for Windows programs | 10.0K | GPL-3.0 | [Website](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) |
 | [Floccus](https://openfree.tools/floccus) | Sync your bookmarks privately across browsers and devices | 8.7K | MPL-2.0 | [Website](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
+| [Zen](https://openfree.tools/zen) | System-wide ad-blocker and privacy guard | 4.5K | MIT | [Website](https://osp.fyi/zen-desktop) · [GitHub](https://github.com/irbis-sh/zen-desktop) |
 | [Search](https://openfree.tools/search) | A small, quiet WebKit browser for macOS | 4.2K | MIT | [Website](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
 | [xnulinux](https://openfree.tools/xnulinux) | Run macOS userspace on Linux without a hypervisor | 3.4K | Other | [Website](https://osp.fyi/xnulinux) · [GitHub](https://github.com/AFK-surf/xnulinux) |
 | [PhoneBox](https://openfree.tools/phonebox) | Turn an old Android phone into a desk panel and control deck | 3.2K | MIT | [Website](https://ersinkoc.github.io/phonebox/) · [GitHub](https://github.com/ersinkoc/phonebox) |
@@ -407,6 +410,7 @@ No published projects yet.
 | [magpie](https://openfree.tools/magpie) | Every agent's model. One place. | 3.9K | MIT | [Website](https://usemagpie.ai/) · [GitHub](https://github.com/yetone/magpie) |
 | [Cindy](https://openfree.tools/cindy) | The open-source AI agent that works out of the box | 3.7K | Apache-2.0 | [Website](https://github.com/makecindy/cindy) · [GitHub](https://github.com/makecindy/cindy) |
 | [Plannotator](https://openfree.tools/plannotator-2) | Plan and code review for your agents. | 3.6K | MIT | [Website](https://plannotator.ai/) · [GitHub](https://github.com/plannotator/effective-html) |
+| [OpenGame](https://openfree.tools/opengame) | Turn local coding agents into a full-stack AI game studio | 2.6K | Apache-2.0 | [Website](https://osp.fyi/opengame) · [GitHub](https://github.com/nexu-io/opengame) |
 | [dsh-superagent](https://openfree.tools/dsh-superagent) | A proactive coding agent for one GitHub repository | 2.5K | MIT | [Website](https://github.com/deepseek-ai/dsh-superagent-prototype) · [GitHub](https://github.com/deepseek-ai/dsh-superagent-prototype) |
 | [cinecode](https://openfree.tools/cinecode) | Films made with code by an AI coding agent | 2.1K | MIT | [Website](https://github.com/sarpstar/cinecode) · [GitHub](https://github.com/sarpstar/cinecode) |
 | [Reason Network](https://openfree.tools/reason-network) | Peer-to-peer messaging for your team's coding agents | 1.3K | Apache-2.0 | [Website](https://reasonmachines.com/) · [GitHub](https://github.com/reason-machines/reason-network) |
@@ -1188,6 +1192,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [TrustGraph](https://openfree.tools/trustgraph) | Business meaning in the graph, authority in the runtime | 2.8K | Apache-2.0 | [Website](https://github.com/trustgraph-ai/trustgraph) · [GitHub](https://github.com/trustgraph-ai/trustgraph) |
+| [Tracekit](https://openfree.tools/tracekit) | Tamper-evident flight recorder for AI agents | 0.9K | MIT | [Website](https://osp.fyi/tracekit) · [GitHub](https://github.com/Cygnux-Labs/Tracekit) |
 
 <a id="category-privacy-preserving-learning"></a>
 
