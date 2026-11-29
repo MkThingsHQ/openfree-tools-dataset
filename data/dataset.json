@@ -9941,6 +9941,62 @@
       ]
     },
     {
+      "id": "c97d8938-a746-4925-a92e-2d9352a19263",
+      "slug": "excalidrawz",
+      "name": "ExcalidrawZ",
+      "nameZh": "ExcalidrawZ",
+      "tagline": "Local-first Excalidraw client for Apple devices",
+      "taglineZh": "面向 Apple 设备的本地优先 Excalidraw 客户端",
+      "description": "ExcalidrawZ is a native local-first Excalidraw client for macOS, iPadOS, and iOS. It keeps the familiar canvas while adding file management, iCloud sync, history, search, import/export, and optional AI, MCP, and math tools.",
+      "descriptionZh": "ExcalidrawZ 是一款面向 macOS、iPadOS 和 iOS 的本地优先 Excalidraw 客户端，使用 SwiftUI 构建。它保留熟悉的 Excalidraw 画布，并加入原生文件管理、iCloud 同步、历史记录、搜索、导入导出与文件锁定；AI、图表生成、MCP 和数学工具为可选扩展。",
+      "content": "## Overview\n\nExcalidrawZ is a local\\-first Excalidraw client for macOS, iPadOS, and iOS\\. It preserves the familiar Excalidraw canvas and adds native file management, iCloud\\-aware storage, history, search, import/export, sharing, and locked files\\. Optional extras include AI assistance, diagram generation, MCP integration, and math tools\\.\n\n## Key Features\n\n- Native file library with groups, recent work, local\\-first storage, optional linked cloud folders, and iCloud sync across Apple devices\\.\n- File history checkpoints, canvas search, and a tabbed inspector for library, history, search, and canvas preferences\\.\n- Import PDFs, manage libraries, export images, editable Excalidraw files, and vector PDFs, and share through the system share sheet\\.\n- Locked files encrypt drawings and checkpoints, unlock with system authentication or a Recovery Key, and keep locked content hidden from AI\\.\n- Optional AI chat can inspect the current canvas, draft changes, generate diagrams, use library items and attached images, and preview proposals before applying\\.\n- Optional MCP services and math tools support LaTeX formulas, function plots, and external AI client workflows\\.\n\n## Use Cases\n\n- Organizing and editing Excalidraw drawings across Mac, iPad, and iPhone with local file management and iCloud sync\\.\n- Reviewing and restoring earlier versions of diagrams with file history checkpoints and canvas search\\.\n- Importing PDFs and exporting images, editable Excalidraw files, or vector PDFs for sharing and backup\\.\n- Protecting sensitive drawings with encrypted locked files and per\\-file AI visibility controls\\.\n\n## Getting Started\n\n- Download ExcalidrawZ from the Mac App Store, or download the latest \\.dmg from Releases, open it, and drag ExcalidrawZ into Applications\\. The app is also available for iOS and iPadOS through the App Store\\.\n\n## Deployment & Requirements\n\n- ExcalidrawZ is a native Apple app for macOS, iPadOS, and iOS; drawings are stored locally by default with optional iCloud and linked cloud storage\\.\n- For source builds, set DEVELOPMENT\\_TEAM, ICLOUD\\_CONTAINER, and APP\\_GROUP\\_IDENTIFIER in Config/Overrides\\.xcconfig, and create Config/Secrets\\.plist with a valid absolute COLLAB\\_URL\\. Optional OAuth keys are ONEDRIVE\\_CLIENT\\_ID, GOOGLE\\_DRIVE\\_MACOS\\_CLIENT\\_ID, and\n\n## Before You Adopt\n\n- License: MIT\\. Review its terms before using, modifying, or distributing the project\\.\n- Using linked cloud storage is optional but depends on third\\-party providers when enabled\\.\n- Testing collaboration from a source build requires an externally deployed collaboration\\-enabled Excalidraw web client URL\\.\n- Per\\-file AI visibility controls keep protected drawings out of AI requests\\.",
+      "contentZh": "## 项目简介\n\nExcalidrawZ 是面向 macOS、iPadOS 和 iOS 的本地优先 Excalidraw 客户端，使用 SwiftUI 构建。它保留熟悉的 Excalidraw 画布，并在外围提供原生文件管理、支持 iCloud 的存储、历史记录、搜索、导入导出、分享和锁定文件。可选功能包括 AI 协助、图表生成、MCP 集成和数学工具。\n\n## 核心功能\n\n- 原生文件库支持分组、最近工作、本地优先存储、可选关联云文件夹，以及跨 Apple 设备的 iCloud 同步。文件历史检查点、画布搜索，以及带标签页的检查器可管理库、历史、搜索和画布偏好。可导入 PDF、管理库、导出图片、可编辑 Excalidraw 文件和矢量 PDF，并通过系统分享面板分享。锁定文件会加密绘图和检查点，可通过系统认证或 Recovery Key 解锁，并让锁定内容对 AI 隐藏。可选 AI 聊天可检查当前画布、起草修改、生成图表、使用库项目和附加图片，并在应用前预览提案。可选 MCP 服务和数学工具支持 LaTeX\n\n## 适用场景\n\n- 在 Mac、iPad 和 iPhone 上借助本地文件管理与 iCloud 同步来整理和编辑 Excalidraw 绘图。通过文件历史检查点和画布搜索查看并恢复图表早期版本。导入 PDF，导出图片、可编辑 Excalidraw 文件或矢量 PDF，用于分享和备份。使用加密锁定文件和逐文件 AI 可见性控制保护敏感绘图。\n\n## 快速开始\n\n- 从 Mac App Store 下载 ExcalidrawZ，或从 Releases 下载最新 \\.dmg，打开后将 ExcalidrawZ 拖入“应用程序”文件夹。iOS 和 iPadOS 也可通过 App Store 获取。\n\n## 部署与要求\n\n- ExcalidrawZ 是面向 macOS、iPadOS 和 iOS 的原生 Apple 应用；绘图默认存储在本地，可选 iCloud 和关联云存储。从源码构建时，在 Config/Overrides\\.xcconfig 中设置 DEVELOPMENT\\_TEAM、ICLOUD\\_CONTAINER 和 APP\\_GROUP\\_IDENTIFIER，并创建 Config/Secrets\\.plist，提供有效的绝对 URL 作为 COLLAB\\_URL。应用和 QuickLook 扩展必须使用同一 App Group。可选 OAuth 键包括\n\n## 采用前须知\n\n- 许可证：MIT。在使用、修改或分发项目前，请确认其具体条款。",
+      "websiteUrl": "https://excalidrawz.chocoford.com/",
+      "repositoryUrl": "https://github.com/chocoford/ExcalidrawZ",
+      "repositoryHomepageUrl": "https://excalidrawz.chocoford.com/",
+      "license": "MIT",
+      "primaryLanguage": "Swift",
+      "topics": [
+        "drawing",
+        "ios",
+        "macos",
+        "productivity",
+        "swiftui"
+      ],
+      "stars": 2004,
+      "repositoryCreatedAt": "2022-12-26T08:04:46.000Z",
+      "pushedAt": "2026-11-25T11:17:12.000Z",
+      "repositoryFetchedAt": "2026-11-29T00:48:51.179Z",
+      "archived": false,
+      "selfHosted": "unknown",
+      "sourceType": "x_post",
+      "sourceUrl": "https://x.com/GitHub_Daily/status/2126669960265256998",
+      "faviconUrl": "/api/storage/file?key=listings%2Fc97d8938-a746-4925-a92e-2d9352a19263%2Ffavicon%2F9253d31e-5f80-4613-882c-cb4b0e6a0f39-favicon.jpg",
+      "screenshotUrl": "/api/storage/file?key=listings%2Fc97d8938-a746-4925-a92e-2d9352a19263%2Fscreenshot%2F6a462081-24dd-4182-85c9-bccae040a531-screenshot.png",
+      "publishedAt": "2026-11-29T00:56:33.389Z",
+      "updatedAt": "2026-11-29T00:56:33.389Z",
+      "categoryIds": [
+        "cat-framework-ui"
+      ],
+      "tagIds": [
+        "tag-ai-agent",
+        "tag-collaboration",
+        "tag-desktop",
+        "tag-document",
+        "tag-encryption",
+        "tag-image",
+        "tag-ios",
+        "tag-local-first",
+        "tag-macos",
+        "tag-mcp",
+        "tag-mobile",
+        "tag-offline",
+        "tag-pdf",
+        "tag-privacy-first",
+        "tag-swift"
+      ]
+    },
+    {
       "id": "b1a01420-02d2-4e30-b9a3-f981fb2b02b6",
       "slug": "fast-anything",
       "name": "fast-anything",
@@ -13439,6 +13495,54 @@
         "tag-nodejs",
         "tag-ollama",
         "tag-openai-compatible"
+      ]
+    },
+    {
+      "id": "4600f4f9-b310-4c06-9732-483510352adc",
+      "slug": "jellyfish",
+      "name": "Jellyfish",
+      "nameZh": "Jellyfish",
+      "tagline": "Open-source AI short drama studio, script to video",
+      "taglineZh": "开源 AI 短剧制作工作台，从剧本拆解到分镜与视频生成",
+      "description": "Jellyfish is an open-source AI short drama production workspace. It splits chapters into scenes, provides shared assets and a storyboard canvas for comparing candidate frames, and supports assistant-guided edits and image-to-video chat.",
+      "descriptionZh": "Jellyfish 是一个开源 AI 短剧制作工作台，界面默认中文并支持英文。它把章节拆分为场次，提供共享素材库、分镜画布、候选画面生成与对比、画布助手修改、图生视频聊天和 MCP 集成，帮助创作者从剧本推进到分镜和视频，并通过共享素材与参考图支持角色一致性管理。",
+      "content": "## Overview\n\nJellyfish is an open\\-source AI short drama production workspace for creators moving from script to shots\\. It splits chapters into scenes and keeps each scene traceable to its source passage\\. On the storyboard canvas, creators organize shot descriptions, reference images, and model cards to generate and compare candidate frames, then use a selected frame as the first frame for video generation\\. The interface defaults to Chinese and also supports English\\.\n\n## Key Features\n\n- Script breakdown: split a chapter into scenes and trace each scene back to its source passage\\.\n- Shared asset library: reuse actors, locations, props, and costumes across projects\\.\n- Storyboard canvas: connect a shot description and reference images to an image model, then generate and compare candidate frames\\.\n- Canvas assistant: describe a shot change in natural language and review the proposed edit before applying it to the canvas\\.\n- Image\\-to\\-video chat: generate a still and use it as the first frame of a video in the same conversation\\.\n- MCP integration: read, edit, and run a canvas from an external MCP client and retrieve the results\\.\n\n## Use Cases\n\n- Creators can split short\\-drama chapters into scenes and organize the source text and storyboard for each scene\\.\n- They can choose visual references for characters, locations, and props, then generate and compare candidate shot frames\\.\n- They can revise a shot in natural language on the canvas and preview the proposed change\\.\n- They can use a generated still as a first frame and continue producing a video shot\\.\n\n## Getting Started\n\n- Install Git and start Docker with the Compose plugin, then clone the Jellyfish repository\\.\n- Copy deploy/compose/\\.env\\.example to deploy/compose/\\.env and start the service with Docker Compose\\.\n- Open local port 7788, go to Projects, and create the first project\\.\n- Configure a generation model before generating media\\.\n\n## Deployment & Requirements\n\n- First local run requires Git and Docker with the Compose plugin\\.\n- Deployment uses the environment file and docker\\-compose\\.yml under deploy/compose\\.\n- Image or video generation requires a configured generative model interface\\.\n\n## Before You Adopt\n\n- License: Apache\\-2\\.0\\. Review its terms before using, modifying, or distributing the project\\.",
+      "contentZh": "## 项目简介\n\nJellyfish 是一个开源 AI 短剧制作工作台，面向短剧创作者把剧本推进到镜头。它支持将章节拆分为场次并回溯原文，在分镜画布上组织镜头描述、参考图和模型卡，生成并比较候选画面，再用选中画面作为视频首帧继续生成。界面默认中文并支持英文。\n\n## 核心功能\n\n- 剧本拆解：把章节拆成场次，并可追溯每场对应的原文段落。\n- 共享素材库：演员、场景、道具和服装可在不同项目间复用。\n- 分镜画布：连接镜头描述、参考图与图像模型，生成并比较候选画面。\n- 画布助手：用自然语言描述镜头修改，先审阅方案再应用到画布。\n- 图生视频聊天：在同一对话中生成静态画面，并将其作为视频首帧。\n- MCP 集成：可从外部 MCP 客户端读取、编辑和运行画布并获取结果。\n\n## 适用场景\n\n- 把短剧章节拆分为场次，整理每场戏对应的原文与分镜。\n- 为角色、场景和道具选择视觉参考，生成并比较镜头候选画面。\n- 在画布上按自然语言修改镜头，并预览修改方案。\n- 将生成的静态画面作为首帧，继续制作视频镜头。\n\n## 快速开始\n\n- 准备 Git 和带 Compose 插件的 Docker，克隆 Jellyfish 仓库。\n- 复制 deploy/compose/\\.env\\.example 为 deploy/compose/\\.env，并使用 Docker Compose 启动服务。\n- 打开本地 7788 端口，进入 Projects 创建第一个项目。\n- 生成媒体前先配置生成模型。\n\n## 部署与要求\n\n- 首次本地运行需安装 Git，并启动带 Compose 插件的 Docker。\n- 使用 deploy/compose 下的环境文件与 docker\\-compose\\.yml 进行部署。\n- 生成图片或视频前需要配置可用的生成模型接口。\n\n## 采用前须知\n\n- 许可证：Apache\\-2\\.0。在使用、修改或分发项目前，请确认其具体条款。\n- 媒体生成依赖外部生成模型，使用前需要自行完成模型配置。\n- 首次本地运行需要 Git 与带 Compose 插件的 Docker 环境。",
+      "websiteUrl": "https://www.jellyfishai.cc/",
+      "repositoryUrl": "https://github.com/Forget-C/Jellyfish",
+      "repositoryHomepageUrl": "https://www.jellyfishai.cc/",
+      "license": "Apache-2.0",
+      "primaryLanguage": "Python",
+      "topics": [
+        "ai",
+        "ai-short-drama",
+        "short-drama",
+        "storyboarding",
+        "video-generation"
+      ],
+      "stars": 7437,
+      "repositoryCreatedAt": "2026-03-06T09:20:08.000Z",
+      "pushedAt": "2026-11-28T07:24:03.000Z",
+      "repositoryFetchedAt": "2026-11-29T00:48:47.322Z",
+      "archived": false,
+      "selfHosted": "yes",
+      "sourceType": "x_post",
+      "sourceUrl": "https://x.com/GitHub_Daily/status/2126828506843947127",
+      "faviconUrl": "/api/storage/file?key=listings%2F4600f4f9-b310-4c06-9732-483510352adc%2Ffavicon%2F6bc4c153-3f17-41b2-a48e-26dcf087e27d-favicon.jpg",
+      "screenshotUrl": "/api/storage/file?key=listings%2F4600f4f9-b310-4c06-9732-483510352adc%2Fscreenshot%2Fe9ab3943-11f9-4fa0-89b1-5419c89238a2-screenshot.png",
+      "publishedAt": "2026-11-29T00:56:25.466Z",
+      "updatedAt": "2026-11-29T00:56:25.466Z",
+      "categoryIds": [
+        "cat-media-image-generation"
+      ],
+      "tagIds": [
+        "tag-docker",
+        "tag-fastapi",
+        "tag-image-generation",
+        "tag-mcp",
+        "tag-react",
+        "tag-self-hosted",
+        "tag-video-generation"
       ]
     },
     {
