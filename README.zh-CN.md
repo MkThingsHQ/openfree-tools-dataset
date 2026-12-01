@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**475 个项目 · 83 个二级分类 · 每日同步**
+**489 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -159,6 +159,7 @@
 | [OpenWhispr](https://openfree.tools/zh/openwhispr) | 隐私优先的语音转文字与会议笔记 | 9.6K | MIT | [官网](https://openwhispr.com/) · [GitHub](https://github.com/OpenWhispr/openwhispr) |
 | [Open Duet](https://openfree.tools/zh/open-duet) | 可自托管的 AI 同事，带记忆与审批 | 6.0K | Apache-2.0 | [官网](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
 | [claude-desktop-debian](https://openfree.tools/zh/claude-desktop-debian) | 面向 Linux 的非官方 Claude Desktop 打包 | 5.5K | Apache-2.0 | [官网](https://github.com/aaddrick/claude-desktop-debian) · [GitHub](https://github.com/aaddrick/claude-desktop-debian) |
+| [OpenBitFun](https://openfree.tools/zh/openbitfun) | 四模式智能体工作台，跨设备与手机遥控 | 4.6K | MIT | [官网](https://osp.fyi/openbitfun) · [GitHub](https://github.com/openBitFun/OpenBitFun) |
 | [CrossDesk](https://openfree.tools/zh/crossdesk) | 免费、轻量的开源跨平台远程桌面软件 | 4.5K | GPL-3.0 | [官网](https://www.crossdesk.cn/) · [GitHub](https://github.com/kunkundi/crossdesk) |
 | [Nod](https://openfree.tools/zh/nod) | 开源个人代理，行动前先征询 | 4.3K | Apache-2.0 | [官网](https://osp.fyi/nod) · [GitHub](https://github.com/n8n-io/nod) |
 | [EAC-Desktop](https://openfree.tools/zh/eac-desktop) | 基于 DeepSeek Harness 的开源桌面工作台 | 3.1K | MIT | [官网](https://osp.fyi/eac-desktop) · [GitHub](https://github.com/Ebony-Vinyl/EAC-Desktop) |
@@ -222,6 +223,7 @@
 | [Dossier](https://openfree.tools/zh/dossier) | 求职全程，运行在你自己的服务器上 | 2.0K | AGPL-3.0 | [官网](https://dossier.aien.me/) · [GitHub](https://github.com/AienTech/dossier) |
 | [VibeOffice](https://openfree.tools/zh/vibeoffice) | 免费的浏览器办公套件，支持 .docx、.xlsx 和 .pptx 文件 | 1.4K | Apache-2.0 | [官网](https://vibeoffice.work/) · [GitHub](https://github.com/tcchen2026/VibeOffice) |
 | [EdenText](https://openfree.tools/zh/edentext) | 在浏览器中打开和保存 .odt 与 .docx 的文字处理器 | 0.7K | AGPL-3.0 | [官网](https://osp.fyi/edentext) · [GitHub](https://github.com/stffnb/edentext) |
+| [Kept](https://openfree.tools/zh/kept) | 面向网页与移动端，快速、彩色、离线优先的笔记 | 0.6K | AGPL-3.0 | [官网](https://keepitkept.xyz/) · [GitHub](https://github.com/ericerkz/kept) |
 | [quiet.md](https://openfree.tools/zh/quiet-md) | 快速、安静的本地笔记 | 0.2K | MIT | [官网](https://quiet.md/) · [GitHub](https://github.com/s1dashu/quiet-md) |
 
 <a id="category-system-device-utilities"></a>
@@ -242,7 +244,10 @@
 | [PhoneBox](https://openfree.tools/zh/phonebox) | 把旧安卓手机变成电脑桌面面板与触控台 | 3.2K | MIT | [官网](https://ersinkoc.github.io/phonebox/) · [GitHub](https://github.com/ersinkoc/phonebox) |
 | [Serie](https://openfree.tools/zh/serie) | 在终端中清晰浏览 Git 提交图 | 2.2K | MIT | [官网](https://osp.fyi/serie) · [GitHub](https://github.com/lusingander/serie) |
 | [Prism](https://openfree.tools/zh/prism) | 快速、免费、开源的下载管理器 | 1.7K | MIT | [官网](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
+| [FlowVision](https://openfree.tools/zh/flowvision) | macOS 开源媒体浏览器 | 1.5K | GPL-3.0 | [官网](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
 | [Raven](https://openfree.tools/zh/raven-2) | 你的应用认得出的 Windows。 | 1.1K | Other | [官网](https://osp.fyi/raven) · [GitHub](https://github.com/mirkobrombin/raven) |
+| [Reims-Go](https://openfree.tools/zh/reims-go) | 为 Windows 打造的 macOS 虚拟机，图形加速、开箱即用。 | 1.0K | Apache-2.0 | [官网](https://github.com/Nwflower/Reims-Go) · [GitHub](https://github.com/Nwflower/Reims-Go) |
+| [TubeHaus](https://openfree.tools/zh/tubehaus) | 自托管 YouTube 客户端，无需 Google 账户 | 1.0K | AGPL-3.0 | [官网](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
 | [rustyfiles](https://openfree.tools/zh/rustyfiles) | 永不卡顿的快速文件管理器 | 0.6K | MIT | [官网](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 
 <a id="category-generative-media-design"></a>
@@ -275,6 +280,7 @@
 | --- | --- | ---: | --- | --- |
 | [PhotoCraft](https://openfree.tools/zh/photocraft) | 你早已熟悉的开源图像编辑器 | 62.7K | Apache-2.0 | [官网](https://github.com/storytold/photocraft) · [GitHub](https://github.com/storytold/photocraft) |
 | [Kornia](https://openfree.tools/zh/kornia) | 面向 PyTorch 的可微分计算机视觉库 | 11.6K | Apache-2.0 | [官网](https://github.com/kornia/kornia) · [GitHub](https://github.com/kornia/kornia) |
+| [Doory](https://openfree.tools/zh/doory) | 自托管浏览器设计编辑器，支持视频导出 | 3.0K | Other | [官网](https://osp.fyi/doory) · [GitHub](https://github.com/shaongitbd/doory) |
 
 <a id="category-video-generation"></a>
 
@@ -601,6 +607,7 @@
 | [Apprise](https://openfree.tools/zh/apprise) | 一个通知库，覆盖几乎主流服务 | 17.8K | BSD-2-Clause | [官网](https://osp.fyi/apprise) · [GitHub](https://github.com/caronc/apprise) |
 | [Worktrunk](https://openfree.tools/zh/worktrunk) | 让 Git worktree 像分支一样简单，服务并行 AI 代理 | 9.3K | Other | [官网](https://worktrunk.dev/) · [GitHub](https://github.com/max-sixty/worktrunk) |
 | [Filee](https://openfree.tools/zh/filee) | 拖拽，放下，转换完成。 | 8.6K | MIT | [官网](https://filee.sh/) · [GitHub](https://github.com/KnifeLemon/Filee) |
+| [HolyArrs](https://openfree.tools/zh/holyarrs) | 一站式管理整个媒体服务器的应用 | 3.1K | AGPL-3.0 | [官网](https://holyarrs.com/) · [GitHub](https://github.com/HolyArrs/HolyArrs) |
 | [Agent Autoloop](https://openfree.tools/zh/agent-autoloop) | 让命令行 Agent 在后台自己接活、跟进到底 | 3.0K | MIT | [官网](https://github.com/KKKKhazix/agent-autoloop) · [GitHub](https://github.com/KKKKhazix/agent-autoloop) |
 | [OpenCode Manager](https://openfree.tools/zh/opencode-manager) | 面向 OpenCode 的自托管命令中心 | 0.9K | MIT | [官网](https://osp.fyi/opencode-manager) · [GitHub](https://github.com/chriswritescode-dev/opencode-manager) |
 
@@ -646,6 +653,7 @@
 | [GhidraMCP](https://openfree.tools/zh/ghidramcp) | 面向 Ghidra 的 MCP 服务器 | 11.7K | Apache-2.0 | [官网](https://github.com/LaurieWired/GhidraMCP) · [GitHub](https://github.com/LaurieWired/GhidraMCP) |
 | [Manufact](https://openfree.tools/zh/manufact) | 用于构建、测试和发布 MCP 应用的 MCP 云平台 | 10.8K | MIT | [官网](https://manufact.com/) · [GitHub](https://github.com/mcp-use/mcp-use) |
 | [Craft Anything](https://openfree.tools/zh/craft-anything) | 观察任意软件，再用 AI 构建自己的版本 | 9.7K | Apache-2.0 | [官网](https://github.com/storytold/craft-anything) · [GitHub](https://github.com/storytold/craft-anything) |
+| [mcp-go](https://openfree.tools/zh/mcp-go) | 用于构建 MCP 服务器的 Go 库 | 9.3K | MIT | [官网](https://osp.fyi/mcp-go) · [GitHub](https://github.com/mark3labs/mcp-go) |
 | [universal-modder](https://openfree.tools/zh/universal-modder) | 让 AI 编码代理为你拥有的几乎任何 PC 游戏制作模组。 | 8.6K | MIT | [官网](https://github.com/rehan-remade/universal-modder) · [GitHub](https://github.com/rehan-remade/universal-modder) |
 | [GenOffice](https://openfree.tools/zh/genoffice) | 免费开源的桌面 AI 办公套件 | 7.9K | Apache-2.0 | [官网](https://genoffice.ai/) · [GitHub](https://github.com/genspark-ai/genoffice) |
 | [agentgateway](https://openfree.tools/zh/agentgateway) | 统一服务、LLM 与 MCP 流量的高性能网关 | 5.8K | Apache-2.0 | [官网](https://agentgateway.dev/) · [GitHub](https://github.com/agentgateway/agentgateway) |
@@ -666,7 +674,9 @@
 | [GitLab MCP Server](https://openfree.tools/zh/gitlab-mcp-server) | 连接 AI 客户端与 GitLab 的 MCP 服务器 | 2.1K | MIT | [官网](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |
 | [earshot](https://openfree.tools/zh/earshot) | 为编程智能体提供听觉：听见、审查并制作声音 | 1.9K | MIT | [官网](https://github.com/Leonxlnx/earshot) · [GitHub](https://github.com/Leonxlnx/earshot) |
 | [Open Ontologies](https://openfree.tools/zh/open-ontologies) | 规划本体变更，并为每项后果提供证明。 | 1.8K | MIT | [官网](https://tesseractsemantics.com/) · [GitHub](https://github.com/fabio-rovai/open-ontologies) |
+| [WebBrain](https://openfree.tools/zh/webbrain) | 可选本地或云端模型的开源 AI 浏览器代理 | 1.8K | Other | [官网](https://osp.fyi/webbrain) · [GitHub](https://github.com/webbrain-one/webbrain) |
 | [Pinky](https://openfree.tools/zh/pinky) | 让 AI 智能体使用你的手机，你全程掌控 | 1.6K | Apache-2.0 | [官网](https://github.com/DIYgod/pinky) · [GitHub](https://github.com/DIYgod/pinky) |
+| [Captae](https://openfree.tools/zh/captae) | 本地媒体下载与管理工具，支持浏览器插件和 MCP | 1.4K | AGPL-3.0 | [官网](https://github.com/sol1560/Captae) · [GitHub](https://github.com/sol1560/Captae) |
 | [矩媒 MatrixMedia](https://openfree.tools/zh/matrixmedia) | 多平台视频矩阵发布与批量分发工具 | 1.3K | GPL-2.0 | [官网](https://hanliang97.github.io/MatrixMedia/) · [GitHub](https://github.com/hanliang97/MatrixMedia) |
 | [Pomerado](https://openfree.tools/zh/pomerado) | 几分钟把网站变成 API 或 MCP | 1.1K | MIT | [官网](https://github.com/Pomerado/pomerado) · [GitHub](https://github.com/Pomerado/pomerado) |
 | [mcp-for-blender-pro](https://openfree.tools/zh/mcp-for-blender-pro) | Blender 的 AI 助手与 MCP 服务器 | 1.0K | MIT | [官网](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
@@ -850,6 +860,7 @@
 | [GDevelop](https://openfree.tools/zh/gdevelop) | 开源无代码游戏引擎，支持2D、3D和多人游戏 | 27.6K | Other | [官网](https://github.com/4ian/GDevelop) · [GitHub](https://github.com/4ian/GDevelop) |
 | [EmDash](https://openfree.tools/zh/emdash) | 面向人类与智能体的开源 Astro CMS | 13.8K | MIT | [官网](https://github.com/emdash-cms/emdash) · [GitHub](https://github.com/emdash-cms/emdash) |
 | [FlowGram.AI](https://openfree.tools/zh/flowgram-ai) | 工作流开发框架 | 8.5K | MIT | [官网](https://flowgram.ai/) · [GitHub](https://github.com/bytedance/flowgram.ai) |
+| [MyGo](https://openfree.tools/zh/mygo) | 用 Go 开发原生 UI 或网页前端的桌面应用 | 7.2K | MIT | [官网](https://osp.fyi/mygo) · [GitHub](https://github.com/egoist/mygo) |
 | [Exact](https://openfree.tools/zh/exact) | 一次编写，跨平台原生运行，可由 AI 智能体测试 | 4.2K | MIT | [官网](https://github.com/expo/exact) · [GitHub](https://github.com/expo/exact) |
 | [Pixeltable](https://openfree.tools/zh/pixeltable) | 多模态 AI 后端集中在一个 Python 文件 | 1.7K | Apache-2.0 | [官网](https://docs.pixeltable.com/) · [GitHub](https://github.com/pixeltable/pixeltable) |
 | [Void](https://openfree.tools/zh/void) | 用 Vite 构建，用 Void 部署。 | 0.3K | MIT | [官网](https://github.com/voidzero-dev/void) · [GitHub](https://github.com/voidzero-dev/void) |
@@ -870,6 +881,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [Open Notebook](https://openfree.tools/zh/open-notebook) | 私密掌控你的研究 | 39.5K | MIT | [官网](https://www.open-notebook.ai/) · [GitHub](https://github.com/lfnovo/open-notebook) |
+| [Trilium Notes](https://openfree.tools/zh/trilium-notes) | 面向大型个人知识库的分层笔记应用 | 39.2K | AGPL-3.0 | [官网](https://osp.fyi/trilium) · [GitHub](https://github.com/TriliumNext/Trilium) |
 | [Folo](https://openfree.tools/zh/folo) | AI RSS 阅读器，汇集文章、新闻与播客 | 39.2K | AGPL-3.0 | [官网](https://app.folo.is/) · [GitHub](https://github.com/RSSNext/Folo) |
 | [Tolaria](https://openfree.tools/zh/tolaria) | AI 时代的第二大脑。永久免费。 | 19.9K | AGPL-3.0 | [官网](https://tolaria.md/) · [GitHub](https://github.com/refactoringhq/tolaria) |
 | [Horizon](https://openfree.tools/zh/horizon) | 你的 AI 新闻雷达 | 12.3K | MIT | [官网](https://www.horizon1123.top/) · [GitHub](https://github.com/Thysrael/Horizon) |
@@ -1040,6 +1052,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [Kiri](https://openfree.tools/zh/kiri) | 轻量快速的 Docker 兼容容器运行时 | 14.5K | Apache-2.0 | [官网](https://runkiri.com/) · [GitHub](https://github.com/libracoder/kiri) |
 | [FlashMLA](https://openfree.tools/zh/flashmla) | 面向 DeepSeek 推理的优化注意力算子 | 13.1K | MIT | [官网](https://github.com/deepseek-ai/FlashMLA) · [GitHub](https://github.com/deepseek-ai/FlashMLA) |
 | [CUDA Rust](https://openfree.tools/zh/cuda-rust) | NVIDIA 面向 Rust 的 CUDA 平台 | 3.9K | Apache-2.0 | [官网](https://nvidia.github.io/cuda-rust/) · [GitHub](https://github.com/NVIDIA/cuda-rust) |
 | [NVIDIA Kubernetes Engine](https://openfree.tools/zh/nvke) | 面向 NVIDIA GPU 基础设施的托管 Kubernetes | 0.6K | Apache-2.0 | [官网](https://github.com/dsx-ai-factory/nvke) · [GitHub](https://github.com/dsx-ai-factory/nvke) |
@@ -1146,6 +1159,7 @@
 | --- | --- | ---: | --- | --- |
 | [AutoClip](https://openfree.tools/zh/autoclip) | 一个链接，一键出片。 | 11.0K | MIT | [官网](https://github.com/zhouxiaoka/autoclip) · [GitHub](https://github.com/zhouxiaoka/autoclip) |
 | [VidBee](https://openfree.tools/zh/vidbee) | 下载视频并在本机生成可搜索的转录文本。 | 10.8K | MIT | [官网](https://vidbee.org/) · [GitHub](https://github.com/nexmoe/VidBee) |
+| [Clipy](https://openfree.tools/zh/clipy) | 开源 AI 原生屏幕录制工具，让智能体看见屏幕与视频 | 1.7K | Apache-2.0 | [官网](https://osp.fyi/clipy) · [GitHub](https://github.com/clipy-recorder/clipy) |
 | [拉片笔记](https://openfree.tools/zh/lapian-notes) | 把电影变成可编辑的拉片笔记 | 0.8K | MIT | [官网](https://discord.gg/uT6xryBX9w) · [GitHub](https://github.com/bkingfilm/lapian-notes) |
 
 <a id="category-robotics-embodied-intelligence"></a>

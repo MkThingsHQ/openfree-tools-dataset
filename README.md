@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**475 projects · 83 subcategories · Synced daily**
+**489 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -160,6 +160,7 @@ No sponsors yet.
 | [OpenWhispr](https://openfree.tools/openwhispr) | Privacy-first voice-to-text dictation and meeting notes | 9.6K | MIT | [Website](https://openwhispr.com/) · [GitHub](https://github.com/OpenWhispr/openwhispr) |
 | [Open Duet](https://openfree.tools/open-duet) | Self-hosted AI coworkers with memory and approvals | 6.0K | Apache-2.0 | [Website](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
 | [claude-desktop-debian](https://openfree.tools/claude-desktop-debian) | Unofficial Claude Desktop packaging for Linux | 5.5K | Apache-2.0 | [Website](https://github.com/aaddrick/claude-desktop-debian) · [GitHub](https://github.com/aaddrick/claude-desktop-debian) |
+| [OpenBitFun](https://openfree.tools/openbitfun) | Open-source agent workspace with four modes and remote | 4.6K | MIT | [Website](https://osp.fyi/openbitfun) · [GitHub](https://github.com/openBitFun/OpenBitFun) |
 | [CrossDesk](https://openfree.tools/crossdesk) | Free, lightweight open-source remote desktop | 4.5K | GPL-3.0 | [Website](https://www.crossdesk.cn/) · [GitHub](https://github.com/kunkundi/crossdesk) |
 | [Nod](https://openfree.tools/nod) | Open-source personal agent that asks before it acts | 4.3K | Apache-2.0 | [Website](https://osp.fyi/nod) · [GitHub](https://github.com/n8n-io/nod) |
 | [EAC-Desktop](https://openfree.tools/eac-desktop) | Open-source desktop workbench built on DeepSeek Harness | 3.1K | MIT | [Website](https://osp.fyi/eac-desktop) · [GitHub](https://github.com/Ebony-Vinyl/EAC-Desktop) |
@@ -223,6 +224,7 @@ No published projects yet.
 | [Dossier](https://openfree.tools/dossier) | Your job search, on your own server. | 2.0K | AGPL-3.0 | [Website](https://dossier.aien.me/) · [GitHub](https://github.com/AienTech/dossier) |
 | [VibeOffice](https://openfree.tools/vibeoffice) | Free browser office suite for .docx, .xlsx and .pptx files | 1.4K | Apache-2.0 | [Website](https://vibeoffice.work/) · [GitHub](https://github.com/tcchen2026/VibeOffice) |
 | [EdenText](https://openfree.tools/edentext) | Browser-based word processor for .odt and .docx | 0.7K | AGPL-3.0 | [Website](https://osp.fyi/edentext) · [GitHub](https://github.com/stffnb/edentext) |
+| [Kept](https://openfree.tools/kept) | Fast, colorful, offline-first notes for web and mobile | 0.6K | AGPL-3.0 | [Website](https://keepitkept.xyz/) · [GitHub](https://github.com/ericerkz/kept) |
 | [quiet.md](https://openfree.tools/quiet-md) | Fast, quiet local notes | 0.2K | MIT | [Website](https://quiet.md/) · [GitHub](https://github.com/s1dashu/quiet-md) |
 
 <a id="category-system-device-utilities"></a>
@@ -243,7 +245,10 @@ No published projects yet.
 | [PhoneBox](https://openfree.tools/phonebox) | Turn an old Android phone into a desk panel and control deck | 3.2K | MIT | [Website](https://ersinkoc.github.io/phonebox/) · [GitHub](https://github.com/ersinkoc/phonebox) |
 | [Serie](https://openfree.tools/serie) | A rich, readable Git commit graph in your terminal | 2.2K | MIT | [Website](https://osp.fyi/serie) · [GitHub](https://github.com/lusingander/serie) |
 | [Prism](https://openfree.tools/prism) | Fast, free, open-source download manager | 1.7K | MIT | [Website](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
+| [FlowVision](https://openfree.tools/flowvision) | Open-source media browser for macOS | 1.5K | GPL-3.0 | [Website](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
 | [Raven](https://openfree.tools/raven-2) | A Windows your apps recognize. | 1.1K | Other | [Website](https://osp.fyi/raven) · [GitHub](https://github.com/mirkobrombin/raven) |
+| [Reims-Go](https://openfree.tools/reims-go) | GPU-accelerated macOS virtual machines for Windows | 1.0K | Apache-2.0 | [Website](https://github.com/Nwflower/Reims-Go) · [GitHub](https://github.com/Nwflower/Reims-Go) |
+| [TubeHaus](https://openfree.tools/tubehaus) | YouTube without Google looking over your shoulder. | 1.0K | AGPL-3.0 | [Website](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
 | [rustyfiles](https://openfree.tools/rustyfiles) | A fast file manager that never freezes | 0.6K | MIT | [Website](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 
 <a id="category-generative-media-design"></a>
@@ -276,6 +281,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [PhotoCraft](https://openfree.tools/photocraft) | The open-source image editor you already know how to use. | 62.7K | Apache-2.0 | [Website](https://github.com/storytold/photocraft) · [GitHub](https://github.com/storytold/photocraft) |
 | [Kornia](https://openfree.tools/kornia) | Differentiable computer vision for PyTorch | 11.6K | Apache-2.0 | [Website](https://github.com/kornia/kornia) · [GitHub](https://github.com/kornia/kornia) |
+| [Doory](https://openfree.tools/doory) | Self-hosted browser design editor with video export | 3.0K | Other | [Website](https://osp.fyi/doory) · [GitHub](https://github.com/shaongitbd/doory) |
 
 <a id="category-video-generation"></a>
 
@@ -602,6 +608,7 @@ No published projects yet.
 | [Apprise](https://openfree.tools/apprise) | One notification library for almost every service | 17.8K | BSD-2-Clause | [Website](https://osp.fyi/apprise) · [GitHub](https://github.com/caronc/apprise) |
 | [Worktrunk](https://openfree.tools/worktrunk) | Git worktrees as easy as branches for parallel AI agents | 9.3K | Other | [Website](https://worktrunk.dev/) · [GitHub](https://github.com/max-sixty/worktrunk) |
 | [Filee](https://openfree.tools/filee) | Drag. Drop. Converted. | 8.6K | MIT | [Website](https://filee.sh/) · [GitHub](https://github.com/KnifeLemon/Filee) |
+| [HolyArrs](https://openfree.tools/holyarrs) | One app for your whole media server | 3.1K | AGPL-3.0 | [Website](https://holyarrs.com/) · [GitHub](https://github.com/HolyArrs/HolyArrs) |
 | [Agent Autoloop](https://openfree.tools/agent-autoloop) | Background loop for CLI agents, asking only when needed | 3.0K | MIT | [Website](https://github.com/KKKKhazix/agent-autoloop) · [GitHub](https://github.com/KKKKhazix/agent-autoloop) |
 | [OpenCode Manager](https://openfree.tools/opencode-manager) | Self-hosted command center for OpenCode | 0.9K | MIT | [Website](https://osp.fyi/opencode-manager) · [GitHub](https://github.com/chriswritescode-dev/opencode-manager) |
 
@@ -647,6 +654,7 @@ No published projects yet.
 | [GhidraMCP](https://openfree.tools/ghidramcp) | MCP server for Ghidra reverse engineering | 11.7K | Apache-2.0 | [Website](https://github.com/LaurieWired/GhidraMCP) · [GitHub](https://github.com/LaurieWired/GhidraMCP) |
 | [Manufact](https://openfree.tools/manufact) | The MCP cloud for building, testing, and shipping MCP apps | 10.8K | MIT | [Website](https://manufact.com/) · [GitHub](https://github.com/mcp-use/mcp-use) |
 | [Craft Anything](https://openfree.tools/craft-anything) | Study any software, then build your own with AI | 9.7K | Apache-2.0 | [Website](https://github.com/storytold/craft-anything) · [GitHub](https://github.com/storytold/craft-anything) |
+| [mcp-go](https://openfree.tools/mcp-go) | Go library for building Model Context Protocol servers | 9.3K | MIT | [Website](https://osp.fyi/mcp-go) · [GitHub](https://github.com/mark3labs/mcp-go) |
 | [universal-modder](https://openfree.tools/universal-modder) | Let AI coding agents mod almost any PC game you own. | 8.6K | MIT | [Website](https://github.com/rehan-remade/universal-modder) · [GitHub](https://github.com/rehan-remade/universal-modder) |
 | [GenOffice](https://openfree.tools/genoffice) | Free, open-source AI office suite for desktop | 7.9K | Apache-2.0 | [Website](https://genoffice.ai/) · [GitHub](https://github.com/genspark-ai/genoffice) |
 | [agentgateway](https://openfree.tools/agentgateway) | High-performance gateway for service, LLM, and MCP traffic. | 5.8K | Apache-2.0 | [Website](https://agentgateway.dev/) · [GitHub](https://github.com/agentgateway/agentgateway) |
@@ -667,7 +675,9 @@ No published projects yet.
 | [GitLab MCP Server](https://openfree.tools/gitlab-mcp-server) | MCP server for GitLab projects, MRs, issues, and pipelines | 2.1K | MIT | [Website](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |
 | [earshot](https://openfree.tools/earshot) | Ears for coding agents: hear, review and make sound | 1.9K | MIT | [Website](https://github.com/Leonxlnx/earshot) · [GitHub](https://github.com/Leonxlnx/earshot) |
 | [Open Ontologies](https://openfree.tools/open-ontologies) | Plan ontology changes and prove every consequence. | 1.8K | MIT | [Website](https://tesseractsemantics.com/) · [GitHub](https://github.com/fabio-rovai/open-ontologies) |
+| [WebBrain](https://openfree.tools/webbrain) | Open-source AI browser agent with your choice of LLM | 1.8K | Other | [Website](https://osp.fyi/webbrain) · [GitHub](https://github.com/webbrain-one/webbrain) |
 | [Pinky](https://openfree.tools/pinky) | Let AI agents use your phone, with you in the loop. | 1.6K | Apache-2.0 | [Website](https://github.com/DIYgod/pinky) · [GitHub](https://github.com/DIYgod/pinky) |
+| [Captae](https://openfree.tools/captae) | Local media downloader and library with MCP access | 1.4K | AGPL-3.0 | [Website](https://github.com/sol1560/Captae) · [GitHub](https://github.com/sol1560/Captae) |
 | [矩媒 MatrixMedia](https://openfree.tools/matrixmedia) | Multi-platform video publishing for account matrices | 1.3K | GPL-2.0 | [Website](https://hanliang97.github.io/MatrixMedia/) · [GitHub](https://github.com/hanliang97/MatrixMedia) |
 | [Pomerado](https://openfree.tools/pomerado) | Turn any website into an API or MCP in minutes | 1.1K | MIT | [Website](https://github.com/Pomerado/pomerado) · [GitHub](https://github.com/Pomerado/pomerado) |
 | [mcp-for-blender-pro](https://openfree.tools/mcp-for-blender-pro) | AI assistant and MCP server for Blender | 1.0K | MIT | [Website](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
@@ -851,6 +861,7 @@ No published projects yet.
 | [GDevelop](https://openfree.tools/gdevelop) | Open-source no-code engine for 2D, 3D and multiplayer games | 27.6K | Other | [Website](https://github.com/4ian/GDevelop) · [GitHub](https://github.com/4ian/GDevelop) |
 | [EmDash](https://openfree.tools/emdash) | Open source Astro CMS for humans and agents | 13.8K | MIT | [Website](https://github.com/emdash-cms/emdash) · [GitHub](https://github.com/emdash-cms/emdash) |
 | [FlowGram.AI](https://openfree.tools/flowgram-ai) | Workflow development framework &amp; toolkit | 8.5K | MIT | [Website](https://flowgram.ai/) · [GitHub](https://github.com/bytedance/flowgram.ai) |
+| [MyGo](https://openfree.tools/mygo) | Desktop apps in Go with native UI or web frontend | 7.2K | MIT | [Website](https://osp.fyi/mygo) · [GitHub](https://github.com/egoist/mygo) |
 | [Exact](https://openfree.tools/exact) | Write once, run natively, test with AI agents | 4.2K | MIT | [Website](https://github.com/expo/exact) · [GitHub](https://github.com/expo/exact) |
 | [Pixeltable](https://openfree.tools/pixeltable) | Multimodal AI backend in one Python file | 1.7K | Apache-2.0 | [Website](https://docs.pixeltable.com/) · [GitHub](https://github.com/pixeltable/pixeltable) |
 | [Void](https://openfree.tools/void) | Build with Vite. Deploy with Void. | 0.3K | MIT | [Website](https://github.com/voidzero-dev/void) · [GitHub](https://github.com/voidzero-dev/void) |
@@ -871,6 +882,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [Open Notebook](https://openfree.tools/open-notebook) | Take Control of Your Research, Privately | 39.5K | MIT | [Website](https://www.open-notebook.ai/) · [GitHub](https://github.com/lfnovo/open-notebook) |
+| [Trilium Notes](https://openfree.tools/trilium-notes) | Hierarchical note-taking for large personal knowledge bases | 39.2K | AGPL-3.0 | [Website](https://osp.fyi/trilium) · [GitHub](https://github.com/TriliumNext/Trilium) |
 | [Folo](https://openfree.tools/folo) | AI RSS reader for articles, news, and podcasts | 39.2K | AGPL-3.0 | [Website](https://app.folo.is/) · [GitHub](https://github.com/RSSNext/Folo) |
 | [Tolaria](https://openfree.tools/tolaria) | A second brain for the AI era. Free forever. | 19.9K | AGPL-3.0 | [Website](https://tolaria.md/) · [GitHub](https://github.com/refactoringhq/tolaria) |
 | [Horizon](https://openfree.tools/horizon) | Your own AI-powered news radar | 12.3K | MIT | [Website](https://www.horizon1123.top/) · [GitHub](https://github.com/Thysrael/Horizon) |
@@ -1041,6 +1053,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [Kiri](https://openfree.tools/kiri) | A small, fast Docker-compatible container runtime | 14.5K | Apache-2.0 | [Website](https://runkiri.com/) · [GitHub](https://github.com/libracoder/kiri) |
 | [FlashMLA](https://openfree.tools/flashmla) | Optimized attention kernels for DeepSeek inference | 13.1K | MIT | [Website](https://github.com/deepseek-ai/FlashMLA) · [GitHub](https://github.com/deepseek-ai/FlashMLA) |
 | [CUDA Rust](https://openfree.tools/cuda-rust) | NVIDIA's CUDA platform for Rust | 3.9K | Apache-2.0 | [Website](https://nvidia.github.io/cuda-rust/) · [GitHub](https://github.com/NVIDIA/cuda-rust) |
 | [NVIDIA Kubernetes Engine](https://openfree.tools/nvke) | Managed Kubernetes for NVIDIA GPU infrastructure | 0.6K | Apache-2.0 | [Website](https://github.com/dsx-ai-factory/nvke) · [GitHub](https://github.com/dsx-ai-factory/nvke) |
@@ -1147,6 +1160,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [AutoClip](https://openfree.tools/autoclip) | One link, one click to publish-ready clips. | 11.0K | MIT | [Website](https://github.com/zhouxiaoka/autoclip) · [GitHub](https://github.com/zhouxiaoka/autoclip) |
 | [VidBee](https://openfree.tools/vidbee) | Download videos and create searchable transcripts locally. | 10.8K | MIT | [Website](https://vidbee.org/) · [GitHub](https://github.com/nexmoe/VidBee) |
+| [Clipy](https://openfree.tools/clipy) | Open-source AI-native screen recorder for agents | 1.7K | Apache-2.0 | [Website](https://osp.fyi/clipy) · [GitHub](https://github.com/clipy-recorder/clipy) |
 | [Lapian Notes](https://openfree.tools/lapian-notes) | Turn a film into an editable breakdown notebook | 0.8K | MIT | [Website](https://discord.gg/uT6xryBX9w) · [GitHub](https://github.com/bkingfilm/lapian-notes) |
 
 <a id="category-robotics-embodied-intelligence"></a>
