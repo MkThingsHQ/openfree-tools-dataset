@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**489 个项目 · 83 个二级分类 · 每日同步**
+**496 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -195,6 +195,7 @@
 | [VidBee](https://openfree.tools/zh/vidbee) | 下载视频并在本机生成可搜索的转录文本。 | 10.8K | MIT | [官网](https://vidbee.org/) · [GitHub](https://github.com/nexmoe/VidBee) |
 | [Hex](https://openfree.tools/zh/hex) | 说话，它便出现。 | 2.7K | MIT | [官网](https://github.com/anomalyco/hex) · [GitHub](https://github.com/anomalyco/hex) |
 | [NeonClipping](https://openfree.tools/zh/neonclipping) | 粘贴链接，约 2 分钟获得带字幕的 9:16 片段 | 2.4K | MIT | [官网](https://github.com/iamajmeena/neonclipping) · [GitHub](https://github.com/iamajmeena/neonclipping) |
+| [Luna Translator](https://openfree.tools/zh/luna-translator) | 实时语音同传，生成字幕与译音 | 1.9K | Apache-2.0 | [官网](https://osp.fyi/luna-translator) · [GitHub](https://github.com/VUILabsAI/Luna-Translator) |
 | [Transub Player](https://openfree.tools/zh/transub-player) | 打开视频，字幕随后跟上。 | 1.2K | — | [官网](https://www.transub.cc/) · [GitHub](https://github.com/dlsandy/Transub-Player) |
 
 <a id="category-search-answer-engines"></a>
@@ -236,7 +237,9 @@
 | [DiscordChatExporter](https://openfree.tools/zh/discordchatexporter) | 将 Discord 频道历史导出为文件 | 12.5K | MIT | [官网](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
 | [Nginx UI](https://openfree.tools/zh/nginx-ui) | 用于管理 Nginx 的 Web 控制面板 | 11.9K | AGPL-3.0 | [官网](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
 | [Homer](https://openfree.tools/zh/homer) | 面向服务器的简洁静态首页 | 11.7K | Apache-2.0 | [官网](https://osp.fyi/homer) · [GitHub](https://github.com/homer-dashboard/homer) |
+| [ApkStart](https://openfree.tools/zh/apkstart) | 在 Windows 上把 Android 应用当作原生软件运行 | 10.9K | MIT | [官网](https://osp.fyi/apkstart) · [GitHub](https://github.com/RoutineMiku/apkstart) |
 | [Windhawk](https://openfree.tools/zh/windhawk) | Windows 程序的自定义应用市场 | 10.0K | GPL-3.0 | [官网](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) |
+| [FileBrowser Quantum](https://openfree.tools/zh/filebrowser-quantum) | 最佳免费自托管网页文件管理器 | 9.4K | Apache-2.0 | [官网](https://osp.fyi/filebrowser) · [GitHub](https://github.com/gtsteffaniak/filebrowser) |
 | [Floccus](https://openfree.tools/zh/floccus) | 在浏览器和设备间私密同步书签 | 8.7K | MPL-2.0 | [官网](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
 | [Zen](https://openfree.tools/zh/zen) | 系统级广告拦截与隐私防护 | 4.5K | MIT | [官网](https://osp.fyi/zen-desktop) · [GitHub](https://github.com/irbis-sh/zen-desktop) |
 | [Search](https://openfree.tools/zh/search) | 小巧安静的 macOS WebKit 浏览器 | 4.2K | MIT | [官网](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
@@ -303,6 +306,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [Recordly](https://openfree.tools/zh/recordly) | 开源屏幕录制与编辑工具，制作精美演示 | 33.9K | Other | [官网](https://github.com/webadderallorg/Recordly) · [GitHub](https://github.com/webadderallorg/Recordly) |
+| [video-use](https://openfree.tools/zh/video-use) | 用编程智能体剪辑视频 | 31.8K | MIT | [官网](https://video-use.com/) · [GitHub](https://github.com/browser-use/video-use) |
 | [VideoLingo](https://openfree.tools/zh/videolingo) | Netflix 级字幕切割、翻译、对齐与配音，一键全自动视频本地化 AI 字幕组 | 18.7K | Apache-2.0 | [官网](https://docs.videolingo.io/) · [GitHub](https://github.com/Huanshere/VideoLingo) |
 | [Concat](https://openfree.tools/zh/concat) | 免费开源的 CapCut 替代方案 | 10.9K | AGPL-3.0 | [官网](https://concat.standalones.org/) · [GitHub](https://github.com/jub0t/Concat) |
 | [raea](https://openfree.tools/zh/raea) | 用 AI 写 React 与 TypeScript，在本地 GPU 渲染视频、动态图形、3D 和游戏 | 4.5K | Other | [官网](https://raea.io/) · [GitHub](https://github.com/shinyobjectz/raea) |
@@ -322,6 +326,7 @@
 | [VoxCPM](https://openfree.tools/zh/voxcpm) | 富有表现力的多语言文本转语音 | 39.9K | Apache-2.0 | [官网](https://voxcpm.com/) · [GitHub](https://github.com/OpenBMB/VoxCPM) |
 | [Chatterbox](https://openfree.tools/zh/chatterbox) | 开源文本转语音与语音克隆模型系列 | 28.1K | MIT | [官网](https://osp.fyi/chatterbox) · [GitHub](https://github.com/resemble-ai/chatterbox) |
 | [VideoLingo](https://openfree.tools/zh/videolingo) | Netflix 级字幕切割、翻译、对齐与配音，一键全自动视频本地化 AI 字幕组 | 18.7K | Apache-2.0 | [官网](https://docs.videolingo.io/) · [GitHub](https://github.com/Huanshere/VideoLingo) |
+| [Sophon-Realtime](https://openfree.tools/zh/sophon-realtime) | 开放全双工语音模型，听懂语气并以语气回应 | 0.7K | Apache-2.0 | [官网](https://osp.fyi/sophon-realtime) · [GitHub](https://github.com/adventists-ai/sophon-realtime) |
 
 <a id="category-music-audio-generation"></a>
 
@@ -337,6 +342,7 @@
 | --- | --- | ---: | --- | --- |
 | [Pascal Editor](https://openfree.tools/zh/pascal-editor) | 开源、本地优先的 3D 建筑编辑器 | 25.0K | MIT | [官网](https://githubrepo.cloud/repo/pascalorg/editor?utm_source=x#badge) · [GitHub](https://github.com/pascalorg/editor) |
 | [腾讯混元3D](https://openfree.tools/zh/hunyuan3d) | 一站式3D内容AI创作平台 | 15.0K | Other | [官网](https://3d.hunyuan.tencent.com/) · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) |
+| [COLMAP](https://openfree.tools/zh/colmap) | 通用 SfM 与 MVS 三维重建流水线 | 13.3K | Other | [官网](https://osp.fyi/colmap) · [GitHub](https://github.com/colmap/colmap) |
 | [Chili3D](https://openfree.tools/zh/chili3d) | 面向 AI、参数化与直接建模的浏览器 3D CAD | 5.0K | AGPL-3.0 | [官网](https://osp.fyi/chili3d) · [GitHub](https://github.com/xiangechen/chili3d) |
 | [OpenMVS](https://openfree.tools/zh/openmvs) | 从相机位姿与稀疏点云生成带纹理三维网格 | 4.2K | AGPL-3.0 | [官网](https://osp.fyi/openmvs) · [GitHub](https://github.com/cdcseacave/openMVS) |
 | [mcp-for-blender-pro](https://openfree.tools/zh/mcp-for-blender-pro) | Blender 的 AI 助手与 MCP 服务器 | 1.0K | MIT | [官网](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
@@ -609,6 +615,7 @@
 | [Filee](https://openfree.tools/zh/filee) | 拖拽，放下，转换完成。 | 8.6K | MIT | [官网](https://filee.sh/) · [GitHub](https://github.com/KnifeLemon/Filee) |
 | [HolyArrs](https://openfree.tools/zh/holyarrs) | 一站式管理整个媒体服务器的应用 | 3.1K | AGPL-3.0 | [官网](https://holyarrs.com/) · [GitHub](https://github.com/HolyArrs/HolyArrs) |
 | [Agent Autoloop](https://openfree.tools/zh/agent-autoloop) | 让命令行 Agent 在后台自己接活、跟进到底 | 3.0K | MIT | [官网](https://github.com/KKKKhazix/agent-autoloop) · [GitHub](https://github.com/KKKKhazix/agent-autoloop) |
+| [outlookEmail](https://openfree.tools/zh/outlookemail) | 多邮箱账号统一管理与邮件转发工具 | 1.9K | — | [官网](https://github.com/assast/outlookEmail) · [GitHub](https://github.com/assast/outlookEmail) |
 | [OpenCode Manager](https://openfree.tools/zh/opencode-manager) | 面向 OpenCode 的自托管命令中心 | 0.9K | MIT | [官网](https://osp.fyi/opencode-manager) · [GitHub](https://github.com/chriswritescode-dev/opencode-manager) |
 
 <a id="category-voice-agents"></a>
