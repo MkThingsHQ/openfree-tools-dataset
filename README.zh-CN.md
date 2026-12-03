@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**496 个项目 · 83 个二级分类 · 每日同步**
+**497 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -1090,7 +1090,9 @@
 
 ### 客户支持与服务
 
-暂无已发布项目。
+| 项目 | 简介 | Stars | 许可证 | 链接 |
+| --- | --- | ---: | --- | --- |
+| [Fider](https://openfree.tools/zh/fider) | 收集并排序反馈的开放平台 | 4.6K | AGPL-3.0 | [官网](https://osp.fyi/fider) · [GitHub](https://github.com/getfider/fider) |
 
 <a id="category-sales-marketing-automation"></a>
 

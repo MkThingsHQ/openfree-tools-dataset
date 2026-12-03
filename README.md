@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**496 projects · 83 subcategories · Synced daily**
+**497 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -1091,7 +1091,9 @@ No published projects yet.
 
 ### Customer Support &amp; Service
 
-No published projects yet.
+| Project | Description | Stars | License | Links |
+| --- | --- | ---: | --- | --- |
+| [Fider](https://openfree.tools/fider) | Open platform to collect and prioritize feedback | 4.6K | AGPL-3.0 | [Website](https://osp.fyi/fider) · [GitHub](https://github.com/getfider/fider) |
 
 <a id="category-sales-marketing-automation"></a>
 

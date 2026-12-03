@@ -10412,6 +10412,50 @@
       ]
     },
     {
+      "id": "963e285d-f278-477e-adff-268579fd67e9",
+      "slug": "fider",
+      "name": "Fider",
+      "nameZh": "Fider",
+      "tagline": "Open platform to collect and prioritize feedback",
+      "taglineZh": "收集并排序反馈的开放平台",
+      "description": "Fider is a feedback portal for feature requests and suggestions. It gives customers one place to post ideas and vote on what matters, helping teams collect and prioritize feedback instead of scattering input across multiple channels.",
+      "descriptionZh": "Fider 是一个用于功能请求和建议的反馈门户，让客户在一个地方发布想法并投票表达优先级，帮助团队集中收集和排序反馈，而不是把意见分散在多个渠道。它也提供由创建者全托管的 Fider Cloud 选项。",
+      "content": "## Overview\n\nFider is a feedback portal for feature requests and suggestions\\. Customers can post ideas and vote on what matters to them, giving product teams a single place to collect and prioritize feedback\\. A managed Fider Cloud option is also available for teams that do not want to handle updates and patches themselves\\.\n\n## Key Features\n\n- Single portal for customers to submit feature requests and suggestions\\.\n- Voting helps teams see and prioritize what matters to customers\\.\n- Fider Cloud provides a fully managed option that handles software updates and patches\\.\n- Self\\-hosted option installs on your own servers and infrastructure at no cost\\.\n- Focused on feedback collection rather than full product management or help desk functions\\.\n\n## Use Cases\n\n- Product teams that want to collect customer feature requests in a dedicated place\\.\n- Teams prioritizing roadmap ideas based on customer votes and suggestions\\.\n- Organizations that need to self\\-host feedback data on their own infrastructure\\.\n- Teams that prefer a managed service for updates and patches\\.\n\n## Getting Started\n\n- Sign up for Fider Cloud to use the fully managed version\\.\n- Follow the self\\-hosted guide in the documentation to install Fider on your own servers\\.\n- Try the live demo to see how the portal looks and feels\\.\n\n## Deployment & Requirements\n\n- Self\\-hosted deployments require your own servers and infrastructure\\.\n- Self\\-hosters are responsible for managing updates and patches\\.\n\n## Before You Adopt\n\n- License: AGPL\\-3\\.0\\. Review its terms before using, modifying, or distributing the project\\.\n- Self\\-hosting is free but the operator is responsible for all operational tasks\\.\n- Using Fider Cloud means relying on the creators to manage software updates and patches\\.",
+      "contentZh": "## 项目简介\n\nFider 是一个用于功能请求和建议的反馈门户。客户可以发布想法并就有意义的建议投票，产品团队因此能在同一处收集并排序反馈。Fider 还提供 Fider Cloud 托管选项，适合不想自行处理更新和补丁的团队。\n\n## 核心功能\n\n- 提供单一门户，供客户提交功能请求和建议。\n- 通过投票帮助团队了解并排序客户关注的重点。\n- Fider Cloud 为完全托管选项，由创建者负责软件更新和补丁。\n- 自托管版本可安装在自有服务器和基础设施上，且完全免费。\n- 聚焦反馈收集，而不是完整的产品管理套件或帮助台。\n\n## 适用场景\n\n- 希望将客户功能请求集中收集的产品团队。\n- 需要依据客户投票和建议来排序路线图想法。\n- 需要把反馈数据自托管在自有基础设施上的组织。\n- 希望使用托管服务来处理更新和补丁的团队。\n\n## 快速开始\n\n- 注册 Fider Cloud，使用完全托管版本。\n- 按照文档中的自托管指南，在自有服务器上安装 Fider。\n- 访问在线演示，了解门户的外观和使用体验。\n\n## 部署与要求\n\n- 自托管部署需要自有服务器和基础设施。\n- 自托管者需自行管理更新和补丁。\n\n## 采用前须知\n\n- 许可证：AGPL\\-3\\.0。在使用、修改或分发项目前，请确认其具体条款。",
+      "websiteUrl": "https://osp.fyi/fider",
+      "repositoryUrl": "https://github.com/getfider/fider",
+      "repositoryHomepageUrl": "https://fider.io/",
+      "license": "AGPL-3.0",
+      "primaryLanguage": "Go",
+      "topics": [
+        "customer",
+        "feature-request",
+        "feedback",
+        "ideas",
+        "suggestions"
+      ],
+      "stars": 4644,
+      "repositoryCreatedAt": "2017-01-17T22:55:19.000Z",
+      "pushedAt": "2026-12-02T18:29:02.000Z",
+      "repositoryFetchedAt": "2026-12-03T00:52:37.004Z",
+      "archived": false,
+      "selfHosted": "yes",
+      "sourceType": "x_post",
+      "sourceUrl": "https://x.com/GithubProjects/status/2128193990558450130",
+      "faviconUrl": "/api/storage/file?key=listings%2F963e285d-f278-477e-adff-268579fd67e9%2Ffavicon%2F5ae1f153-5361-4c8a-a04e-28a941abc131-favicon.png",
+      "screenshotUrl": "/api/storage/file?key=listings%2F963e285d-f278-477e-adff-268579fd67e9%2Fscreenshot%2F4462b95e-b8af-44ab-b66e-fceba5212d12-screenshot.png",
+      "publishedAt": "2026-12-03T00:57:56.998Z",
+      "updatedAt": "2026-12-03T00:57:56.998Z",
+      "categoryIds": [
+        "cat-business-support"
+      ],
+      "tagIds": [
+        "tag-cloud-hosted",
+        "tag-customer-support",
+        "tag-self-hosted"
+      ]
+    },
+    {
       "id": "66cc246a-9136-4251-b7b9-86d04c8d97de",
       "slug": "filebrowser-quantum",
       "name": "FileBrowser Quantum",
