@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**497 projects · 83 subcategories · Synced daily**
+**502 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -156,6 +156,7 @@ No sponsors yet.
 | --- | --- | ---: | --- | --- |
 | [OpenClaw](https://openfree.tools/openclaw) | The AI that really does things. | 390.5K | Other | [Website](https://openclaw.ai/) · [GitHub](https://github.com/openclaw/openclaw) |
 | [Mole](https://openfree.tools/mole) | Cleanup, software, and status for your Mac. | 72.0K | GPL-3.0 | [Website](https://mole.fit/) · [GitHub](https://github.com/tw93/Mole) |
+| [SurfSense](https://openfree.tools/surfsense) | The air-gapped, open-source NotebookLM alternative. | 16.3K | Other | [Website](https://www.surfsense.com/) · [GitHub](https://github.com/MODSetter/SurfSense) |
 | [Inbox Zero](https://openfree.tools/inbox-zero) | Open-source AI email assistant to reach inbox zero fast | 12.6K | Other | [Website](https://getinboxzero.com/) · [GitHub](https://github.com/elie222/inbox-zero) |
 | [OpenWhispr](https://openfree.tools/openwhispr) | Privacy-first voice-to-text dictation and meeting notes | 9.6K | MIT | [Website](https://openwhispr.com/) · [GitHub](https://github.com/OpenWhispr/openwhispr) |
 | [Open Duet](https://openfree.tools/open-duet) | Self-hosted AI coworkers with memory and approvals | 6.0K | Apache-2.0 | [Website](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
@@ -234,6 +235,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [TinyGo](https://openfree.tools/tinygo) | Go compiler for microcontrollers, WebAssembly, and CLI tools | 18.2K | Other | [Website](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
 | [CleanYourTV](https://openfree.tools/cleanyourtv) | Your TV, minus the ads. | 12.8K | Other | [Website](https://cleanyour.tv/) · [GitHub](https://github.com/Gathin23/cleanyourtv) |
 | [DiscordChatExporter](https://openfree.tools/discordchatexporter) | Export Discord channel history to files | 12.5K | MIT | [Website](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
 | [Nginx UI](https://openfree.tools/nginx-ui) | Web-based control panel for Nginx | 11.9K | AGPL-3.0 | [Website](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
@@ -314,6 +316,7 @@ No published projects yet.
 | [Clypra](https://openfree.tools/clypra) | Hardware-accelerated native video editor | 3.4K | MIT | [Website](https://clypra.abdulkabirmusa.com/) · [GitHub](https://github.com/AIEraDev/Clypra) |
 | [RGB MoCap](https://openfree.tools/rgb-mocap) | Turn video into editable human animation locally | 3.1K | Other | [Website](https://osp.fyi/toyxyz-rgbmocap) · [GitHub](https://github.com/toyxyz/toyxyz_RGBMocap) |
 | [ManimGX](https://openfree.tools/manimgx) | Blazingly fast 3D animation engine for agents | 2.1K | MIT | [Website](https://manimgx.academa.ai/) · [GitHub](https://github.com/academa-labs/manimgx) |
+| [Editroom](https://openfree.tools/editroom) | Fast and powerful video editing for Mac | 1.9K | MIT | [Website](https://robbietilton.com/editroom) · [GitHub](https://github.com/robbietilton/Editroom) |
 | [CorridorKey 2.0](https://openfree.tools/corridorkey-2-0) | One-click chroma keying for green and blue screens | 1.1K | Other | [Website](https://corridorkey.com/) · [GitHub](https://github.com/nikopueringer/CorridorKey2.0) |
 | [AudioGhost](https://openfree.tools/audioghost) | Pull any sound out of audio or video | 0.8K | Other | [Website](https://audioghost.suixu.ai/) · [GitHub](https://github.com/0x0funky/audioghost-ai) |
 
@@ -580,6 +583,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [OpenMontage](https://openfree.tools/openmontage) | The open-source, agentic video production system | 61.5K | AGPL-3.0 | [Website](https://www.openmontage.video/) · [GitHub](https://github.com/calesthio/OpenMontage) |
+| [OhMyGame](https://openfree.tools/ohmygame) | The open-source studio for making games with AI. | 5.2K | Apache-2.0 | [Website](https://osp.fyi/ohmygame) · [GitHub](https://github.com/WhiteTowerAI/ohmygame) |
 | [Omnara](https://openfree.tools/omnara) | Open-source managed agent platform | 3.2K | Apache-2.0 | [Website](https://www.omnara.com/) · [GitHub](https://github.com/omnara-ai/omnara) |
 | [OpenComputer](https://openfree.tools/opencomputer) | The platform for long-running agents. | 0.6K | Apache-2.0 | [Website](https://opencomputer.dev/) · [GitHub](https://github.com/diggerhq/opencomputer) |
 
@@ -677,6 +681,7 @@ No published projects yet.
 | [Mailflare](https://openfree.tools/mailflare) | Professional email for individuals and teams | 3.6K | AGPL-3.0 | [Website](https://mailflare.co/) · [GitHub](https://github.com/hieunc229/mailflare) |
 | [Agent Toolkit for AWS](https://openfree.tools/agent-toolkit-for-aws) | AWS-supported MCP servers, skills, and plugins for agents | 3.0K | Apache-2.0 | [Website](https://github.com/aws/agent-toolkit-for-aws) · [GitHub](https://github.com/aws/agent-toolkit-for-aws) |
 | [open-computer-use](https://openfree.tools/open-computer-use) | Open-source Computer Use service wrapped as MCP | 2.6K | MIT | [Website](https://github.com/iFurySt/open-computer-use) · [GitHub](https://github.com/iFurySt/open-computer-use) |
+| [Memanto](https://openfree.tools/memanto) | Memory that AI agents love. | 2.5K | Apache-2.0 | [Website](https://osp.fyi/memanto) · [GitHub](https://github.com/moorcheh-ai/memanto) |
 | [Doop](https://openfree.tools/doop) | Design with AI agents on a live shared canvas | 2.2K | AGPL-3.0 | [Website](https://doop.design/) · [GitHub](https://github.com/kgoedecke/doop) |
 | [boss-agent-cli](https://openfree.tools/boss-agent-cli) | BOSS Zhipin CLI for humans and AI agents | 2.2K | MIT | [Website](https://can4hou6joeng4.github.io/boss-agent-cli/) · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) |
 | [GitLab MCP Server](https://openfree.tools/gitlab-mcp-server) | MCP server for GitLab projects, MRs, issues, and pipelines | 2.1K | MIT | [Website](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |

@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**497 个项目 · 83 个二级分类 · 每日同步**
+**502 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -155,6 +155,7 @@
 | --- | --- | ---: | --- | --- |
 | [OpenClaw](https://openfree.tools/zh/openclaw) | 真正能做事的AI | 390.5K | Other | [官网](https://openclaw.ai/) · [GitHub](https://github.com/openclaw/openclaw) |
 | [Mole](https://openfree.tools/zh/mole) | Mac 清理、软件管理与实时状态 | 72.0K | GPL-3.0 | [官网](https://mole.fit/) · [GitHub](https://github.com/tw93/Mole) |
+| [SurfSense](https://openfree.tools/zh/surfsense) | 离线、开源的 NotebookLM 替代品 | 16.3K | Other | [官网](https://www.surfsense.com/) · [GitHub](https://github.com/MODSetter/SurfSense) |
 | [Inbox Zero](https://openfree.tools/zh/inbox-zero) | 开源 AI 邮件助手，快速实现收件箱清零 | 12.6K | Other | [官网](https://getinboxzero.com/) · [GitHub](https://github.com/elie222/inbox-zero) |
 | [OpenWhispr](https://openfree.tools/zh/openwhispr) | 隐私优先的语音转文字与会议笔记 | 9.6K | MIT | [官网](https://openwhispr.com/) · [GitHub](https://github.com/OpenWhispr/openwhispr) |
 | [Open Duet](https://openfree.tools/zh/open-duet) | 可自托管的 AI 同事，带记忆与审批 | 6.0K | Apache-2.0 | [官网](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
@@ -233,6 +234,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [TinyGo](https://openfree.tools/zh/tinygo) | 面向微控制器、WebAssembly 和命令行工具的 Go 编译器 | 18.2K | Other | [官网](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
 | [CleanYourTV](https://openfree.tools/zh/cleanyourtv) | 让电视告别广告。 | 12.8K | Other | [官网](https://cleanyour.tv/) · [GitHub](https://github.com/Gathin23/cleanyourtv) |
 | [DiscordChatExporter](https://openfree.tools/zh/discordchatexporter) | 将 Discord 频道历史导出为文件 | 12.5K | MIT | [官网](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
 | [Nginx UI](https://openfree.tools/zh/nginx-ui) | 用于管理 Nginx 的 Web 控制面板 | 11.9K | AGPL-3.0 | [官网](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
@@ -313,6 +315,7 @@
 | [Clypra](https://openfree.tools/zh/clypra) | 硬件加速的原生视频编辑器 | 3.4K | MIT | [官网](https://clypra.abdulkabirmusa.com/) · [GitHub](https://github.com/AIEraDev/Clypra) |
 | [RGB MoCap](https://openfree.tools/zh/rgb-mocap) | 本地 AI 将普通视频转为可编辑人体动画 | 3.1K | Other | [官网](https://osp.fyi/toyxyz-rgbmocap) · [GitHub](https://github.com/toyxyz/toyxyz_RGBMocap) |
 | [ManimGX](https://openfree.tools/zh/manimgx) | 面向智能体的极速 3D 动画引擎 | 2.1K | MIT | [官网](https://manimgx.academa.ai/) · [GitHub](https://github.com/academa-labs/manimgx) |
+| [Editroom](https://openfree.tools/zh/editroom) | Mac 上快速强大的视频剪辑工具 | 1.9K | MIT | [官网](https://robbietilton.com/editroom) · [GitHub](https://github.com/robbietilton/Editroom) |
 | [CorridorKey 2.0](https://openfree.tools/zh/corridorkey-2-0) | 一键完成绿幕与蓝幕抠像 | 1.1K | Other | [官网](https://corridorkey.com/) · [GitHub](https://github.com/nikopueringer/CorridorKey2.0) |
 | [AudioGhost](https://openfree.tools/zh/audioghost) | 从音频或视频中提取任意声音 | 0.8K | Other | [官网](https://audioghost.suixu.ai/) · [GitHub](https://github.com/0x0funky/audioghost-ai) |
 
@@ -579,6 +582,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [OpenMontage](https://openfree.tools/zh/openmontage) | 开源、智能体驱动的视频制作系统 | 61.5K | AGPL-3.0 | [官网](https://www.openmontage.video/) · [GitHub](https://github.com/calesthio/OpenMontage) |
+| [OhMyGame](https://openfree.tools/zh/ohmygame) | 用 AI 制作游戏的开源工作室 | 5.2K | Apache-2.0 | [官网](https://osp.fyi/ohmygame) · [GitHub](https://github.com/WhiteTowerAI/ohmygame) |
 | [Omnara](https://openfree.tools/zh/omnara) | 开源托管式智能体平台 | 3.2K | Apache-2.0 | [官网](https://www.omnara.com/) · [GitHub](https://github.com/omnara-ai/omnara) |
 | [OpenComputer](https://openfree.tools/zh/opencomputer) | 面向长期运行智能体的平台。 | 0.6K | Apache-2.0 | [官网](https://opencomputer.dev/) · [GitHub](https://github.com/diggerhq/opencomputer) |
 
@@ -676,6 +680,7 @@
 | [Mailflare](https://openfree.tools/zh/mailflare) | 面向个人与团队的专业邮箱 | 3.6K | AGPL-3.0 | [官网](https://mailflare.co/) · [GitHub](https://github.com/hieunc229/mailflare) |
 | [Agent Toolkit for AWS](https://openfree.tools/zh/agent-toolkit-for-aws) | AWS 官方支持的 MCP 服务器、技能与插件，助力 AI 编码代理 | 3.0K | Apache-2.0 | [官网](https://github.com/aws/agent-toolkit-for-aws) · [GitHub](https://github.com/aws/agent-toolkit-for-aws) |
 | [open-computer-use](https://openfree.tools/zh/open-computer-use) | 以 MCP 封装的开源 Computer Use 服务 | 2.6K | MIT | [官网](https://github.com/iFurySt/open-computer-use) · [GitHub](https://github.com/iFurySt/open-computer-use) |
+| [Memanto](https://openfree.tools/zh/memanto) | AI 智能体钟爱的记忆层。 | 2.5K | Apache-2.0 | [官网](https://osp.fyi/memanto) · [GitHub](https://github.com/moorcheh-ai/memanto) |
 | [Doop](https://openfree.tools/zh/doop) | 在共享画布上与 AI 智能体实时设计 | 2.2K | AGPL-3.0 | [官网](https://doop.design/) · [GitHub](https://github.com/kgoedecke/doop) |
 | [boss-agent-cli](https://openfree.tools/zh/boss-agent-cli) | 面向真人与 AI Agent 的 BOSS 直聘 CLI | 2.2K | MIT | [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) |
 | [GitLab MCP Server](https://openfree.tools/zh/gitlab-mcp-server) | 连接 AI 客户端与 GitLab 的 MCP 服务器 | 2.1K | MIT | [官网](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |
