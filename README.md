@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**502 projects · 83 subcategories · Synced daily**
+**513 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -222,6 +222,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [OfficeCLI](https://openfree.tools/officecli) | Office suite purpose-built for AI agents | 32.8K | Apache-2.0 | [Website](https://officecli.ai/) · [GitHub](https://github.com/iOfficeAI/OfficeCLI) |
 | [WordCraft](https://openfree.tools/wordcraft) | Fast, open-source word processing, rebuilt in pure Rust. | 13.8K | Apache-2.0 | [Website](https://github.com/storytold/wordcraft) · [GitHub](https://github.com/storytold/wordcraft) |
+| [Maily](https://openfree.tools/maily) | Opinionated editor for beautiful, mobile-ready emails | 4.0K | MIT | [Website](https://osp.fyi/maily-to) · [GitHub](https://github.com/arikchakma/maily.to) |
 | [Wenyi](https://openfree.tools/wenyi) | Bring literature into your language with whole-book context. | 2.8K | MIT | [Website](https://github.com/BigDawnGhost/wenyi) · [GitHub](https://github.com/BigDawnGhost/wenyi) |
 | [Dossier](https://openfree.tools/dossier) | Your job search, on your own server. | 2.0K | AGPL-3.0 | [Website](https://dossier.aien.me/) · [GitHub](https://github.com/AienTech/dossier) |
 | [VibeOffice](https://openfree.tools/vibeoffice) | Free browser office suite for .docx, .xlsx and .pptx files | 1.4K | Apache-2.0 | [Website](https://vibeoffice.work/) · [GitHub](https://github.com/tcchen2026/VibeOffice) |
@@ -248,6 +249,8 @@ No published projects yet.
 | [Search](https://openfree.tools/search) | A small, quiet WebKit browser for macOS | 4.2K | MIT | [Website](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
 | [xnulinux](https://openfree.tools/xnulinux) | Run macOS userspace on Linux without a hypervisor | 3.4K | Other | [Website](https://osp.fyi/xnulinux) · [GitHub](https://github.com/AFK-surf/xnulinux) |
 | [PhoneBox](https://openfree.tools/phonebox) | Turn an old Android phone into a desk panel and control deck | 3.2K | MIT | [Website](https://ersinkoc.github.io/phonebox/) · [GitHub](https://github.com/ersinkoc/phonebox) |
+| [WSM](https://openfree.tools/wsm) | Run macOS apps on Windows, WSL-style | 3.2K | — | [Website](https://osp.fyi/wsm) · [GitHub](https://github.com/mxhm11cr/WSM) |
+| [serve-sim](https://openfree.tools/serve-sim) | The npx serve of Apple Simulators. | 3.0K | Apache-2.0 | [Website](https://osp.fyi/serve-sim) · [GitHub](https://github.com/EvanBacon/serve-sim) |
 | [Serie](https://openfree.tools/serie) | A rich, readable Git commit graph in your terminal | 2.2K | MIT | [Website](https://osp.fyi/serie) · [GitHub](https://github.com/lusingander/serie) |
 | [Prism](https://openfree.tools/prism) | Fast, free, open-source download manager | 1.7K | MIT | [Website](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
 | [FlowVision](https://openfree.tools/flowvision) | Open-source media browser for macOS | 1.5K | GPL-3.0 | [Website](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
@@ -255,6 +258,7 @@ No published projects yet.
 | [Reims-Go](https://openfree.tools/reims-go) | GPU-accelerated macOS virtual machines for Windows | 1.0K | Apache-2.0 | [Website](https://github.com/Nwflower/Reims-Go) · [GitHub](https://github.com/Nwflower/Reims-Go) |
 | [TubeHaus](https://openfree.tools/tubehaus) | YouTube without Google looking over your shoulder. | 1.0K | AGPL-3.0 | [Website](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
 | [rustyfiles](https://openfree.tools/rustyfiles) | A fast file manager that never freezes | 0.6K | MIT | [Website](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
+| [Fresher](https://openfree.tools/fresher) | See what fills your developer Mac and reclaim space safely. | 0.5K | Apache-2.0 | [Website](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
 
 <a id="category-generative-media-design"></a>
 
@@ -299,6 +303,7 @@ No published projects yet.
 | [OpenMotion](https://openfree.tools/openmotion) | Recreate reference videos with your own agent and brand kit | 15.6K | Apache-2.0 | [Website](https://osp.fyi/openmotion) · [GitHub](https://github.com/nexu-io/openmotion) |
 | [OpenFilm](https://openfree.tools/openfilm) | The open source AI video agent. | 6.1K | MIT | [Website](https://openfilm.dev/) · [GitHub](https://github.com/openfilm/openfilm) |
 | [AI Short Video Factory](https://openfree.tools/ai-short-video-factory) | Create more. Edit less. | 5.8K | AGPL-3.0 | [Website](https://short-video-factory.yils.blog/) · [GitHub](https://github.com/YILS-LIN/short-video-factory) |
+| [fframes](https://openfree.tools/fframes) | Render videos from Rust code, one SVG frame at a time | 5.2K | MIT | [Website](https://osp.fyi/fframes) · [GitHub](https://github.com/dmtrKovalenko/fframes) |
 | [LemoOpuscar](https://openfree.tools/lemo-opuscar) | Reusable style prompts and code-made short films | 5.0K | MIT | [Website](https://github.com/lemomo-ai/lemo-opuscar) · [GitHub](https://github.com/lemomo-ai/lemo-opuscar) |
 | [FreeVideo](https://openfree.tools/freevideo) | Make videos on the computer you already own | 4.7K | Apache-2.0 | [Website](https://osp.fyi/freevideo) · [GitHub](https://github.com/FlashML-org/FreeVideo) |
 
@@ -466,6 +471,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [Faker](https://openfree.tools/faker) | Generate fake data for Python tests and databases. | 19.5K | MIT | [Website](https://osp.fyi/faker) · [GitHub](https://github.com/joke2k/faker) |
 | [e2e](https://openfree.tools/e2e) | AI-assisted end-to-end testing for web and mobile apps | 11.9K | Apache-2.0 | [Website](https://tester.army/e2e) · [GitHub](https://github.com/tester-army/e2e) |
 
 <a id="category-debugging-program-repair"></a>
@@ -537,8 +543,10 @@ No published projects yet.
 | [elizaOS](https://openfree.tools/elizaos) | Open-source TypeScript framework for autonomous AI agents | 19.8K | MIT | [Website](https://osp.fyi/eliza) · [GitHub](https://github.com/elizaOS/eliza) |
 | [RocketRide](https://openfree.tools/rocketride) | Open-source AI pipeline engine for LLM workflows | 18.8K | MIT | [Website](https://github.com/rocketride-org/rocketride-server) · [GitHub](https://github.com/rocketride-org/rocketride-server) |
 | [Browser Harness](https://openfree.tools/browser-harness) | Self-healing browser agents built directly on CDP | 18.1K | MIT | [Website](https://browser-harness.com/) · [GitHub](https://github.com/browser-use/browser-harness) |
+| [QM](https://openfree.tools/qm) | Open-source multiplayer agent harness for teams | 16.3K | MIT | [Website](https://labs.ycombinator.com/qm) · [GitHub](https://github.com/yc-software/qm) |
 | [InkOS](https://openfree.tools/inkos) | AI agent for novels, scripts, and interactive games | 10.9K | AGPL-3.0 | [Website](https://github.com/Narcooo/inkos) · [GitHub](https://github.com/Narcooo/inkos) |
 | [Omnigent](https://openfree.tools/omnigent) | The open-source meta-harness for all your AI agents. | 10.2K | Apache-2.0 | [Website](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
+| [Decepticon](https://openfree.tools/decepticon) | Autonomous red team agent for security research | 7.3K | Apache-2.0 | [Website](https://github.com/BitterSecurity/Decepticon) · [GitHub](https://github.com/BitterSecurity/Decepticon) |
 | [TrueForge](https://openfree.tools/trueforge) | Open-source runtime for turning LLMs into agents | 6.3K | MIT | [Website](https://trueforge.dev/) · [GitHub](https://github.com/truefoundry/trueforge) |
 | [Rivet](https://openfree.tools/rivet) | The orchestrator for agentic workloads. | 6.2K | Apache-2.0 | [Website](https://www.rivet.dev/) · [GitHub](https://github.com/rivet-dev/rivet) |
 | [Raven](https://openfree.tools/raven) | A self-evolving multi-agent orchestration ecosystem | 5.9K | Apache-2.0 | [Website](https://raven.evermind.ai/) · [GitHub](https://github.com/EverMind-AI/Raven) |
@@ -668,6 +676,7 @@ No published projects yet.
 | [mcp-go](https://openfree.tools/mcp-go) | Go library for building Model Context Protocol servers | 9.3K | MIT | [Website](https://osp.fyi/mcp-go) · [GitHub](https://github.com/mark3labs/mcp-go) |
 | [universal-modder](https://openfree.tools/universal-modder) | Let AI coding agents mod almost any PC game you own. | 8.6K | MIT | [Website](https://github.com/rehan-remade/universal-modder) · [GitHub](https://github.com/rehan-remade/universal-modder) |
 | [GenOffice](https://openfree.tools/genoffice) | Free, open-source AI office suite for desktop | 7.9K | Apache-2.0 | [Website](https://genoffice.ai/) · [GitHub](https://github.com/genspark-ai/genoffice) |
+| [Forma](https://openfree.tools/forma) | Pure-Rust headless 3D modeling engine for AI agents | 7.8K | GPL-3.0 | [Website](https://osp.fyi/forma) · [GitHub](https://github.com/wrong-nebula/forma) |
 | [agentgateway](https://openfree.tools/agentgateway) | High-performance gateway for service, LLM, and MCP traffic. | 5.8K | Apache-2.0 | [Website](https://agentgateway.dev/) · [GitHub](https://github.com/agentgateway/agentgateway) |
 | [OpenAgent](https://openfree.tools/openagent) | Single-binary, self-hosted personal AI assistant | 5.7K | Apache-2.0 | [Website](https://openagentai.org/) · [GitHub](https://github.com/the-open-agent/openagent) |
 | [HA-MCP](https://openfree.tools/ha-mcp) | Configure and automate Home Assistant with AI | 5.6K | MIT | [Website](https://github.com/homeassistant-ai/ha-mcp) · [GitHub](https://github.com/homeassistant-ai/ha-mcp) |
@@ -682,6 +691,7 @@ No published projects yet.
 | [Agent Toolkit for AWS](https://openfree.tools/agent-toolkit-for-aws) | AWS-supported MCP servers, skills, and plugins for agents | 3.0K | Apache-2.0 | [Website](https://github.com/aws/agent-toolkit-for-aws) · [GitHub](https://github.com/aws/agent-toolkit-for-aws) |
 | [open-computer-use](https://openfree.tools/open-computer-use) | Open-source Computer Use service wrapped as MCP | 2.6K | MIT | [Website](https://github.com/iFurySt/open-computer-use) · [GitHub](https://github.com/iFurySt/open-computer-use) |
 | [Memanto](https://openfree.tools/memanto) | Memory that AI agents love. | 2.5K | Apache-2.0 | [Website](https://osp.fyi/memanto) · [GitHub](https://github.com/moorcheh-ai/memanto) |
+| [Dulus](https://openfree.tools/dulus) | Your AI teammate for the desktop and terminal. | 2.4K | GPL-3.0 | [Website](https://osp.fyi/dulus) · [GitHub](https://github.com/KevRojo/Dulus) |
 | [Doop](https://openfree.tools/doop) | Design with AI agents on a live shared canvas | 2.2K | AGPL-3.0 | [Website](https://doop.design/) · [GitHub](https://github.com/kgoedecke/doop) |
 | [boss-agent-cli](https://openfree.tools/boss-agent-cli) | BOSS Zhipin CLI for humans and AI agents | 2.2K | MIT | [Website](https://can4hou6joeng4.github.io/boss-agent-cli/) · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) |
 | [GitLab MCP Server](https://openfree.tools/gitlab-mcp-server) | MCP server for GitLab projects, MRs, issues, and pipelines | 2.1K | MIT | [Website](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |
@@ -838,6 +848,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [ollama](https://openfree.tools/ollama) | Start building with open models. | 181.7K | MIT | [Website](https://ollama.com/) · [GitHub](https://github.com/ollama/ollama) |
 | [Colibri](https://openfree.tools/colibri) | Tiny engine, immense model. | 46.7K | Apache-2.0 | [Website](https://justvugg.github.io/colibri) · [GitHub](https://github.com/JustVugg/colibri) |
+| [oMLX](https://openfree.tools/omlx) | LLM inference, optimized for your Mac | 24.3K | Apache-2.0 | [Website](https://github.com/jundot/omlx) · [GitHub](https://github.com/jundot/omlx) |
 
 <a id="category-inference-servers-apis"></a>
 

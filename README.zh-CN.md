@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**502 个项目 · 83 个二级分类 · 每日同步**
+**513 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -221,6 +221,7 @@
 | --- | --- | ---: | --- | --- |
 | [OfficeCLI](https://openfree.tools/zh/officecli) | 专为 AI 智能体打造的 Office 套件 | 32.8K | Apache-2.0 | [官网](https://officecli.ai/) · [GitHub](https://github.com/iOfficeAI/OfficeCLI) |
 | [WordCraft](https://openfree.tools/zh/wordcraft) | 用纯 Rust 重构的快速开源文字处理器 | 13.8K | Apache-2.0 | [官网](https://github.com/storytold/wordcraft) · [GitHub](https://github.com/storytold/wordcraft) |
+| [Maily.to](https://openfree.tools/zh/maily) | 用预设组件制作跨客户端邮件 | 4.0K | MIT | [官网](https://osp.fyi/maily-to) · [GitHub](https://github.com/arikchakma/maily.to) |
 | [文译（Wenyi）](https://openfree.tools/zh/wenyi) | 以整本书的上下文，把文学作品带到你的语言中。 | 2.8K | MIT | [官网](https://github.com/BigDawnGhost/wenyi) · [GitHub](https://github.com/BigDawnGhost/wenyi) |
 | [Dossier](https://openfree.tools/zh/dossier) | 求职全程，运行在你自己的服务器上 | 2.0K | AGPL-3.0 | [官网](https://dossier.aien.me/) · [GitHub](https://github.com/AienTech/dossier) |
 | [VibeOffice](https://openfree.tools/zh/vibeoffice) | 免费的浏览器办公套件，支持 .docx、.xlsx 和 .pptx 文件 | 1.4K | Apache-2.0 | [官网](https://vibeoffice.work/) · [GitHub](https://github.com/tcchen2026/VibeOffice) |
@@ -247,6 +248,8 @@
 | [Search](https://openfree.tools/zh/search) | 小巧安静的 macOS WebKit 浏览器 | 4.2K | MIT | [官网](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
 | [xnulinux](https://openfree.tools/zh/xnulinux) | 在 arm64 Linux 上无需虚拟机管理程序运行 macOS 桌面 | 3.4K | Other | [官网](https://osp.fyi/xnulinux) · [GitHub](https://github.com/AFK-surf/xnulinux) |
 | [PhoneBox](https://openfree.tools/zh/phonebox) | 把旧安卓手机变成电脑桌面面板与触控台 | 3.2K | MIT | [官网](https://ersinkoc.github.io/phonebox/) · [GitHub](https://github.com/ersinkoc/phonebox) |
+| [WSM](https://openfree.tools/zh/wsm) | 在 Windows 上以 WSL 方式运行 macOS 应用 | 3.2K | — | [官网](https://osp.fyi/wsm) · [GitHub](https://github.com/mxhm11cr/WSM) |
+| [serve-sim](https://openfree.tools/zh/serve-sim) | Apple 模拟器的 npx serve。 | 3.0K | Apache-2.0 | [官网](https://osp.fyi/serve-sim) · [GitHub](https://github.com/EvanBacon/serve-sim) |
 | [Serie](https://openfree.tools/zh/serie) | 在终端中清晰浏览 Git 提交图 | 2.2K | MIT | [官网](https://osp.fyi/serie) · [GitHub](https://github.com/lusingander/serie) |
 | [Prism](https://openfree.tools/zh/prism) | 快速、免费、开源的下载管理器 | 1.7K | MIT | [官网](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
 | [FlowVision](https://openfree.tools/zh/flowvision) | macOS 开源媒体浏览器 | 1.5K | GPL-3.0 | [官网](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
@@ -254,6 +257,7 @@
 | [Reims-Go](https://openfree.tools/zh/reims-go) | 为 Windows 打造的 macOS 虚拟机，图形加速、开箱即用。 | 1.0K | Apache-2.0 | [官网](https://github.com/Nwflower/Reims-Go) · [GitHub](https://github.com/Nwflower/Reims-Go) |
 | [TubeHaus](https://openfree.tools/zh/tubehaus) | 自托管 YouTube 客户端，无需 Google 账户 | 1.0K | AGPL-3.0 | [官网](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
 | [rustyfiles](https://openfree.tools/zh/rustyfiles) | 永不卡顿的快速文件管理器 | 0.6K | MIT | [官网](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
+| [Fresher](https://openfree.tools/zh/fresher) | 看清开发者 Mac 的空间去向，安全回收 | 0.5K | Apache-2.0 | [官网](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
 
 <a id="category-generative-media-design"></a>
 
@@ -298,6 +302,7 @@
 | [OpenMotion](https://openfree.tools/zh/openmotion) | 用你的智能体与品牌素材重建参考视频 | 15.6K | Apache-2.0 | [官网](https://osp.fyi/openmotion) · [GitHub](https://github.com/nexu-io/openmotion) |
 | [OpenFilm](https://openfree.tools/zh/openfilm) | 开源的 AI 视频代理 | 6.1K | MIT | [官网](https://openfilm.dev/) · [GitHub](https://github.com/openfilm/openfilm) |
 | [短视频工厂](https://openfree.tools/zh/ai-short-video-factory) | 多创作，少剪辑。 | 5.8K | AGPL-3.0 | [官网](https://short-video-factory.yils.blog/) · [GitHub](https://github.com/YILS-LIN/short-video-factory) |
+| [fframes](https://openfree.tools/zh/fframes) | 用 Rust 代码渲染视频，每帧一个 SVG 树 | 5.2K | MIT | [官网](https://osp.fyi/fframes) · [GitHub](https://github.com/dmtrKovalenko/fframes) |
 | [LemoOpuscar](https://openfree.tools/zh/lemo-opuscar) | 可复用风格提示词与纯代码短片 | 5.0K | MIT | [官网](https://github.com/lemomo-ai/lemo-opuscar) · [GitHub](https://github.com/lemomo-ai/lemo-opuscar) |
 | [FreeVideo](https://openfree.tools/zh/freevideo) | 在你已有的电脑上制作视频 | 4.7K | Apache-2.0 | [官网](https://osp.fyi/freevideo) · [GitHub](https://github.com/FlashML-org/FreeVideo) |
 
@@ -465,6 +470,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [Faker](https://openfree.tools/zh/faker) | 为 Python 测试和数据库生成假数据。 | 19.5K | MIT | [官网](https://osp.fyi/faker) · [GitHub](https://github.com/joke2k/faker) |
 | [e2e](https://openfree.tools/zh/e2e) | 面向 Web 与移动应用的 AI 辅助端到端测试 | 11.9K | Apache-2.0 | [官网](https://tester.army/e2e) · [GitHub](https://github.com/tester-army/e2e) |
 
 <a id="category-debugging-program-repair"></a>
@@ -536,8 +542,10 @@
 | [elizaOS](https://openfree.tools/zh/elizaos) | 开源智能体操作系统与 TypeScript 框架 | 19.8K | MIT | [官网](https://osp.fyi/eliza) · [GitHub](https://github.com/elizaOS/eliza) |
 | [RocketRide](https://openfree.tools/zh/rocketride) | 开源 AI 流水线引擎，面向 LLM 工作流 | 18.8K | MIT | [官网](https://github.com/rocketride-org/rocketride-server) · [GitHub](https://github.com/rocketride-org/rocketride-server) |
 | [Browser Harness](https://openfree.tools/zh/browser-harness) | 基于 CDP 的自愈式浏览器代理工具 | 18.1K | MIT | [官网](https://browser-harness.com/) · [GitHub](https://github.com/browser-use/browser-harness) |
+| [QM](https://openfree.tools/zh/qm) | 面向团队的开源多人 Agent 运行框架 | 16.3K | MIT | [官网](https://labs.ycombinator.com/qm) · [GitHub](https://github.com/yc-software/qm) |
 | [InkOS](https://openfree.tools/zh/inkos) | 面向小说、剧本与互动影游的故事创作智能体 | 10.9K | AGPL-3.0 | [官网](https://github.com/Narcooo/inkos) · [GitHub](https://github.com/Narcooo/inkos) |
 | [Omnigent](https://openfree.tools/zh/omnigent) | 面向所有 AI 代理的开源元框架 | 10.2K | Apache-2.0 | [官网](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
+| [Decepticon](https://openfree.tools/zh/decepticon) | 面向安全研究的自主红队智能体 | 7.3K | Apache-2.0 | [官网](https://github.com/BitterSecurity/Decepticon) · [GitHub](https://github.com/BitterSecurity/Decepticon) |
 | [TrueForge](https://openfree.tools/zh/trueforge) | 将 LLM 转化为可用智能体的开源运行时 | 6.3K | MIT | [官网](https://trueforge.dev/) · [GitHub](https://github.com/truefoundry/trueforge) |
 | [Rivet](https://openfree.tools/zh/rivet) | 面向智能体工作负载的编排器 | 6.2K | Apache-2.0 | [官网](https://www.rivet.dev/) · [GitHub](https://github.com/rivet-dev/rivet) |
 | [Raven](https://openfree.tools/zh/raven) | 面向递归自我改进的自进化多智能体编排生态 | 5.9K | Apache-2.0 | [官网](https://raven.evermind.ai/) · [GitHub](https://github.com/EverMind-AI/Raven) |
@@ -667,6 +675,7 @@
 | [mcp-go](https://openfree.tools/zh/mcp-go) | 用于构建 MCP 服务器的 Go 库 | 9.3K | MIT | [官网](https://osp.fyi/mcp-go) · [GitHub](https://github.com/mark3labs/mcp-go) |
 | [universal-modder](https://openfree.tools/zh/universal-modder) | 让 AI 编码代理为你拥有的几乎任何 PC 游戏制作模组。 | 8.6K | MIT | [官网](https://github.com/rehan-remade/universal-modder) · [GitHub](https://github.com/rehan-remade/universal-modder) |
 | [GenOffice](https://openfree.tools/zh/genoffice) | 免费开源的桌面 AI 办公套件 | 7.9K | Apache-2.0 | [官网](https://genoffice.ai/) · [GitHub](https://github.com/genspark-ai/genoffice) |
+| [Forma](https://openfree.tools/zh/forma) | 面向 AI 代理的纯 Rust 无头 3D 建模引擎 | 7.8K | GPL-3.0 | [官网](https://osp.fyi/forma) · [GitHub](https://github.com/wrong-nebula/forma) |
 | [agentgateway](https://openfree.tools/zh/agentgateway) | 统一服务、LLM 与 MCP 流量的高性能网关 | 5.8K | Apache-2.0 | [官网](https://agentgateway.dev/) · [GitHub](https://github.com/agentgateway/agentgateway) |
 | [OpenAgent](https://openfree.tools/zh/openagent) | 单二进制、可自托管的个人 AI 助手 | 5.7K | Apache-2.0 | [官网](https://openagentai.org/) · [GitHub](https://github.com/the-open-agent/openagent) |
 | [HA-MCP](https://openfree.tools/zh/ha-mcp) | 用 Claude、ChatGPT 等 AI 助手配置和自动化 Home Assistant | 5.6K | MIT | [官网](https://github.com/homeassistant-ai/ha-mcp) · [GitHub](https://github.com/homeassistant-ai/ha-mcp) |
@@ -681,6 +690,7 @@
 | [Agent Toolkit for AWS](https://openfree.tools/zh/agent-toolkit-for-aws) | AWS 官方支持的 MCP 服务器、技能与插件，助力 AI 编码代理 | 3.0K | Apache-2.0 | [官网](https://github.com/aws/agent-toolkit-for-aws) · [GitHub](https://github.com/aws/agent-toolkit-for-aws) |
 | [open-computer-use](https://openfree.tools/zh/open-computer-use) | 以 MCP 封装的开源 Computer Use 服务 | 2.6K | MIT | [官网](https://github.com/iFurySt/open-computer-use) · [GitHub](https://github.com/iFurySt/open-computer-use) |
 | [Memanto](https://openfree.tools/zh/memanto) | AI 智能体钟爱的记忆层。 | 2.5K | Apache-2.0 | [官网](https://osp.fyi/memanto) · [GitHub](https://github.com/moorcheh-ai/memanto) |
+| [Dulus](https://openfree.tools/zh/dulus) | 面向桌面与终端的 AI 队友。 | 2.4K | GPL-3.0 | [官网](https://osp.fyi/dulus) · [GitHub](https://github.com/KevRojo/Dulus) |
 | [Doop](https://openfree.tools/zh/doop) | 在共享画布上与 AI 智能体实时设计 | 2.2K | AGPL-3.0 | [官网](https://doop.design/) · [GitHub](https://github.com/kgoedecke/doop) |
 | [boss-agent-cli](https://openfree.tools/zh/boss-agent-cli) | 面向真人与 AI Agent 的 BOSS 直聘 CLI | 2.2K | MIT | [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) |
 | [GitLab MCP Server](https://openfree.tools/zh/gitlab-mcp-server) | 连接 AI 客户端与 GitLab 的 MCP 服务器 | 2.1K | MIT | [官网](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |
@@ -837,6 +847,7 @@
 | --- | --- | ---: | --- | --- |
 | [ollama](https://openfree.tools/zh/ollama) | 使用开放模型开始构建。 | 181.7K | MIT | [官网](https://ollama.com/) · [GitHub](https://github.com/ollama/ollama) |
 | [Colibri](https://openfree.tools/zh/colibri) | 小巧引擎，驱动巨型模型 | 46.7K | Apache-2.0 | [官网](https://justvugg.github.io/colibri) · [GitHub](https://github.com/JustVugg/colibri) |
+| [oMLX](https://openfree.tools/zh/omlx) | 专为 Mac 优化的 LLM 推理服务 | 24.3K | Apache-2.0 | [官网](https://github.com/jundot/omlx) · [GitHub](https://github.com/jundot/omlx) |
 
 <a id="category-inference-servers-apis"></a>
 
