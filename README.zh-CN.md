@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**513 个项目 · 83 个二级分类 · 每日同步**
+**520 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -340,7 +340,10 @@
 
 ### 音乐与音频生成
 
-暂无已发布项目。
+| 项目 | 简介 | Stars | 许可证 | 链接 |
+| --- | --- | ---: | --- | --- |
+| [Spotube](https://openfree.tools/zh/spotube) | 开源跨平台音乐流媒体应用 | 51.2K | AGPL-3.0 | [官网](https://spotube.org/) · [GitHub](https://github.com/team-spotube/spotube) |
+| [Coda](https://openfree.tools/zh/coda) | 好的音乐，没有“围墙”。 | 1.4K | AGPL-3.0 | [官网](https://wow-caicai.github.io/Coda/) · [GitHub](https://github.com/Wow-CaiCai/Coda) |
 
 <a id="category-3d-generation-design"></a>
 
@@ -503,6 +506,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [MAKO](https://openfree.tools/zh/mako) | 面向 SteamOS/Linux 的帧生成、缩放与着色器工具 | 1.1K | Other | [官网](https://osp.fyi/mako) · [GitHub](https://github.com/eugeniosegala/MAKO) |
 | [CoOp:Anything](https://openfree.tools/zh/coop-anything) | 查找单人游戏的合作模组 | 0.8K | MIT | [官网](https://coopanything.app/) · [GitHub](https://github.com/cranebeaker/coop-anything) |
 
 <a id="category-agents-automation"></a>
@@ -554,6 +558,7 @@
 | [Octop](https://openfree.tools/zh/octop) | 更智能的自托管 AI 助手，多用户、多智能体 | 5.3K | MIT | [官网](https://octop.cloud/) · [GitHub](https://github.com/TencentCloud/Octop) |
 | [PilotDeck](https://openfree.tools/zh/pilotdeck) | 开源、面向任务的 AI Agent 工作台 | 4.9K | AGPL-3.0 | [官网](https://pilotdeck.openbmb.cn/) · [GitHub](https://github.com/OpenBMB/PilotDeck) |
 | [Rakazo](https://openfree.tools/zh/rakazo) | 运行持久 AI 队友的开源平台 | 3.0K | Apache-2.0 | [官网](https://rakazo.com/) · [GitHub](https://github.com/elie222/rakazo) |
+| [Freehand](https://openfree.tools/zh/freehand) | 把决策交给模型的智能体运行框架 | 2.5K | MIT | [官网](https://osp.fyi/freehand) · [GitHub](https://github.com/microsoft/FreeHand) |
 | [AutoSwarm](https://openfree.tools/zh/autoswarm) | 所有智能体，协同如一 | 2.0K | MIT | [官网](https://github.com/HKUDS/AutoSwarm) · [GitHub](https://github.com/HKUDS/AutoSwarm) |
 | [OpenDuet](https://openfree.tools/zh/openduet) | 开源主动式 AI 智能体模板 | 1.8K | MIT | [官网](https://github.com/CopilotKit/OpenDuet) · [GitHub](https://github.com/CopilotKit/OpenDuet) |
 | [Bernstein](https://openfree.tools/zh/bernstein) | 面向 AI 智能体的开源治理层 | 1.3K | Apache-2.0 | [官网](https://bernstein.run/) · [GitHub](https://github.com/sipyourdrink-ltd/bernstein) |
@@ -634,7 +639,9 @@
 
 ### 语音智能体
 
-暂无已发布项目。
+| 项目 | 简介 | Stars | 许可证 | 链接 |
+| --- | --- | ---: | --- | --- |
+| [echo-dot-assist](https://openfree.tools/zh/echo-dot-assist) | 让旧 Echo 成为本地 Home Assistant 语音卫星 | 1.8K | MIT | [官网](https://osp.fyi/echo-dot-assist) · [GitHub](https://github.com/Gamer92000/echo-dot-assist) |
 
 <a id="category-agent-infrastructure-protocols"></a>
 
@@ -884,6 +891,7 @@
 | [EmDash](https://openfree.tools/zh/emdash) | 面向人类与智能体的开源 Astro CMS | 13.8K | MIT | [官网](https://github.com/emdash-cms/emdash) · [GitHub](https://github.com/emdash-cms/emdash) |
 | [FlowGram.AI](https://openfree.tools/zh/flowgram-ai) | 工作流开发框架 | 8.5K | MIT | [官网](https://flowgram.ai/) · [GitHub](https://github.com/bytedance/flowgram.ai) |
 | [MyGo](https://openfree.tools/zh/mygo) | 用 Go 开发原生 UI 或网页前端的桌面应用 | 7.2K | MIT | [官网](https://osp.fyi/mygo) · [GitHub](https://github.com/egoist/mygo) |
+| [Tenancy for Laravel](https://openfree.tools/zh/tenancy-for-laravel) | Laravel 自动多租户，无需改动应用代码。 | 4.4K | MIT | [官网](https://osp.fyi/tenancy) · [GitHub](https://github.com/archtechx/tenancy) |
 | [Exact](https://openfree.tools/zh/exact) | 一次编写，跨平台原生运行，可由 AI 智能体测试 | 4.2K | MIT | [官网](https://github.com/expo/exact) · [GitHub](https://github.com/expo/exact) |
 | [Pixeltable](https://openfree.tools/zh/pixeltable) | 多模态 AI 后端集中在一个 Python 文件 | 1.7K | Apache-2.0 | [官网](https://docs.pixeltable.com/) · [GitHub](https://github.com/pixeltable/pixeltable) |
 | [Void](https://openfree.tools/zh/void) | 用 Vite 构建，用 Void 部署。 | 0.3K | MIT | [官网](https://github.com/voidzero-dev/void) · [GitHub](https://github.com/voidzero-dev/void) |
@@ -1095,6 +1103,7 @@
 | [God's Eye View](https://openfree.tools/zh/god-s-eye-view) | 真实数据的间谍卫星模拟器 | 64.6K | Other | [官网](https://godseyeview.ai/) · [GitHub](https://github.com/bilawalsidhu/gods-eye-view) |
 | [Scientific Agent Skills](https://openfree.tools/zh/scientific-agent-skills) | 面向科研 AI 智能体的科学流程知识库 | 51.8K | MIT | [官网](https://github.com/K-Dense-AI/scientific-agent-skills) · [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [Rerun](https://openfree.tools/zh/rerun) | 面向物理 AI 的数据层，覆盖从采集到训练 | 11.6K | Apache-2.0 | [官网](https://github.com/rerun-io/rerun) · [GitHub](https://github.com/rerun-io/rerun) |
+| [NiubiGEO](https://openfree.tools/zh/niubigeo) | 开源 GEO 研究，让每个分数都有证据 | 10.6K | Apache-2.0 | [官网](https://osp.fyi/niubigeo) · [GitHub](https://github.com/Albert-Weasker/niubigeo) |
 | [同花顺金融数据](https://openfree.tools/zh/listing) | 灵活接入，金融数据能力已内置 | 4.3K | MIT | [官网](https://fuyao.aicubes.cn/) · [GitHub](https://github.com/Hithink-Tech-Org/Financial-API) |
 | [Graphic Walker](https://openfree.tools/zh/graphic-walker) | 可嵌入React应用的拖拽式数据探索组件 | 3.3K | Apache-2.0 | [官网](https://osp.fyi/graphic-walker) · [GitHub](https://github.com/Kanaries/graphic-walker) |
 | [Auto Ontology](https://openfree.tools/zh/auto-ontology) | 面向可信智能体分析的语义图推理层 | 3.0K | Apache-2.0 | [官网](https://github.com/NVIDIA/auto-ontology) · [GitHub](https://github.com/NVIDIA/auto-ontology) |

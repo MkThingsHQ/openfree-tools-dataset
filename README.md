@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**513 projects · 83 subcategories · Synced daily**
+**520 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -341,7 +341,10 @@ No published projects yet.
 
 ### Music &amp; Audio Generation
 
-No published projects yet.
+| Project | Description | Stars | License | Links |
+| --- | --- | ---: | --- | --- |
+| [Spotube](https://openfree.tools/spotube) | Open-source cross-platform music streaming app | 51.2K | AGPL-3.0 | [Website](https://spotube.org/) · [GitHub](https://github.com/team-spotube/spotube) |
+| [Coda](https://openfree.tools/coda) | Good music, no walls. | 1.4K | AGPL-3.0 | [Website](https://wow-caicai.github.io/Coda/) · [GitHub](https://github.com/Wow-CaiCai/Coda) |
 
 <a id="category-3d-generation-design"></a>
 
@@ -504,6 +507,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [MAKO](https://openfree.tools/mako) | Frame generation, scaling, and shaders for SteamOS/Linux | 1.1K | Other | [Website](https://osp.fyi/mako) · [GitHub](https://github.com/eugeniosegala/MAKO) |
 | [CoOp:Anything](https://openfree.tools/coop-anything) | Find co-op mods for single-player games | 0.8K | MIT | [Website](https://coopanything.app/) · [GitHub](https://github.com/cranebeaker/coop-anything) |
 
 <a id="category-agents-automation"></a>
@@ -555,6 +559,7 @@ No published projects yet.
 | [Octop](https://openfree.tools/octop) | A smarter, self-hosted, multi-user, multi-agent AI assistant | 5.3K | MIT | [Website](https://octop.cloud/) · [GitHub](https://github.com/TencentCloud/Octop) |
 | [PilotDeck](https://openfree.tools/pilotdeck) | Open-source AI Agent workspace for task-oriented work | 4.9K | AGPL-3.0 | [Website](https://pilotdeck.openbmb.cn/) · [GitHub](https://github.com/OpenBMB/PilotDeck) |
 | [Rakazo](https://openfree.tools/rakazo) | Open-source platform for persistent AI teammates | 3.0K | Apache-2.0 | [Website](https://rakazo.com/) · [GitHub](https://github.com/elie222/rakazo) |
+| [Freehand](https://openfree.tools/freehand) | An agent harness that leaves decisions to the model | 2.5K | MIT | [Website](https://osp.fyi/freehand) · [GitHub](https://github.com/microsoft/FreeHand) |
 | [AutoSwarm](https://openfree.tools/autoswarm) | All your agents, working as one | 2.0K | MIT | [Website](https://github.com/HKUDS/AutoSwarm) · [GitHub](https://github.com/HKUDS/AutoSwarm) |
 | [OpenDuet](https://openfree.tools/openduet) | An open-source proactive AI agent template | 1.8K | MIT | [Website](https://github.com/CopilotKit/OpenDuet) · [GitHub](https://github.com/CopilotKit/OpenDuet) |
 | [Bernstein](https://openfree.tools/bernstein) | Open-source governance layer for AI agents | 1.3K | Apache-2.0 | [Website](https://bernstein.run/) · [GitHub](https://github.com/sipyourdrink-ltd/bernstein) |
@@ -635,7 +640,9 @@ No published projects yet.
 
 ### Voice Agents
 
-No published projects yet.
+| Project | Description | Stars | License | Links |
+| --- | --- | ---: | --- | --- |
+| [echo-dot-assist](https://openfree.tools/echo-dot-assist) | Local Home Assistant voice satellites for old Echo speakers | 1.8K | MIT | [Website](https://osp.fyi/echo-dot-assist) · [GitHub](https://github.com/Gamer92000/echo-dot-assist) |
 
 <a id="category-agent-infrastructure-protocols"></a>
 
@@ -885,6 +892,7 @@ No published projects yet.
 | [EmDash](https://openfree.tools/emdash) | Open source Astro CMS for humans and agents | 13.8K | MIT | [Website](https://github.com/emdash-cms/emdash) · [GitHub](https://github.com/emdash-cms/emdash) |
 | [FlowGram.AI](https://openfree.tools/flowgram-ai) | Workflow development framework &amp; toolkit | 8.5K | MIT | [Website](https://flowgram.ai/) · [GitHub](https://github.com/bytedance/flowgram.ai) |
 | [MyGo](https://openfree.tools/mygo) | Desktop apps in Go with native UI or web frontend | 7.2K | MIT | [Website](https://osp.fyi/mygo) · [GitHub](https://github.com/egoist/mygo) |
+| [Tenancy for Laravel](https://openfree.tools/tenancy-for-laravel) | Automatic multi-tenancy for Laravel. No code changes needed. | 4.4K | MIT | [Website](https://osp.fyi/tenancy) · [GitHub](https://github.com/archtechx/tenancy) |
 | [Exact](https://openfree.tools/exact) | Write once, run natively, test with AI agents | 4.2K | MIT | [Website](https://github.com/expo/exact) · [GitHub](https://github.com/expo/exact) |
 | [Pixeltable](https://openfree.tools/pixeltable) | Multimodal AI backend in one Python file | 1.7K | Apache-2.0 | [Website](https://docs.pixeltable.com/) · [GitHub](https://github.com/pixeltable/pixeltable) |
 | [Void](https://openfree.tools/void) | Build with Vite. Deploy with Void. | 0.3K | MIT | [Website](https://github.com/voidzero-dev/void) · [GitHub](https://github.com/voidzero-dev/void) |
@@ -1096,6 +1104,7 @@ No published projects yet.
 | [God's Eye View](https://openfree.tools/god-s-eye-view) | A spy-satellite simulator with real data | 64.6K | Other | [Website](https://godseyeview.ai/) · [GitHub](https://github.com/bilawalsidhu/gods-eye-view) |
 | [Scientific Agent Skills](https://openfree.tools/scientific-agent-skills) | Procedural knowledge library for scientific AI agents | 51.8K | MIT | [Website](https://github.com/K-Dense-AI/scientific-agent-skills) · [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [Rerun](https://openfree.tools/rerun) | The data layer for physical AI. From collection to training. | 11.6K | Apache-2.0 | [Website](https://github.com/rerun-io/rerun) · [GitHub](https://github.com/rerun-io/rerun) |
+| [NiubiGEO](https://openfree.tools/niubigeo) | Open-source GEO research with evidence behind every score | 10.6K | Apache-2.0 | [Website](https://osp.fyi/niubigeo) · [GitHub](https://github.com/Albert-Weasker/niubigeo) |
 | [同花顺金融数据](https://openfree.tools/listing) | Flexible access with built-in financial data capabilities | 4.3K | MIT | [Website](https://fuyao.aicubes.cn/) · [GitHub](https://github.com/Hithink-Tech-Org/Financial-API) |
 | [Graphic Walker](https://openfree.tools/graphic-walker) | Embeddable React visual analytics for data exploration | 3.3K | Apache-2.0 | [Website](https://osp.fyi/graphic-walker) · [GitHub](https://github.com/Kanaries/graphic-walker) |
 | [Auto Ontology](https://openfree.tools/auto-ontology) | Semantic graph reasoning layer for trusted agent analytics | 3.0K | Apache-2.0 | [Website](https://github.com/NVIDIA/auto-ontology) · [GitHub](https://github.com/NVIDIA/auto-ontology) |
