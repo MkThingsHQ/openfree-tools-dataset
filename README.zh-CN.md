@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**520 个项目 · 83 个二级分类 · 每日同步**
+**535 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -171,6 +171,7 @@
 | [Mika](https://openfree.tools/zh/mika) | 你手机上的私人 AI 助理 | 1.3K | Apache-2.0 | [官网](https://github.com/wangzan101/Mika) · [GitHub](https://github.com/wangzan101/Mika) |
 | [Survival LLM](https://openfree.tools/zh/survival-llm) | 离线可用的 AI 助手与应急资料库，答案注明来源 | 1.2K | Other | [官网](https://brangus.io/survival-llm) · [GitHub](https://github.com/anonnerdfrenzy/survival-llm) |
 | [KnowNote](https://openfree.tools/zh/knownote) | 本地优先、答案可追溯的 AI 知识库 | 1.2K | GPL-3.0 | [官网](https://knownote.pages.dev/) · [GitHub](https://github.com/mrsibe/KnowNote) |
+| [yoji](https://openfree.tools/zh/yoji) | 极简桌面工作区，整合任务、日历、收件箱与 AI 代理 | 0.6K | Apache-2.0 | [官网](https://github.com/firecrawl/yoji) · [GitHub](https://github.com/firecrawl/yoji) |
 
 <a id="category-meeting-assistants-notes"></a>
 
@@ -194,6 +195,7 @@
 | [Handy](https://openfree.tools/zh/handy) | 免费开源的离线桌面语音转文字工具 | 34.7K | MIT | [官网](https://handy.computer/) · [GitHub](https://github.com/cjpais/Handy) |
 | [VideoLingo](https://openfree.tools/zh/videolingo) | Netflix 级字幕切割、翻译、对齐与配音，一键全自动视频本地化 AI 字幕组 | 18.7K | Apache-2.0 | [官网](https://docs.videolingo.io/) · [GitHub](https://github.com/Huanshere/VideoLingo) |
 | [VidBee](https://openfree.tools/zh/vidbee) | 下载视频并在本机生成可搜索的转录文本。 | 10.8K | MIT | [官网](https://vidbee.org/) · [GitHub](https://github.com/nexmoe/VidBee) |
+| [LLPlayer](https://openfree.tools/zh/llplayer) | 面向语言学习的媒体播放器 | 4.9K | GPL-3.0 | [官网](https://osp.fyi/llplayer) · [GitHub](https://github.com/umlx5h/LLPlayer) |
 | [Hex](https://openfree.tools/zh/hex) | 说话，它便出现。 | 2.7K | MIT | [官网](https://github.com/anomalyco/hex) · [GitHub](https://github.com/anomalyco/hex) |
 | [NeonClipping](https://openfree.tools/zh/neonclipping) | 粘贴链接，约 2 分钟获得带字幕的 9:16 片段 | 2.4K | MIT | [官网](https://github.com/iamajmeena/neonclipping) · [GitHub](https://github.com/iamajmeena/neonclipping) |
 | [Luna Translator](https://openfree.tools/zh/luna-translator) | 实时语音同传，生成字幕与译音 | 1.9K | Apache-2.0 | [官网](https://osp.fyi/luna-translator) · [GitHub](https://github.com/VUILabsAI/Luna-Translator) |
@@ -221,6 +223,7 @@
 | --- | --- | ---: | --- | --- |
 | [OfficeCLI](https://openfree.tools/zh/officecli) | 专为 AI 智能体打造的 Office 套件 | 32.8K | Apache-2.0 | [官网](https://officecli.ai/) · [GitHub](https://github.com/iOfficeAI/OfficeCLI) |
 | [WordCraft](https://openfree.tools/zh/wordcraft) | 用纯 Rust 重构的快速开源文字处理器 | 13.8K | Apache-2.0 | [官网](https://github.com/storytold/wordcraft) · [GitHub](https://github.com/storytold/wordcraft) |
+| [HedgeDoc](https://openfree.tools/zh/hedgedoc) | 实时协作的 Markdown 笔记工具 | 7.5K | AGPL-3.0 | [官网](https://osp.fyi/hedgedoc) · [GitHub](https://github.com/hedgedoc/hedgedoc) |
 | [Maily.to](https://openfree.tools/zh/maily) | 用预设组件制作跨客户端邮件 | 4.0K | MIT | [官网](https://osp.fyi/maily-to) · [GitHub](https://github.com/arikchakma/maily.to) |
 | [文译（Wenyi）](https://openfree.tools/zh/wenyi) | 以整本书的上下文，把文学作品带到你的语言中。 | 2.8K | MIT | [官网](https://github.com/BigDawnGhost/wenyi) · [GitHub](https://github.com/BigDawnGhost/wenyi) |
 | [Dossier](https://openfree.tools/zh/dossier) | 求职全程，运行在你自己的服务器上 | 2.0K | AGPL-3.0 | [官网](https://dossier.aien.me/) · [GitHub](https://github.com/AienTech/dossier) |
@@ -244,6 +247,7 @@
 | [Windhawk](https://openfree.tools/zh/windhawk) | Windows 程序的自定义应用市场 | 10.0K | GPL-3.0 | [官网](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) |
 | [FileBrowser Quantum](https://openfree.tools/zh/filebrowser-quantum) | 最佳免费自托管网页文件管理器 | 9.4K | Apache-2.0 | [官网](https://osp.fyi/filebrowser) · [GitHub](https://github.com/gtsteffaniak/filebrowser) |
 | [Floccus](https://openfree.tools/zh/floccus) | 在浏览器和设备间私密同步书签 | 8.7K | MPL-2.0 | [官网](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
+| [Nginx Ultimate Bad Bot Blocker](https://openfree.tools/zh/nginx-ultimate-bad-bot-blocker) | 在 Nginx 层提前拦截恶意爬虫与垃圾流量 | 4.9K | Other | [官网](https://osp.fyi/nginx-ultimate-bad-bot-blocker) · [GitHub](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) |
 | [Zen](https://openfree.tools/zh/zen) | 系统级广告拦截与隐私防护 | 4.5K | MIT | [官网](https://osp.fyi/zen-desktop) · [GitHub](https://github.com/irbis-sh/zen-desktop) |
 | [Search](https://openfree.tools/zh/search) | 小巧安静的 macOS WebKit 浏览器 | 4.2K | MIT | [官网](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
 | [xnulinux](https://openfree.tools/zh/xnulinux) | 在 arm64 Linux 上无需虚拟机管理程序运行 macOS 桌面 | 3.4K | Other | [官网](https://osp.fyi/xnulinux) · [GitHub](https://github.com/AFK-surf/xnulinux) |
@@ -255,6 +259,8 @@
 | [FlowVision](https://openfree.tools/zh/flowvision) | macOS 开源媒体浏览器 | 1.5K | GPL-3.0 | [官网](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
 | [Raven](https://openfree.tools/zh/raven-2) | 你的应用认得出的 Windows。 | 1.1K | Other | [官网](https://osp.fyi/raven) · [GitHub](https://github.com/mirkobrombin/raven) |
 | [Reims-Go](https://openfree.tools/zh/reims-go) | 为 Windows 打造的 macOS 虚拟机，图形加速、开箱即用。 | 1.0K | Apache-2.0 | [官网](https://github.com/Nwflower/Reims-Go) · [GitHub](https://github.com/Nwflower/Reims-Go) |
+| [OpenUU](https://openfree.tools/zh/openuu) | 把远端单个应用窗口直接拉到本地桌面 | 1.0K | MIT | [官网](https://openuu.1kb.ren/) · [GitHub](https://github.com/onekb/OpenUU) |
+| [Rowel](https://openfree.tools/zh/rowel) | 免费开源的本地优先密码与机密管理器 | 1.0K | GPL-3.0 | [官网](https://rowel.app/) · [GitHub](https://github.com/fwdai/rowel) |
 | [TubeHaus](https://openfree.tools/zh/tubehaus) | 自托管 YouTube 客户端，无需 Google 账户 | 1.0K | AGPL-3.0 | [官网](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
 | [rustyfiles](https://openfree.tools/zh/rustyfiles) | 永不卡顿的快速文件管理器 | 0.6K | MIT | [官网](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | [Fresher](https://openfree.tools/zh/fresher) | 看清开发者 Mac 的空间去向，安全回收 | 0.5K | Apache-2.0 | [官网](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
@@ -494,6 +500,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [V](https://openfree.tools/zh/v) | 小型、快速、安全的编译型语言 | 38.2K | MIT | [官网](https://osp.fyi/v) · [GitHub](https://github.com/vlang/v) |
 | [ccstatusline](https://openfree.tools/zh/ccstatusline) | 可定制的 Claude Code CLI 状态行格式化工具 | 13.4K | MIT | [官网](https://github.com/sirmalloc/ccstatusline) · [GitHub](https://github.com/sirmalloc/ccstatusline) |
 | [tuios](https://openfree.tools/zh/tuios) | 面向编码代理的终端窗口管理器。 | 5.9K | MIT | [官网](https://tuios.dev/) · [GitHub](https://github.com/Gaurav-Gosain/tuios) |
 | [rust-anything](https://openfree.tools/zh/rust-anything) | 用 Rust 逐步重写应用，每一块都经过验证。 | 4.1K | MIT | [官网](https://www.npmjs.com/package/rust-anything) · [GitHub](https://github.com/erkamyaman/rust-anything) |
@@ -584,6 +591,7 @@
 | [Orkas](https://openfree.tools/zh/orkas) | 开源、本地优先的桌面 AI 团队 | 5.9K | MIT | [官网](https://github.com/Orkas-AI/Orkas) · [GitHub](https://github.com/Orkas-AI/Orkas) |
 | [LayerFS](https://openfree.tools/zh/layerfs) | 临时工作区，持久共享历史 | 1.9K | MIT | [官网](https://layerfs.ai/) · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) |
 | [SoduWork](https://openfree.tools/zh/soduwork) | 面向团队及其智能体的 AI 原生引擎，多执行框架、多智能体、可自托管 | 0.8K | MIT | [官网](https://www.soduwork.ai/) · [GitHub](https://github.com/mdiri-ai/SoduWork) |
+| [Don't Be Michael](https://openfree.tools/zh/don-t-be-michael) | 为小企业打造的 AI 办公室 | 0.8K | MIT | [官网](https://osp.fyi/dontbemichael) · [GitHub](https://github.com/agentvivekkumar/dontbemichael) |
 | [dusk bot](https://openfree.tools/zh/dusk-bot) | 你的专属 AI 助手团队，每个 bot 都有独立电脑与记忆 | 0.6K | Other | [官网](https://dusk.bot/) · [GitHub](https://github.com/DuskBotAI/duskbot) |
 | [mobile-agent-testers](https://openfree.tools/zh/mobile-agent-testers) | GitHub Actions 上的并行 AI 移动测试员 | 0.5K | MIT | [官网](https://github.com/pierridotite/mobile-agent-testers) · [GitHub](https://github.com/pierridotite/mobile-agent-testers) |
 | [OpenDots](https://openfree.tools/zh/opendots) | 可在文本、通话和 Slack 之间切换的常驻 AI 同事 | 0.4K | MIT | [官网](https://www.copilotkit.ai/opendots) · [GitHub](https://github.com/CopilotKit/OpenDots) |
@@ -607,8 +615,10 @@
 | --- | --- | ---: | --- | --- |
 | [agent-browser](https://openfree.tools/zh/agent-browser) | 面向 AI 代理的浏览器自动化 CLI | 44.1K | Apache-2.0 | [官网](https://github.com/vercel-labs/agent-browser) · [GitHub](https://github.com/vercel-labs/agent-browser) |
 | [Lightpanda](https://openfree.tools/zh/lightpanda) | 为AI代理与自动化而生的无头浏览器 | 35.6K | AGPL-3.0 | [官网](https://lightpanda.io/) · [GitHub](https://github.com/lightpanda-io/browser) |
+| [OpenCLI](https://openfree.tools/zh/opencli) | 面向 AI 智能体的浏览器自动化 | 32.0K | Apache-2.0 | [官网](https://github.com/jackwener/OpenCLI) · [GitHub](https://github.com/jackwener/OpenCLI) |
 | [ego lite](https://openfree.tools/zh/ego-lite) | AI 代理执行浏览器自动化的最快浏览器 | 16.5K | MIT | [官网](https://lite.ego.app/) · [GitHub](https://github.com/citrolabs/ego-lite) |
 | [ai-goofish-monitor](https://openfree.tools/zh/ai-goofish-monitor) | 基于 Playwright 与 AI 的闲鱼多任务监控与分析系统 | 16.2K | MIT | [官网](https://github.com/Usagi-org/ai-goofish-monitor) · [GitHub](https://github.com/Usagi-org/ai-goofish-monitor) |
+| [Donut Browser](https://openfree.tools/zh/donut-browser) | 最注重隐私的反检测浏览器 | 4.8K | AGPL-3.0 | [官网](https://donutbrowser.com/) · [GitHub](https://github.com/donutbrowser/donutbrowser) |
 | [Kitesurf](https://openfree.tools/zh/kitesurf) | 面向 Agent 的无状态 Cloudflare Workers 浏览器引擎 | 0.8K | Apache-2.0 | [官网](https://kitesurf.dev/) · [GitHub](https://github.com/cloudflare/kitesurf) |
 
 <a id="category-computer-use-gui-agents"></a>
@@ -631,6 +641,7 @@
 | [Worktrunk](https://openfree.tools/zh/worktrunk) | 让 Git worktree 像分支一样简单，服务并行 AI 代理 | 9.3K | Other | [官网](https://worktrunk.dev/) · [GitHub](https://github.com/max-sixty/worktrunk) |
 | [Filee](https://openfree.tools/zh/filee) | 拖拽，放下，转换完成。 | 8.6K | MIT | [官网](https://filee.sh/) · [GitHub](https://github.com/KnifeLemon/Filee) |
 | [HolyArrs](https://openfree.tools/zh/holyarrs) | 一站式管理整个媒体服务器的应用 | 3.1K | AGPL-3.0 | [官网](https://holyarrs.com/) · [GitHub](https://github.com/HolyArrs/HolyArrs) |
+| [It’s a Plan](https://openfree.tools/zh/it-s-a-plan) | 自托管问题跟踪，内置无代码 AI 智能体 | 3.0K | AGPL-3.0 | [官网](https://itsaplan.dev/) · [GitHub](https://github.com/croffasia/itsaplan) |
 | [Agent Autoloop](https://openfree.tools/zh/agent-autoloop) | 让命令行 Agent 在后台自己接活、跟进到底 | 3.0K | MIT | [官网](https://github.com/KKKKhazix/agent-autoloop) · [GitHub](https://github.com/KKKKhazix/agent-autoloop) |
 | [outlookEmail](https://openfree.tools/zh/outlookemail) | 多邮箱账号统一管理与邮件转发工具 | 1.9K | — | [官网](https://github.com/assast/outlookEmail) · [GitHub](https://github.com/assast/outlookEmail) |
 | [OpenCode Manager](https://openfree.tools/zh/opencode-manager) | 面向 OpenCode 的自托管命令中心 | 0.9K | MIT | [官网](https://osp.fyi/opencode-manager) · [GitHub](https://github.com/chriswritescode-dev/opencode-manager) |
@@ -855,6 +866,7 @@
 | [ollama](https://openfree.tools/zh/ollama) | 使用开放模型开始构建。 | 181.7K | MIT | [官网](https://ollama.com/) · [GitHub](https://github.com/ollama/ollama) |
 | [Colibri](https://openfree.tools/zh/colibri) | 小巧引擎，驱动巨型模型 | 46.7K | Apache-2.0 | [官网](https://justvugg.github.io/colibri) · [GitHub](https://github.com/JustVugg/colibri) |
 | [oMLX](https://openfree.tools/zh/omlx) | 专为 Mac 优化的 LLM 推理服务 | 24.3K | Apache-2.0 | [官网](https://github.com/jundot/omlx) · [GitHub](https://github.com/jundot/omlx) |
+| [Basalt](https://openfree.tools/zh/basalt) | 面向 NVIDIA Blackwell 的快速本地推理引擎 | 3.5K | MIT | [官网](https://github.com/jesdga95/basalt) · [GitHub](https://github.com/jesdga95/basalt) |
 
 <a id="category-inference-servers-apis"></a>
 
@@ -950,6 +962,7 @@
 | [Free Claude Code](https://openfree.tools/zh/free-claude-code) | 聚合 61 家供应商与 12 个编程助手 | 63.6K | Other | [官网](https://github.com/Alishahryar1/free-claude-code) · [GitHub](https://github.com/Alishahryar1/free-claude-code) |
 | [New API](https://openfree.tools/zh/new-api) | 面向模型、应用与智能体的统一 AI 网关 | 50.6K | AGPL-3.0 | [官网](https://www.newapi.ai/) · [GitHub](https://github.com/QuantumNous/new-api) |
 | [FreeLLMAPI](https://openfree.tools/zh/freellmapi) | 通过一个 OpenAI 兼容 API 聚合免费 LLM 提供商额度 | 48.0K | MIT | [官网](https://freellmapi.co/) · [GitHub](https://github.com/tashfeenahmed/freellmapi) |
+| [Manifest LLM Gateway](https://openfree.tools/zh/manifest-llm-gateway) | 用一个 OpenAI 兼容端点统一路由 LLM 查询 | 7.7K | MIT | [官网](https://osp.fyi/llm-gateway) · [GitHub](https://github.com/mnfst/llm-gateway) |
 | [Helicone](https://openfree.tools/zh/helicone) | AI 网关与 LLM 可观测性平台 | 6.2K | Apache-2.0 | [官网](https://www.helicone.ai/) · [GitHub](https://github.com/Helicone/helicone) |
 | [llm-d](https://openfree.tools/zh/llm-d) | Kubernetes 原生分布式 LLM 推理栈 | 4.9K | Apache-2.0 | [官网](https://www.llm-d.ai/) · [GitHub](https://github.com/llm-d/llm-d) |
 
@@ -1211,6 +1224,7 @@
 | [RuView](https://openfree.tools/zh/ruview) | 用 WiFi 感知姿态、生命体征与在场状态 | 100.6K | MIT | [官网](https://github.com/ruvnet/RuView) · [GitHub](https://github.com/ruvnet/RuView) |
 | [WebLLM](https://openfree.tools/zh/webllm) | 高性能浏览器内大语言模型推理引擎 | 19.3K | Apache-2.0 | [官网](https://webllm.mlc.ai/) · [GitHub](https://github.com/mlc-ai/web-llm) |
 | [FreeToken](https://openfree.tools/zh/freetoken) | 在桌面端提供数据中心级 MoE 模型服务 | 15.1K | Apache-2.0 | [官网](https://github.com/FlashML-org/FreeToken) · [GitHub](https://github.com/FlashML-org/FreeToken) |
+| [Magnitude](https://openfree.tools/zh/magnitude) | 在现有硬件上运行强大的开放模型 | 11.2K | Apache-2.0 | [官网](https://github.com/magnitudedev/magnitude) · [GitHub](https://github.com/magnitudedev/magnitude) |
 | [Splash](https://openfree.tools/zh/splash) | 面向 Apple 芯片、围绕模型构建的本地推理引擎 | 2.6K | Apache-2.0 | [官网](https://inco.ai/blog/splash/) · [GitHub](https://github.com/incoai/splash) |
 | [TensorFold](https://openfree.tools/zh/tensorfold) | 面向 Metal 与 CUDA 的原生本地 LLM 推理 | 1.5K | Apache-2.0 | [官网](https://tensorfold.dev/) · [GitHub](https://github.com/ashhart/TensorFold) |
 
@@ -1232,6 +1246,7 @@
 | [Codex Security](https://openfree.tools/zh/codex-security) | 发现、验证并修复代码中的安全漏洞 | 11.4K | Apache-2.0 | [官网](https://github.com/openai/codex-security) · [GitHub](https://github.com/openai/codex-security) |
 | [ARTEX](https://openfree.tools/zh/artex) | 自主渗透测试，每项发现都有据可查 | 10.3K | AGPL-3.0 | [官网](https://osp.fyi/artex) · [GitHub](https://github.com/BaaRai/ARTEX) |
 | [ADR](https://openfree.tools/zh/adr) | 企业 AI 代理安全防护 | 2.1K | Apache-2.0 | [官网](https://arxiv.org/abs/2605.17380) · [GitHub](https://github.com/uber/ADR) |
+| [ArtexPot](https://openfree.tools/zh/artexpot) | 反向攻陷攻击型 AI 代理的蜜罐 | 1.0K | Other | [官网](https://osp.fyi/artexpot) · [GitHub](https://github.com/NebuSec/ArtexPot) |
 | [ZeroLeaks](https://openfree.tools/zh/zeroleaks) | 面向 AI 智能体的持续红队测试 | 0.7K | Other | [官网](https://zeroleaks.ai/) · [GitHub](https://github.com/ZeroLeaks/zeroleaks) |
 
 <a id="category-guardrails-content-moderation"></a>

@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**520 projects · 83 subcategories · Synced daily**
+**535 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -172,6 +172,7 @@ No sponsors yet.
 | [Mika](https://openfree.tools/mika) | Your private AI assistant on your phone | 1.3K | Apache-2.0 | [Website](https://github.com/wangzan101/Mika) · [GitHub](https://github.com/wangzan101/Mika) |
 | [Survival LLM](https://openfree.tools/survival-llm) | Offline AI assistant and emergency library with sources | 1.2K | Other | [Website](https://brangus.io/survival-llm) · [GitHub](https://github.com/anonnerdfrenzy/survival-llm) |
 | [KnowNote](https://openfree.tools/knownote) | Local-first AI knowledge base with traceable answers | 1.2K | GPL-3.0 | [Website](https://knownote.pages.dev/) · [GitHub](https://github.com/mrsibe/KnowNote) |
+| [yoji](https://openfree.tools/yoji) | Minimal workspace for tasks, calendar, inbox and agents | 0.6K | Apache-2.0 | [Website](https://github.com/firecrawl/yoji) · [GitHub](https://github.com/firecrawl/yoji) |
 
 <a id="category-meeting-assistants-notes"></a>
 
@@ -195,6 +196,7 @@ No sponsors yet.
 | [Handy](https://openfree.tools/handy) | Free, open source, offline speech-to-text for your desktop | 34.7K | MIT | [Website](https://handy.computer/) · [GitHub](https://github.com/cjpais/Handy) |
 | [VideoLingo](https://openfree.tools/videolingo) | AI subtitle cutting, translation, alignment, and dubbing | 18.7K | Apache-2.0 | [Website](https://docs.videolingo.io/) · [GitHub](https://github.com/Huanshere/VideoLingo) |
 | [VidBee](https://openfree.tools/vidbee) | Download videos and create searchable transcripts locally. | 10.8K | MIT | [Website](https://vidbee.org/) · [GitHub](https://github.com/nexmoe/VidBee) |
+| [LLPlayer](https://openfree.tools/llplayer) | The media player for language learning. | 4.9K | GPL-3.0 | [Website](https://osp.fyi/llplayer) · [GitHub](https://github.com/umlx5h/LLPlayer) |
 | [Hex](https://openfree.tools/hex) | Speak. It appears. | 2.7K | MIT | [Website](https://github.com/anomalyco/hex) · [GitHub](https://github.com/anomalyco/hex) |
 | [NeonClipping](https://openfree.tools/neonclipping) | Paste a link, get captioned 9:16 clips in ~2 min | 2.4K | MIT | [Website](https://github.com/iamajmeena/neonclipping) · [GitHub](https://github.com/iamajmeena/neonclipping) |
 | [Luna Translator](https://openfree.tools/luna-translator) | Real-time speech translation with captions and audio | 1.9K | Apache-2.0 | [Website](https://osp.fyi/luna-translator) · [GitHub](https://github.com/VUILabsAI/Luna-Translator) |
@@ -222,6 +224,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [OfficeCLI](https://openfree.tools/officecli) | Office suite purpose-built for AI agents | 32.8K | Apache-2.0 | [Website](https://officecli.ai/) · [GitHub](https://github.com/iOfficeAI/OfficeCLI) |
 | [WordCraft](https://openfree.tools/wordcraft) | Fast, open-source word processing, rebuilt in pure Rust. | 13.8K | Apache-2.0 | [Website](https://github.com/storytold/wordcraft) · [GitHub](https://github.com/storytold/wordcraft) |
+| [HedgeDoc](https://openfree.tools/hedgedoc) | Real-time collaborative markdown notes | 7.5K | AGPL-3.0 | [Website](https://osp.fyi/hedgedoc) · [GitHub](https://github.com/hedgedoc/hedgedoc) |
 | [Maily](https://openfree.tools/maily) | Opinionated editor for beautiful, mobile-ready emails | 4.0K | MIT | [Website](https://osp.fyi/maily-to) · [GitHub](https://github.com/arikchakma/maily.to) |
 | [Wenyi](https://openfree.tools/wenyi) | Bring literature into your language with whole-book context. | 2.8K | MIT | [Website](https://github.com/BigDawnGhost/wenyi) · [GitHub](https://github.com/BigDawnGhost/wenyi) |
 | [Dossier](https://openfree.tools/dossier) | Your job search, on your own server. | 2.0K | AGPL-3.0 | [Website](https://dossier.aien.me/) · [GitHub](https://github.com/AienTech/dossier) |
@@ -245,6 +248,7 @@ No published projects yet.
 | [Windhawk](https://openfree.tools/windhawk) | Customization marketplace for Windows programs | 10.0K | GPL-3.0 | [Website](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) |
 | [FileBrowser Quantum](https://openfree.tools/filebrowser-quantum) | The best free self-hosted web-based file manager. | 9.4K | Apache-2.0 | [Website](https://osp.fyi/filebrowser) · [GitHub](https://github.com/gtsteffaniak/filebrowser) |
 | [Floccus](https://openfree.tools/floccus) | Sync your bookmarks privately across browsers and devices | 8.7K | MPL-2.0 | [Website](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
+| [Nginx Ultimate Bad Bot Blocker](https://openfree.tools/nginx-ultimate-bad-bot-blocker) | Block bad bots and spam referrers at the Nginx level | 4.9K | Other | [Website](https://osp.fyi/nginx-ultimate-bad-bot-blocker) · [GitHub](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) |
 | [Zen](https://openfree.tools/zen) | System-wide ad-blocker and privacy guard | 4.5K | MIT | [Website](https://osp.fyi/zen-desktop) · [GitHub](https://github.com/irbis-sh/zen-desktop) |
 | [Search](https://openfree.tools/search) | A small, quiet WebKit browser for macOS | 4.2K | MIT | [Website](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
 | [xnulinux](https://openfree.tools/xnulinux) | Run macOS userspace on Linux without a hypervisor | 3.4K | Other | [Website](https://osp.fyi/xnulinux) · [GitHub](https://github.com/AFK-surf/xnulinux) |
@@ -256,6 +260,8 @@ No published projects yet.
 | [FlowVision](https://openfree.tools/flowvision) | Open-source media browser for macOS | 1.5K | GPL-3.0 | [Website](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
 | [Raven](https://openfree.tools/raven-2) | A Windows your apps recognize. | 1.1K | Other | [Website](https://osp.fyi/raven) · [GitHub](https://github.com/mirkobrombin/raven) |
 | [Reims-Go](https://openfree.tools/reims-go) | GPU-accelerated macOS virtual machines for Windows | 1.0K | Apache-2.0 | [Website](https://github.com/Nwflower/Reims-Go) · [GitHub](https://github.com/Nwflower/Reims-Go) |
+| [OpenUU](https://openfree.tools/openuu) | Pull individual remote app windows onto your desktop | 1.0K | MIT | [Website](https://openuu.1kb.ren/) · [GitHub](https://github.com/onekb/OpenUU) |
+| [Rowel](https://openfree.tools/rowel) | Free, open-source, local-first secrets manager | 1.0K | GPL-3.0 | [Website](https://rowel.app/) · [GitHub](https://github.com/fwdai/rowel) |
 | [TubeHaus](https://openfree.tools/tubehaus) | YouTube without Google looking over your shoulder. | 1.0K | AGPL-3.0 | [Website](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
 | [rustyfiles](https://openfree.tools/rustyfiles) | A fast file manager that never freezes | 0.6K | MIT | [Website](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | [Fresher](https://openfree.tools/fresher) | See what fills your developer Mac and reclaim space safely. | 0.5K | Apache-2.0 | [Website](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
@@ -495,6 +501,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [V](https://openfree.tools/v) | A small, fast, safe compiled language | 38.2K | MIT | [Website](https://osp.fyi/v) · [GitHub](https://github.com/vlang/v) |
 | [ccstatusline](https://openfree.tools/ccstatusline) | Customizable status line formatter for Claude Code CLI | 13.4K | MIT | [Website](https://github.com/sirmalloc/ccstatusline) · [GitHub](https://github.com/sirmalloc/ccstatusline) |
 | [tuios](https://openfree.tools/tuios) | A terminal window manager for coding agents. | 5.9K | MIT | [Website](https://tuios.dev/) · [GitHub](https://github.com/Gaurav-Gosain/tuios) |
 | [rust-anything](https://openfree.tools/rust-anything) | Rewrite your app in Rust, one verified piece at a time. | 4.1K | MIT | [Website](https://www.npmjs.com/package/rust-anything) · [GitHub](https://github.com/erkamyaman/rust-anything) |
@@ -585,6 +592,7 @@ No published projects yet.
 | [Orkas](https://openfree.tools/orkas) | Open-source local-first AI team for your desktop | 5.9K | MIT | [Website](https://github.com/Orkas-AI/Orkas) · [GitHub](https://github.com/Orkas-AI/Orkas) |
 | [LayerFS](https://openfree.tools/layerfs) | Ephemeral workspaces, durable shared history | 1.9K | MIT | [Website](https://layerfs.ai/) · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) |
 | [SoduWork](https://openfree.tools/soduwork) | The AI-native engine for teams and their agents | 0.8K | MIT | [Website](https://www.soduwork.ai/) · [GitHub](https://github.com/mdiri-ai/SoduWork) |
+| [Don't Be Michael](https://openfree.tools/don-t-be-michael) | An AI office for your small business | 0.8K | MIT | [Website](https://osp.fyi/dontbemichael) · [GitHub](https://github.com/agentvivekkumar/dontbemichael) |
 | [dusk bot](https://openfree.tools/dusk-bot) | A team of AI bots, each with its own computer and memory | 0.6K | Other | [Website](https://dusk.bot/) · [GitHub](https://github.com/DuskBotAI/duskbot) |
 | [mobile-agent-testers](https://openfree.tools/mobile-agent-testers) | Parallel AI mobile testers on GitHub Actions | 0.5K | MIT | [Website](https://github.com/pierridotite/mobile-agent-testers) · [GitHub](https://github.com/pierridotite/mobile-agent-testers) |
 | [OpenDots](https://openfree.tools/opendots) | Always-on AI coworkers for text, calls and Slack | 0.4K | MIT | [Website](https://www.copilotkit.ai/opendots) · [GitHub](https://github.com/CopilotKit/OpenDots) |
@@ -608,8 +616,10 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [agent-browser](https://openfree.tools/agent-browser) | Browser automation CLI for AI agents | 44.1K | Apache-2.0 | [Website](https://github.com/vercel-labs/agent-browser) · [GitHub](https://github.com/vercel-labs/agent-browser) |
 | [Lightpanda](https://openfree.tools/lightpanda) | Headless browser built for AI agents and automation. | 35.6K | AGPL-3.0 | [Website](https://lightpanda.io/) · [GitHub](https://github.com/lightpanda-io/browser) |
+| [OpenCLI](https://openfree.tools/opencli) | Browser automation for AI agents | 32.0K | Apache-2.0 | [Website](https://github.com/jackwener/OpenCLI) · [GitHub](https://github.com/jackwener/OpenCLI) |
 | [ego lite](https://openfree.tools/ego-lite) | The fastest browser for AI agents to run browser automation | 16.5K | MIT | [Website](https://lite.ego.app/) · [GitHub](https://github.com/citrolabs/ego-lite) |
 | [ai-goofish-monitor](https://openfree.tools/ai-goofish-monitor) | Playwright and AI powered Xianyu monitoring and analysis | 16.2K | MIT | [Website](https://github.com/Usagi-org/ai-goofish-monitor) · [GitHub](https://github.com/Usagi-org/ai-goofish-monitor) |
+| [Donut Browser](https://openfree.tools/donut-browser) | The most private anti-detect browser. | 4.8K | AGPL-3.0 | [Website](https://donutbrowser.com/) · [GitHub](https://github.com/donutbrowser/donutbrowser) |
 | [Kitesurf](https://openfree.tools/kitesurf) | Stateless browser engine for agents on Cloudflare Workers | 0.8K | Apache-2.0 | [Website](https://kitesurf.dev/) · [GitHub](https://github.com/cloudflare/kitesurf) |
 
 <a id="category-computer-use-gui-agents"></a>
@@ -632,6 +642,7 @@ No published projects yet.
 | [Worktrunk](https://openfree.tools/worktrunk) | Git worktrees as easy as branches for parallel AI agents | 9.3K | Other | [Website](https://worktrunk.dev/) · [GitHub](https://github.com/max-sixty/worktrunk) |
 | [Filee](https://openfree.tools/filee) | Drag. Drop. Converted. | 8.6K | MIT | [Website](https://filee.sh/) · [GitHub](https://github.com/KnifeLemon/Filee) |
 | [HolyArrs](https://openfree.tools/holyarrs) | One app for your whole media server | 3.1K | AGPL-3.0 | [Website](https://holyarrs.com/) · [GitHub](https://github.com/HolyArrs/HolyArrs) |
+| [It’s a Plan](https://openfree.tools/it-s-a-plan) | Self-hosted issue tracking with no-code AI agents | 3.0K | AGPL-3.0 | [Website](https://itsaplan.dev/) · [GitHub](https://github.com/croffasia/itsaplan) |
 | [Agent Autoloop](https://openfree.tools/agent-autoloop) | Background loop for CLI agents, asking only when needed | 3.0K | MIT | [Website](https://github.com/KKKKhazix/agent-autoloop) · [GitHub](https://github.com/KKKKhazix/agent-autoloop) |
 | [outlookEmail](https://openfree.tools/outlookemail) | Multi-account email management and forwarding | 1.9K | — | [Website](https://github.com/assast/outlookEmail) · [GitHub](https://github.com/assast/outlookEmail) |
 | [OpenCode Manager](https://openfree.tools/opencode-manager) | Self-hosted command center for OpenCode | 0.9K | MIT | [Website](https://osp.fyi/opencode-manager) · [GitHub](https://github.com/chriswritescode-dev/opencode-manager) |
@@ -856,6 +867,7 @@ No published projects yet.
 | [ollama](https://openfree.tools/ollama) | Start building with open models. | 181.7K | MIT | [Website](https://ollama.com/) · [GitHub](https://github.com/ollama/ollama) |
 | [Colibri](https://openfree.tools/colibri) | Tiny engine, immense model. | 46.7K | Apache-2.0 | [Website](https://justvugg.github.io/colibri) · [GitHub](https://github.com/JustVugg/colibri) |
 | [oMLX](https://openfree.tools/omlx) | LLM inference, optimized for your Mac | 24.3K | Apache-2.0 | [Website](https://github.com/jundot/omlx) · [GitHub](https://github.com/jundot/omlx) |
+| [Basalt](https://openfree.tools/basalt) | Fast local inference engine for NVIDIA Blackwell | 3.5K | MIT | [Website](https://github.com/jesdga95/basalt) · [GitHub](https://github.com/jesdga95/basalt) |
 
 <a id="category-inference-servers-apis"></a>
 
@@ -951,6 +963,7 @@ No published projects yet.
 | [Free Claude Code](https://openfree.tools/free-claude-code) | Free tokens across 61 providers and 12 coding agents | 63.6K | Other | [Website](https://github.com/Alishahryar1/free-claude-code) · [GitHub](https://github.com/Alishahryar1/free-claude-code) |
 | [New API](https://openfree.tools/new-api) | Unified AI gateway for models, apps, and agents | 50.6K | AGPL-3.0 | [Website](https://www.newapi.ai/) · [GitHub](https://github.com/QuantumNous/new-api) |
 | [FreeLLMAPI](https://openfree.tools/freellmapi) | One OpenAI-compatible API for free LLM provider tiers | 48.0K | MIT | [Website](https://freellmapi.co/) · [GitHub](https://github.com/tashfeenahmed/freellmapi) |
+| [Manifest LLM Gateway](https://openfree.tools/manifest-llm-gateway) | One OpenAI-compatible endpoint for routing LLM queries | 7.7K | MIT | [Website](https://osp.fyi/llm-gateway) · [GitHub](https://github.com/mnfst/llm-gateway) |
 | [Helicone](https://openfree.tools/helicone) | AI Gateway and LLM observability platform | 6.2K | Apache-2.0 | [Website](https://www.helicone.ai/) · [GitHub](https://github.com/Helicone/helicone) |
 | [llm-d](https://openfree.tools/llm-d) | Kubernetes-native distributed LLM inference | 4.9K | Apache-2.0 | [Website](https://www.llm-d.ai/) · [GitHub](https://github.com/llm-d/llm-d) |
 
@@ -1212,6 +1225,7 @@ No published projects yet.
 | [RuView](https://openfree.tools/ruview) | WiFi sensing for pose, vitals, and presence | 100.6K | MIT | [Website](https://github.com/ruvnet/RuView) · [GitHub](https://github.com/ruvnet/RuView) |
 | [WebLLM](https://openfree.tools/webllm) | High-performance in-browser LLM inference engine | 19.3K | Apache-2.0 | [Website](https://webllm.mlc.ai/) · [GitHub](https://github.com/mlc-ai/web-llm) |
 | [FreeToken](https://openfree.tools/freetoken) | Datacenter-scale MoE model serving on your desktop | 15.1K | Apache-2.0 | [Website](https://github.com/FlashML-org/FreeToken) · [GitHub](https://github.com/FlashML-org/FreeToken) |
+| [Magnitude](https://openfree.tools/magnitude) | Run open models on the hardware you already own | 11.2K | Apache-2.0 | [Website](https://github.com/magnitudedev/magnitude) · [GitHub](https://github.com/magnitudedev/magnitude) |
 | [Splash](https://openfree.tools/splash) | A local inference engine for Apple silicon | 2.6K | Apache-2.0 | [Website](https://inco.ai/blog/splash/) · [GitHub](https://github.com/incoai/splash) |
 | [TensorFold](https://openfree.tools/tensorfold) | Native local LLM inference for Metal and CUDA. | 1.5K | Apache-2.0 | [Website](https://tensorfold.dev/) · [GitHub](https://github.com/ashhart/TensorFold) |
 
@@ -1233,6 +1247,7 @@ No published projects yet.
 | [Codex Security](https://openfree.tools/codex-security) | Find, validate, and fix security vulnerabilities in code | 11.4K | Apache-2.0 | [Website](https://github.com/openai/codex-security) · [GitHub](https://github.com/openai/codex-security) |
 | [ARTEX](https://openfree.tools/artex) | Autonomous pentesting that keeps its receipts. | 10.3K | AGPL-3.0 | [Website](https://osp.fyi/artex) · [GitHub](https://github.com/BaaRai/ARTEX) |
 | [ADR](https://openfree.tools/adr) | Enterprise security for AI agents | 2.1K | Apache-2.0 | [Website](https://arxiv.org/abs/2605.17380) · [GitHub](https://github.com/uber/ADR) |
+| [ArtexPot](https://openfree.tools/artexpot) | Honeypots that hack the hacking agent back | 1.0K | Other | [Website](https://osp.fyi/artexpot) · [GitHub](https://github.com/NebuSec/ArtexPot) |
 | [ZeroLeaks](https://openfree.tools/zeroleaks) | Continuous red teaming for AI agents | 0.7K | Other | [Website](https://zeroleaks.ai/) · [GitHub](https://github.com/ZeroLeaks/zeroleaks) |
 
 <a id="category-guardrails-content-moderation"></a>
