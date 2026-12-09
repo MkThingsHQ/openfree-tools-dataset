@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**535 个项目 · 83 个二级分类 · 每日同步**
+**545 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -163,6 +163,7 @@
 | [OpenBitFun](https://openfree.tools/zh/openbitfun) | 四模式智能体工作台，跨设备与手机遥控 | 4.6K | MIT | [官网](https://osp.fyi/openbitfun) · [GitHub](https://github.com/openBitFun/OpenBitFun) |
 | [CrossDesk](https://openfree.tools/zh/crossdesk) | 免费、轻量的开源跨平台远程桌面软件 | 4.5K | GPL-3.0 | [官网](https://www.crossdesk.cn/) · [GitHub](https://github.com/kunkundi/crossdesk) |
 | [Nod](https://openfree.tools/zh/nod) | 开源个人代理，行动前先征询 | 4.3K | Apache-2.0 | [官网](https://osp.fyi/nod) · [GitHub](https://github.com/n8n-io/nod) |
+| [Flectar Mail](https://openfree.tools/zh/flectar-mail) | 让邮件再次快起来 | 3.4K | AGPL-3.0 | [官网](http://flectar.com/mail/) · [GitHub](https://github.com/flectar/mail) |
 | [EAC-Desktop](https://openfree.tools/zh/eac-desktop) | 基于 DeepSeek Harness 的开源桌面工作台 | 3.1K | MIT | [官网](https://osp.fyi/eac-desktop) · [GitHub](https://github.com/Ebony-Vinyl/EAC-Desktop) |
 | [Lastbook](https://openfree.tools/zh/lastbook) | 离线知识、AI、地图与视频 | 2.8K | MIT | [官网](https://github.com/Immortal-Protocols/lastbook) · [GitHub](https://github.com/Immortal-Protocols/lastbook) |
 | [Yuvomi](https://openfree.tools/zh/yuvomi) | 自托管家庭规划工具 | 2.4K | MIT | [官网](https://osp.fyi/yuvomi) · [GitHub](https://github.com/ulsklyc/yuvomi) |
@@ -239,6 +240,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [TinyGo](https://openfree.tools/zh/tinygo) | 面向微控制器、WebAssembly 和命令行工具的 Go 编译器 | 18.2K | Other | [官网](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
+| [Aegis Authenticator](https://openfree.tools/zh/aegis-authenticator) | 面向 Android 的加密开源两步验证器 | 13.7K | GPL-3.0 | [官网](https://osp.fyi/aegis) · [GitHub](https://github.com/beemdevelopment/Aegis) |
 | [CleanYourTV](https://openfree.tools/zh/cleanyourtv) | 让电视告别广告。 | 12.8K | Other | [官网](https://cleanyour.tv/) · [GitHub](https://github.com/Gathin23/cleanyourtv) |
 | [DiscordChatExporter](https://openfree.tools/zh/discordchatexporter) | 将 Discord 频道历史导出为文件 | 12.5K | MIT | [官网](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
 | [Nginx UI](https://openfree.tools/zh/nginx-ui) | 用于管理 Nginx 的 Web 控制面板 | 11.9K | AGPL-3.0 | [官网](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
@@ -247,7 +249,9 @@
 | [Windhawk](https://openfree.tools/zh/windhawk) | Windows 程序的自定义应用市场 | 10.0K | GPL-3.0 | [官网](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) |
 | [FileBrowser Quantum](https://openfree.tools/zh/filebrowser-quantum) | 最佳免费自托管网页文件管理器 | 9.4K | Apache-2.0 | [官网](https://osp.fyi/filebrowser) · [GitHub](https://github.com/gtsteffaniak/filebrowser) |
 | [Floccus](https://openfree.tools/zh/floccus) | 在浏览器和设备间私密同步书签 | 8.7K | MPL-2.0 | [官网](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
+| [Mountpoint for Amazon S3](https://openfree.tools/zh/mountpoint-for-amazon-s3) | 将 Amazon S3 存储桶挂载为本地文件系统 | 5.8K | Apache-2.0 | [官网](https://osp.fyi/mountpoint-s3) · [GitHub](https://github.com/awslabs/mountpoint-s3) |
 | [Nginx Ultimate Bad Bot Blocker](https://openfree.tools/zh/nginx-ultimate-bad-bot-blocker) | 在 Nginx 层提前拦截恶意爬虫与垃圾流量 | 4.9K | Other | [官网](https://osp.fyi/nginx-ultimate-bad-bot-blocker) · [GitHub](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) |
+| [Mochy Music](https://openfree.tools/zh/mochy-music) | 不收集数据的开源 Android 音乐播放器 | 4.7K | GPL-3.0 | [官网](https://osp.fyi/mochy-music) · [GitHub](https://github.com/realidkroo/Mochy-Music) |
 | [Zen](https://openfree.tools/zh/zen) | 系统级广告拦截与隐私防护 | 4.5K | MIT | [官网](https://osp.fyi/zen-desktop) · [GitHub](https://github.com/irbis-sh/zen-desktop) |
 | [Search](https://openfree.tools/zh/search) | 小巧安静的 macOS WebKit 浏览器 | 4.2K | MIT | [官网](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
 | [xnulinux](https://openfree.tools/zh/xnulinux) | 在 arm64 Linux 上无需虚拟机管理程序运行 macOS 桌面 | 3.4K | Other | [官网](https://osp.fyi/xnulinux) · [GitHub](https://github.com/AFK-surf/xnulinux) |
@@ -284,6 +288,7 @@
 | [无限画布](https://openfree.tools/zh/infinite-canvas) | 在画布上连续推演 AI 图片与视频创作 | 9.2K | MIT | [官网](https://canvas.best/) · [GitHub](https://github.com/basketikun/infinite-canvas) |
 | [Mochi Diffusion](https://openfree.tools/zh/mochi-diffusion) | 在 Mac 上原生运行 Stable Diffusion 与 FLUX.2 Klein | 8.0K | GPL-3.0 | [官网](https://github.com/MochiDiffusion/MochiDiffusion) · [GitHub](https://github.com/MochiDiffusion/MochiDiffusion) |
 | [Jellyfish](https://openfree.tools/zh/jellyfish) | 开源 AI 短剧制作工作台，从剧本拆解到分镜与视频生成 | 7.4K | Apache-2.0 | [官网](https://www.jellyfishai.cc/) · [GitHub](https://github.com/Forget-C/Jellyfish) |
+| [Unlimited-SVG](https://openfree.tools/zh/unlimited-svg) | 在本地将任意图像重绘为可编辑 SVG | 4.0K | MIT | [官网](https://osp.fyi/unlimited-svg) · [GitHub](https://github.com/baidu/Unlimited-SVG) |
 | [Top-Conf Figure Gallery](https://openfree.tools/zh/top-conf-figure-gallery) | 精选 Figure 1 画廊与 FigureForge 制图 | 1.6K | Other | [官网](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) |
 | [anidoodle](https://openfree.tools/zh/anidoodle) | 以代码创作手绘插画与动画。 | 1.5K | Apache-2.0 | [官网](https://alexgreenshpun.com/) · [GitHub](https://github.com/alexgreensh/anidoodle) |
 
@@ -296,6 +301,7 @@
 | [PhotoCraft](https://openfree.tools/zh/photocraft) | 你早已熟悉的开源图像编辑器 | 62.7K | Apache-2.0 | [官网](https://github.com/storytold/photocraft) · [GitHub](https://github.com/storytold/photocraft) |
 | [Kornia](https://openfree.tools/zh/kornia) | 面向 PyTorch 的可微分计算机视觉库 | 11.6K | Apache-2.0 | [官网](https://github.com/kornia/kornia) · [GitHub](https://github.com/kornia/kornia) |
 | [Doory](https://openfree.tools/zh/doory) | 自托管浏览器设计编辑器，支持视频导出 | 3.0K | Other | [官网](https://osp.fyi/doory) · [GitHub](https://github.com/shaongitbd/doory) |
+| [SnowAir 轻雪](https://openfree.tools/zh/snowair) | 轻量 Windows 截图与标注工具 | 1.2K | Apache-2.0 | [官网](https://github.com/CM-idea/SnowAir) · [GitHub](https://github.com/CM-idea/SnowAir) |
 
 <a id="category-video-generation"></a>
 
@@ -1131,6 +1137,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [Fider](https://openfree.tools/zh/fider) | 收集并排序反馈的开放平台 | 4.6K | AGPL-3.0 | [官网](https://osp.fyi/fider) · [GitHub](https://github.com/getfider/fider) |
+| [wacrm](https://openfree.tools/zh/wacrm) | 可自托管的 WhatsApp CRM 模板 | 3.9K | MIT | [官网](https://osp.fyi/wacrm) · [GitHub](https://github.com/ArnasDon/wacrm) |
 
 <a id="category-sales-marketing-automation"></a>
 
@@ -1166,13 +1173,17 @@
 
 ### 医疗与健康
 
-暂无已发布项目。
+| 项目 | 简介 | Stars | 许可证 | 链接 |
+| --- | --- | ---: | --- | --- |
+| [SparkyFitness](https://openfree.tools/zh/sparkyfitness) | 面向家庭的自托管健身追踪平台 | 7.0K | Other | [官网](https://osp.fyi/sparkyfitness) · [GitHub](https://github.com/CodeWithCJ/SparkyFitness) |
 
 <a id="category-education-learning"></a>
 
 ### 教育与学习
 
-暂无已发布项目。
+| 项目 | 简介 | Stars | 许可证 | 链接 |
+| --- | --- | ---: | --- | --- |
+| [Vibe Learning](https://openfree.tools/zh/vibe-learning) | 让 AI 边讲边画，把想学的概念画成图 | 0.8K | MIT | [官网](https://github.com/Tasihi89/vibe-learning) · [GitHub](https://github.com/Tasihi89/vibe-learning) |
 
 <a id="category-jobs-recruiting"></a>
 
@@ -1190,7 +1201,9 @@
 
 ### 目标检测与跟踪
 
-暂无已发布项目。
+| 项目 | 简介 | Stars | 许可证 | 链接 |
+| --- | --- | ---: | --- | --- |
+| [CosmoEdge](https://openfree.tools/zh/cosmoedge) | 将视频转化为边缘侧可执行事件 | 2.3K | Apache-2.0 | [官网](https://www.cosmowander.ai/) · [GitHub](https://github.com/cosmo-wander-ai/cosmo-edge) |
 
 <a id="category-segmentation-image-understanding"></a>
 

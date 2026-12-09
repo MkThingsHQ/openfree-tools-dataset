@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**535 projects · 83 subcategories · Synced daily**
+**545 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -164,6 +164,7 @@ No sponsors yet.
 | [OpenBitFun](https://openfree.tools/openbitfun) | Open-source agent workspace with four modes and remote | 4.6K | MIT | [Website](https://osp.fyi/openbitfun) · [GitHub](https://github.com/openBitFun/OpenBitFun) |
 | [CrossDesk](https://openfree.tools/crossdesk) | Free, lightweight open-source remote desktop | 4.5K | GPL-3.0 | [Website](https://www.crossdesk.cn/) · [GitHub](https://github.com/kunkundi/crossdesk) |
 | [Nod](https://openfree.tools/nod) | Open-source personal agent that asks before it acts | 4.3K | Apache-2.0 | [Website](https://osp.fyi/nod) · [GitHub](https://github.com/n8n-io/nod) |
+| [Flectar Mail](https://openfree.tools/flectar-mail) | Email, made fast again | 3.4K | AGPL-3.0 | [Website](http://flectar.com/mail/) · [GitHub](https://github.com/flectar/mail) |
 | [EAC-Desktop](https://openfree.tools/eac-desktop) | Open-source desktop workbench built on DeepSeek Harness | 3.1K | MIT | [Website](https://osp.fyi/eac-desktop) · [GitHub](https://github.com/Ebony-Vinyl/EAC-Desktop) |
 | [Lastbook](https://openfree.tools/lastbook) | Offline knowledge, AI, maps, and videos | 2.8K | MIT | [Website](https://github.com/Immortal-Protocols/lastbook) · [GitHub](https://github.com/Immortal-Protocols/lastbook) |
 | [Yuvomi](https://openfree.tools/yuvomi) | The self-hosted family planner | 2.4K | MIT | [Website](https://osp.fyi/yuvomi) · [GitHub](https://github.com/ulsklyc/yuvomi) |
@@ -240,6 +241,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [TinyGo](https://openfree.tools/tinygo) | Go compiler for microcontrollers, WebAssembly, and CLI tools | 18.2K | Other | [Website](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
+| [Aegis Authenticator](https://openfree.tools/aegis-authenticator) | Encrypted, open source 2FA for Android | 13.7K | GPL-3.0 | [Website](https://osp.fyi/aegis) · [GitHub](https://github.com/beemdevelopment/Aegis) |
 | [CleanYourTV](https://openfree.tools/cleanyourtv) | Your TV, minus the ads. | 12.8K | Other | [Website](https://cleanyour.tv/) · [GitHub](https://github.com/Gathin23/cleanyourtv) |
 | [DiscordChatExporter](https://openfree.tools/discordchatexporter) | Export Discord channel history to files | 12.5K | MIT | [Website](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
 | [Nginx UI](https://openfree.tools/nginx-ui) | Web-based control panel for Nginx | 11.9K | AGPL-3.0 | [Website](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
@@ -248,7 +250,9 @@ No published projects yet.
 | [Windhawk](https://openfree.tools/windhawk) | Customization marketplace for Windows programs | 10.0K | GPL-3.0 | [Website](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) |
 | [FileBrowser Quantum](https://openfree.tools/filebrowser-quantum) | The best free self-hosted web-based file manager. | 9.4K | Apache-2.0 | [Website](https://osp.fyi/filebrowser) · [GitHub](https://github.com/gtsteffaniak/filebrowser) |
 | [Floccus](https://openfree.tools/floccus) | Sync your bookmarks privately across browsers and devices | 8.7K | MPL-2.0 | [Website](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
+| [Mountpoint for Amazon S3](https://openfree.tools/mountpoint-for-amazon-s3) | Mount an Amazon S3 bucket as a local file system | 5.8K | Apache-2.0 | [Website](https://osp.fyi/mountpoint-s3) · [GitHub](https://github.com/awslabs/mountpoint-s3) |
 | [Nginx Ultimate Bad Bot Blocker](https://openfree.tools/nginx-ultimate-bad-bot-blocker) | Block bad bots and spam referrers at the Nginx level | 4.9K | Other | [Website](https://osp.fyi/nginx-ultimate-bad-bot-blocker) · [GitHub](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) |
+| [Mochy Music](https://openfree.tools/mochy-music) | Open-source Android music player that doesn't phone home | 4.7K | GPL-3.0 | [Website](https://osp.fyi/mochy-music) · [GitHub](https://github.com/realidkroo/Mochy-Music) |
 | [Zen](https://openfree.tools/zen) | System-wide ad-blocker and privacy guard | 4.5K | MIT | [Website](https://osp.fyi/zen-desktop) · [GitHub](https://github.com/irbis-sh/zen-desktop) |
 | [Search](https://openfree.tools/search) | A small, quiet WebKit browser for macOS | 4.2K | MIT | [Website](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
 | [xnulinux](https://openfree.tools/xnulinux) | Run macOS userspace on Linux without a hypervisor | 3.4K | Other | [Website](https://osp.fyi/xnulinux) · [GitHub](https://github.com/AFK-surf/xnulinux) |
@@ -285,6 +289,7 @@ No published projects yet.
 | [Infinite Canvas](https://openfree.tools/infinite-canvas) | One canvas for AI images, video, and visual iteration | 9.2K | MIT | [Website](https://canvas.best/) · [GitHub](https://github.com/basketikun/infinite-canvas) |
 | [Mochi Diffusion](https://openfree.tools/mochi-diffusion) | Run Stable Diffusion and FLUX.2 Klein natively on Mac | 8.0K | GPL-3.0 | [Website](https://github.com/MochiDiffusion/MochiDiffusion) · [GitHub](https://github.com/MochiDiffusion/MochiDiffusion) |
 | [Jellyfish](https://openfree.tools/jellyfish) | Open-source AI short drama studio, script to video | 7.4K | Apache-2.0 | [Website](https://www.jellyfishai.cc/) · [GitHub](https://github.com/Forget-C/Jellyfish) |
+| [Unlimited-SVG](https://openfree.tools/unlimited-svg) | Redraw any image as an editable SVG locally | 4.0K | MIT | [Website](https://osp.fyi/unlimited-svg) · [GitHub](https://github.com/baidu/Unlimited-SVG) |
 | [Top-Conf Figure Gallery](https://openfree.tools/top-conf-figure-gallery) | Curated Figure 1 gallery with FigureForge drafting | 1.6K | Other | [Website](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) |
 | [anidoodle](https://openfree.tools/anidoodle) | Hand-drawn art and animation, written as code. | 1.5K | Apache-2.0 | [Website](https://alexgreenshpun.com/) · [GitHub](https://github.com/alexgreensh/anidoodle) |
 
@@ -297,6 +302,7 @@ No published projects yet.
 | [PhotoCraft](https://openfree.tools/photocraft) | The open-source image editor you already know how to use. | 62.7K | Apache-2.0 | [Website](https://github.com/storytold/photocraft) · [GitHub](https://github.com/storytold/photocraft) |
 | [Kornia](https://openfree.tools/kornia) | Differentiable computer vision for PyTorch | 11.6K | Apache-2.0 | [Website](https://github.com/kornia/kornia) · [GitHub](https://github.com/kornia/kornia) |
 | [Doory](https://openfree.tools/doory) | Self-hosted browser design editor with video export | 3.0K | Other | [Website](https://osp.fyi/doory) · [GitHub](https://github.com/shaongitbd/doory) |
+| [SnowAir 轻雪](https://openfree.tools/snowair) | Lightweight Windows screenshot and annotation tool | 1.2K | Apache-2.0 | [Website](https://github.com/CM-idea/SnowAir) · [GitHub](https://github.com/CM-idea/SnowAir) |
 
 <a id="category-video-generation"></a>
 
@@ -1132,6 +1138,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [Fider](https://openfree.tools/fider) | Open platform to collect and prioritize feedback | 4.6K | AGPL-3.0 | [Website](https://osp.fyi/fider) · [GitHub](https://github.com/getfider/fider) |
+| [wacrm](https://openfree.tools/wacrm) | Self-hosted WhatsApp CRM template | 3.9K | MIT | [Website](https://osp.fyi/wacrm) · [GitHub](https://github.com/ArnasDon/wacrm) |
 
 <a id="category-sales-marketing-automation"></a>
 
@@ -1167,13 +1174,17 @@ No published projects yet.
 
 ### Healthcare &amp; Medical
 
-No published projects yet.
+| Project | Description | Stars | License | Links |
+| --- | --- | ---: | --- | --- |
+| [SparkyFitness](https://openfree.tools/sparkyfitness) | Self-hosted fitness tracking for the whole household | 7.0K | Other | [Website](https://osp.fyi/sparkyfitness) · [GitHub](https://github.com/CodeWithCJ/SparkyFitness) |
 
 <a id="category-education-learning"></a>
 
 ### Education &amp; Learning
 
-No published projects yet.
+| Project | Description | Stars | License | Links |
+| --- | --- | ---: | --- | --- |
+| [Vibe Learning](https://openfree.tools/vibe-learning) | AI explains and draws the concepts you want to learn | 0.8K | MIT | [Website](https://github.com/Tasihi89/vibe-learning) · [GitHub](https://github.com/Tasihi89/vibe-learning) |
 
 <a id="category-jobs-recruiting"></a>
 
@@ -1191,7 +1202,9 @@ No published projects yet.
 
 ### Object Detection &amp; Tracking
 
-No published projects yet.
+| Project | Description | Stars | License | Links |
+| --- | --- | ---: | --- | --- |
+| [CosmoEdge](https://openfree.tools/cosmoedge) | Turn video into actionable events at the edge. | 2.3K | Apache-2.0 | [Website](https://www.cosmowander.ai/) · [GitHub](https://github.com/cosmo-wander-ai/cosmo-edge) |
 
 <a id="category-segmentation-image-understanding"></a>
 
