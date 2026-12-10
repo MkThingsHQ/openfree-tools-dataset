@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**545 projects · 83 subcategories · Synced daily**
+**555 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -136,6 +136,7 @@ No sponsors yet.
 | [Cherry Studio](https://openfree.tools/cherry-studio) | The All-in-One AI Workstation | 52.2K | AGPL-3.0 | [Website](https://cherryai.com/) · [GitHub](https://github.com/CherryHQ/cherry-studio) |
 | [Buzz](https://openfree.tools/buzz) | A self-hostable workspace for humans and AI agents | 37.2K | Apache-2.0 | [Website](https://github.com/block/buzz) · [GitHub](https://github.com/block/buzz) |
 | [Strata](https://openfree.tools/strata) | Run Qwen3.8-Flash-Next on your own PC | 31.2K | MIT | [Website](https://github.com/Niko1221/Strata) · [GitHub](https://github.com/Niko1221/Strata) |
+| [LangBot](https://openfree.tools/langbot) | Production-grade platform for building agentic IM bots | 20.4K | Apache-2.0 | [Website](https://github.com/langbot-app/LangBot) · [GitHub](https://github.com/langbot-app/LangBot) |
 | [Jev Chat Assistant](https://openfree.tools/jev-chat-assistant) | Reads chats, judges intent, drafts replies you send | 8.1K | MIT | [Website](https://chatjevs.com/) · [GitHub](https://github.com/jev-chat/jev-chat-jarvis) |
 | [TurboFieldfare](https://openfree.tools/turbofieldfare) | Gemma 4 26B-A4B inference in about 2 GB of RAM | 7.4K | Apache-2.0 | [Website](https://github.com/drumih/turbo-fieldfare) · [GitHub](https://github.com/drumih/turbo-fieldfare) |
 | [MausBot](https://openfree.tools/openmausbot) | Your own team of AI bots, on your machine | 7.1K | Apache-2.0 | [Website](https://github.com/milind-soni/OpenMausBot) · [GitHub](https://github.com/milind-soni/OpenMausBot) |
@@ -290,6 +291,7 @@ No published projects yet.
 | [Mochi Diffusion](https://openfree.tools/mochi-diffusion) | Run Stable Diffusion and FLUX.2 Klein natively on Mac | 8.0K | GPL-3.0 | [Website](https://github.com/MochiDiffusion/MochiDiffusion) · [GitHub](https://github.com/MochiDiffusion/MochiDiffusion) |
 | [Jellyfish](https://openfree.tools/jellyfish) | Open-source AI short drama studio, script to video | 7.4K | Apache-2.0 | [Website](https://www.jellyfishai.cc/) · [GitHub](https://github.com/Forget-C/Jellyfish) |
 | [Unlimited-SVG](https://openfree.tools/unlimited-svg) | Redraw any image as an editable SVG locally | 4.0K | MIT | [Website](https://osp.fyi/unlimited-svg) · [GitHub](https://github.com/baidu/Unlimited-SVG) |
+| [gflow-cli](https://openfree.tools/gflow-cli) | Agent-driven MCP server and CLI for Google Flow | 1.8K | MIT | [Website](https://ffroliva.github.io/gflow-cli/) · [GitHub](https://github.com/ffroliva/gflow-cli) |
 | [Top-Conf Figure Gallery](https://openfree.tools/top-conf-figure-gallery) | Curated Figure 1 gallery with FigureForge drafting | 1.6K | Other | [Website](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) |
 | [anidoodle](https://openfree.tools/anidoodle) | Hand-drawn art and animation, written as code. | 1.5K | Apache-2.0 | [Website](https://alexgreenshpun.com/) · [GitHub](https://github.com/alexgreensh/anidoodle) |
 
@@ -554,6 +556,7 @@ No published projects yet.
 | [Onyx](https://openfree.tools/onyx) | Complete Context for Your Humans and Agents | 32.3K | Other | [Website](https://onyx.app/) · [GitHub](https://github.com/onyx-dot-app/onyx) |
 | [NanoClaw](https://openfree.tools/nanoclaw) | Your personal AI agent. Secure. Lightweight. Yours. | 30.8K | MIT | [Website](https://nanoclaw.dev/) · [GitHub](https://github.com/nanocoai/nanoclaw) |
 | [OpenAI Agents SDK](https://openfree.tools/openai-agents-sdk) | A lightweight, powerful framework for multi-agent workflows | 29.7K | MIT | [Website](https://openai.github.io/openai-agents-python/) · [GitHub](https://github.com/openai/openai-agents-python) |
+| [GPT Researcher](https://openfree.tools/gpt-researcher) | Autonomous AI research agent for deep, cited reports | 29.6K | Apache-2.0 | [Website](https://gptr.dev/) · [GitHub](https://github.com/assafelovic/gpt-researcher) |
 | [Mastra](https://openfree.tools/mastra) | TypeScript framework for AI agents and applications | 28.9K | Other | [Website](https://mastra.ai/) · [GitHub](https://github.com/mastra-ai/mastra) |
 | [Agent Development Kit (ADK)](https://openfree.tools/agent-development-kit-adk) | Open-source framework for building production AI agents | 22.0K | Apache-2.0 | [Website](https://google.github.io/adk-docs/) · [GitHub](https://github.com/google/adk-python) |
 | [SWE-agent](https://openfree.tools/swe-agent) | Autonomous software engineering agent | 20.4K | MIT | [Website](https://swe-agent.com/) · [GitHub](https://github.com/SWE-agent/SWE-agent) |
@@ -697,6 +700,7 @@ No published projects yet.
 | [GhidraMCP](https://openfree.tools/ghidramcp) | MCP server for Ghidra reverse engineering | 11.7K | Apache-2.0 | [Website](https://github.com/LaurieWired/GhidraMCP) · [GitHub](https://github.com/LaurieWired/GhidraMCP) |
 | [Manufact](https://openfree.tools/manufact) | The MCP cloud for building, testing, and shipping MCP apps | 10.8K | MIT | [Website](https://manufact.com/) · [GitHub](https://github.com/mcp-use/mcp-use) |
 | [Craft Anything](https://openfree.tools/craft-anything) | Study any software, then build your own with AI | 9.7K | Apache-2.0 | [Website](https://github.com/storytold/craft-anything) · [GitHub](https://github.com/storytold/craft-anything) |
+| [Sellbird](https://openfree.tools/sellbird) | Sales tools inside the AI you already use | 9.5K | AGPL-3.0 | [Website](https://github.com/ethanplusai/sellbird) · [GitHub](https://github.com/ethanplusai/sellbird) |
 | [mcp-go](https://openfree.tools/mcp-go) | Go library for building Model Context Protocol servers | 9.3K | MIT | [Website](https://osp.fyi/mcp-go) · [GitHub](https://github.com/mark3labs/mcp-go) |
 | [universal-modder](https://openfree.tools/universal-modder) | Let AI coding agents mod almost any PC game you own. | 8.6K | MIT | [Website](https://github.com/rehan-remade/universal-modder) · [GitHub](https://github.com/rehan-remade/universal-modder) |
 | [GenOffice](https://openfree.tools/genoffice) | Free, open-source AI office suite for desktop | 7.9K | Apache-2.0 | [Website](https://genoffice.ai/) · [GitHub](https://github.com/genspark-ai/genoffice) |
@@ -712,6 +716,8 @@ No published projects yet.
 | [PipesHub](https://openfree.tools/pipeshub) | Open-source, permission-aware context for AI agents | 4.0K | Apache-2.0 | [Website](https://pipeshub.com/) · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) |
 | [fast-anything](https://openfree.tools/fast-anything) | Don't rewrite it in Rust. Rewrite the 5% that's slow. | 3.6K | MIT | [Website](https://osp.fyi/fast-anything) · [GitHub](https://github.com/EL4CTEO/fast-anything) |
 | [Mailflare](https://openfree.tools/mailflare) | Professional email for individuals and teams | 3.6K | AGPL-3.0 | [Website](https://mailflare.co/) · [GitHub](https://github.com/hieunc229/mailflare) |
+| [mcpfs](https://openfree.tools/mcpfs) | Expose MCP servers as a read-only filesystem | 3.4K | Apache-2.0 | [Website](https://github.com/openai/mcpfs) · [GitHub](https://github.com/openai/mcpfs) |
+| [Argent](https://openfree.tools/argent) | Agentic toolkit to control, debug, and profile mobile apps | 3.3K | Apache-2.0 | [Website](https://argent.swmansion.com/) · [GitHub](https://github.com/software-mansion/argent) |
 | [Agent Toolkit for AWS](https://openfree.tools/agent-toolkit-for-aws) | AWS-supported MCP servers, skills, and plugins for agents | 3.0K | Apache-2.0 | [Website](https://github.com/aws/agent-toolkit-for-aws) · [GitHub](https://github.com/aws/agent-toolkit-for-aws) |
 | [open-computer-use](https://openfree.tools/open-computer-use) | Open-source Computer Use service wrapped as MCP | 2.6K | MIT | [Website](https://github.com/iFurySt/open-computer-use) · [GitHub](https://github.com/iFurySt/open-computer-use) |
 | [Memanto](https://openfree.tools/memanto) | Memory that AI agents love. | 2.5K | Apache-2.0 | [Website](https://osp.fyi/memanto) · [GitHub](https://github.com/moorcheh-ai/memanto) |
@@ -726,6 +732,7 @@ No published projects yet.
 | [Captae](https://openfree.tools/captae) | Local media downloader and library with MCP access | 1.4K | AGPL-3.0 | [Website](https://github.com/sol1560/Captae) · [GitHub](https://github.com/sol1560/Captae) |
 | [矩媒 MatrixMedia](https://openfree.tools/matrixmedia) | Multi-platform video publishing for account matrices | 1.3K | GPL-2.0 | [Website](https://hanliang97.github.io/MatrixMedia/) · [GitHub](https://github.com/hanliang97/MatrixMedia) |
 | [Pomerado](https://openfree.tools/pomerado) | Turn any website into an API or MCP in minutes | 1.1K | MIT | [Website](https://github.com/Pomerado/pomerado) · [GitHub](https://github.com/Pomerado/pomerado) |
+| [rust-blender-mcp](https://openfree.tools/rust-blender-mcp) | Blender MCP in Rust with faster tool calls | 1.1K | Apache-2.0 | [Website](https://github.com/EL4CTEO/rust-blender-mcp) · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) |
 | [mcp-for-blender-pro](https://openfree.tools/mcp-for-blender-pro) | AI assistant and MCP server for Blender | 1.0K | MIT | [Website](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 | [RustXNG](https://openfree.tools/rustxng) | Self-hosted metasearch and grounding engine for AI agents | 0.9K | AGPL-3.0 | [Website](https://github.com/sahenjp/RustXNG) · [GitHub](https://github.com/sahenjp/RustXNG) |
 | [PaperPilot](https://openfree.tools/paperpilot) | Local Rust PDF toolkit for AI agents and people | 0.7K | Other | [Website](https://github.com/KrushnaVardhanReddy/PaperPilot) · [GitHub](https://github.com/KrushnaVardhanReddy/PaperPilot) |
@@ -885,6 +892,7 @@ No published projects yet.
 | [DwarfStar](https://openfree.tools/dwarfstar) | Local inference engine for DeepSeek, GLM, and Qwen | 24.0K | MIT | [Website](https://github.com/antirez/ds4) · [GitHub](https://github.com/antirez/ds4) |
 | [DeepInfer](https://openfree.tools/deepinfer) | High-performance inference framework for DeepSeek models | 7.9K | Apache-2.0 | [Website](https://github.com/deepseek-ai/DeepInfer) · [GitHub](https://github.com/deepseek-ai/DeepInfer) |
 | [TrnRT](https://openfree.tools/trnrt) | Open LLM inference engine for AWS Trainium | 1.6K | Apache-2.0 | [Website](https://osp.fyi/trnrt) · [GitHub](https://github.com/RunanywhereAI/trnrt) |
+| [COVEX Neuron](https://openfree.tools/covex-neuron) | Verified throughput optimizations for vLLM on AWS Trainium | 1.3K | Apache-2.0 | [Website](https://github.com/Covex-Code/covex-neuron) · [GitHub](https://github.com/Covex-Code/covex-neuron) |
 
 <a id="category-quantization-acceleration"></a>
 
@@ -1239,6 +1247,7 @@ No published projects yet.
 | [WebLLM](https://openfree.tools/webllm) | High-performance in-browser LLM inference engine | 19.3K | Apache-2.0 | [Website](https://webllm.mlc.ai/) · [GitHub](https://github.com/mlc-ai/web-llm) |
 | [FreeToken](https://openfree.tools/freetoken) | Datacenter-scale MoE model serving on your desktop | 15.1K | Apache-2.0 | [Website](https://github.com/FlashML-org/FreeToken) · [GitHub](https://github.com/FlashML-org/FreeToken) |
 | [Magnitude](https://openfree.tools/magnitude) | Run open models on the hardware you already own | 11.2K | Apache-2.0 | [Website](https://github.com/magnitudedev/magnitude) · [GitHub](https://github.com/magnitudedev/magnitude) |
+| [llm.asm](https://openfree.tools/llm-asm) | Bare-metal UEFI AI OS and GPU inference engine | 6.9K | MIT | [Website](https://github.com/alesha-pro/llm.asm) · [GitHub](https://github.com/alesha-pro/llm.asm) |
 | [Splash](https://openfree.tools/splash) | A local inference engine for Apple silicon | 2.6K | Apache-2.0 | [Website](https://inco.ai/blog/splash/) · [GitHub](https://github.com/incoai/splash) |
 | [TensorFold](https://openfree.tools/tensorfold) | Native local LLM inference for Metal and CUDA. | 1.5K | Apache-2.0 | [Website](https://tensorfold.dev/) · [GitHub](https://github.com/ashhart/TensorFold) |
 
@@ -1260,6 +1269,7 @@ No published projects yet.
 | [Codex Security](https://openfree.tools/codex-security) | Find, validate, and fix security vulnerabilities in code | 11.4K | Apache-2.0 | [Website](https://github.com/openai/codex-security) · [GitHub](https://github.com/openai/codex-security) |
 | [ARTEX](https://openfree.tools/artex) | Autonomous pentesting that keeps its receipts. | 10.3K | AGPL-3.0 | [Website](https://osp.fyi/artex) · [GitHub](https://github.com/BaaRai/ARTEX) |
 | [ADR](https://openfree.tools/adr) | Enterprise security for AI agents | 2.1K | Apache-2.0 | [Website](https://arxiv.org/abs/2605.17380) · [GitHub](https://github.com/uber/ADR) |
+| [Anneal](https://openfree.tools/anneal) | Formal verification for Rust programs in Lean 4 | 1.6K | Apache-2.0 | [Website](https://anneal.rs/) · [GitHub](https://github.com/google/anneal) |
 | [ArtexPot](https://openfree.tools/artexpot) | Honeypots that hack the hacking agent back | 1.0K | Other | [Website](https://osp.fyi/artexpot) · [GitHub](https://github.com/NebuSec/ArtexPot) |
 | [ZeroLeaks](https://openfree.tools/zeroleaks) | Continuous red teaming for AI agents | 0.7K | Other | [Website](https://zeroleaks.ai/) · [GitHub](https://github.com/ZeroLeaks/zeroleaks) |
 

@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**545 个项目 · 83 个二级分类 · 每日同步**
+**555 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -135,6 +135,7 @@
 | [Cherry Studio](https://openfree.tools/zh/cherry-studio) | 一体化 AI 工作站 | 52.2K | AGPL-3.0 | [官网](https://cherryai.com/) · [GitHub](https://github.com/CherryHQ/cherry-studio) |
 | [Buzz](https://openfree.tools/zh/buzz) | 人类与 AI 代理可共同使用的自托管工作区 | 37.2K | Apache-2.0 | [官网](https://github.com/block/buzz) · [GitHub](https://github.com/block/buzz) |
 | [Strata](https://openfree.tools/zh/strata) | 在自己的 PC 上运行 Qwen3.8-Flash-Next | 31.2K | MIT | [官网](https://github.com/Niko1221/Strata) · [GitHub](https://github.com/Niko1221/Strata) |
+| [LangBot](https://openfree.tools/zh/langbot) | 生产级智能 IM 机器人构建平台 | 20.4K | Apache-2.0 | [官网](https://github.com/langbot-app/LangBot) · [GitHub](https://github.com/langbot-app/LangBot) |
 | [Jev Chat Assistant](https://openfree.tools/zh/jev-chat-assistant) | 先读聊天，判断意图，起草回复，发送由你决定 | 8.1K | MIT | [官网](https://chatjevs.com/) · [GitHub](https://github.com/jev-chat/jev-chat-jarvis) |
 | [TurboFieldfare](https://openfree.tools/zh/turbofieldfare) | 在约 2 GB 内存中运行 Gemma 4 26B-A4B | 7.4K | Apache-2.0 | [官网](https://github.com/drumih/turbo-fieldfare) · [GitHub](https://github.com/drumih/turbo-fieldfare) |
 | [MausBot](https://openfree.tools/zh/openmausbot) | 在你自己的电脑上运行你的 AI 机器人团队 | 7.1K | Apache-2.0 | [官网](https://github.com/milind-soni/OpenMausBot) · [GitHub](https://github.com/milind-soni/OpenMausBot) |
@@ -289,6 +290,7 @@
 | [Mochi Diffusion](https://openfree.tools/zh/mochi-diffusion) | 在 Mac 上原生运行 Stable Diffusion 与 FLUX.2 Klein | 8.0K | GPL-3.0 | [官网](https://github.com/MochiDiffusion/MochiDiffusion) · [GitHub](https://github.com/MochiDiffusion/MochiDiffusion) |
 | [Jellyfish](https://openfree.tools/zh/jellyfish) | 开源 AI 短剧制作工作台，从剧本拆解到分镜与视频生成 | 7.4K | Apache-2.0 | [官网](https://www.jellyfishai.cc/) · [GitHub](https://github.com/Forget-C/Jellyfish) |
 | [Unlimited-SVG](https://openfree.tools/zh/unlimited-svg) | 在本地将任意图像重绘为可编辑 SVG | 4.0K | MIT | [官网](https://osp.fyi/unlimited-svg) · [GitHub](https://github.com/baidu/Unlimited-SVG) |
+| [gflow-cli](https://openfree.tools/zh/gflow-cli) | 面向 Google Flow 的智能体驱动 MCP 服务器与 CLI | 1.8K | MIT | [官网](https://ffroliva.github.io/gflow-cli/) · [GitHub](https://github.com/ffroliva/gflow-cli) |
 | [Top-Conf Figure Gallery](https://openfree.tools/zh/top-conf-figure-gallery) | 精选 Figure 1 画廊与 FigureForge 制图 | 1.6K | Other | [官网](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) |
 | [anidoodle](https://openfree.tools/zh/anidoodle) | 以代码创作手绘插画与动画。 | 1.5K | Apache-2.0 | [官网](https://alexgreenshpun.com/) · [GitHub](https://github.com/alexgreensh/anidoodle) |
 
@@ -553,6 +555,7 @@
 | [Onyx](https://openfree.tools/zh/onyx) | 为您的员工和AI代理提供完整上下文 | 32.3K | Other | [官网](https://onyx.app/) · [GitHub](https://github.com/onyx-dot-app/onyx) |
 | [NanoClaw](https://openfree.tools/zh/nanoclaw) | 您的个人 AI 代理。安全。轻量。属于您。 | 30.8K | MIT | [官网](https://nanoclaw.dev/) · [GitHub](https://github.com/nanocoai/nanoclaw) |
 | [OpenAI Agents SDK](https://openfree.tools/zh/openai-agents-sdk) | 轻量且强大的多智能体工作流框架 | 29.7K | MIT | [官网](https://openai.github.io/openai-agents-python/) · [GitHub](https://github.com/openai/openai-agents-python) |
+| [GPT Researcher](https://openfree.tools/zh/gpt-researcher) | 自主 AI 研究智能体，生成带引用的深度报告 | 29.6K | Apache-2.0 | [官网](https://gptr.dev/) · [GitHub](https://github.com/assafelovic/gpt-researcher) |
 | [Mastra](https://openfree.tools/zh/mastra) | 面向 AI 智能体与应用的 TypeScript 框架 | 28.9K | Other | [官网](https://mastra.ai/) · [GitHub](https://github.com/mastra-ai/mastra) |
 | [Agent Development Kit (ADK)](https://openfree.tools/zh/agent-development-kit-adk) | 用于构建生产级 AI 智能体的开源框架 | 22.0K | Apache-2.0 | [官网](https://google.github.io/adk-docs/) · [GitHub](https://github.com/google/adk-python) |
 | [SWE-agent](https://openfree.tools/zh/swe-agent) | 自主软件工程智能体 | 20.4K | MIT | [官网](https://swe-agent.com/) · [GitHub](https://github.com/SWE-agent/SWE-agent) |
@@ -696,6 +699,7 @@
 | [GhidraMCP](https://openfree.tools/zh/ghidramcp) | 面向 Ghidra 的 MCP 服务器 | 11.7K | Apache-2.0 | [官网](https://github.com/LaurieWired/GhidraMCP) · [GitHub](https://github.com/LaurieWired/GhidraMCP) |
 | [Manufact](https://openfree.tools/zh/manufact) | 用于构建、测试和发布 MCP 应用的 MCP 云平台 | 10.8K | MIT | [官网](https://manufact.com/) · [GitHub](https://github.com/mcp-use/mcp-use) |
 | [Craft Anything](https://openfree.tools/zh/craft-anything) | 观察任意软件，再用 AI 构建自己的版本 | 9.7K | Apache-2.0 | [官网](https://github.com/storytold/craft-anything) · [GitHub](https://github.com/storytold/craft-anything) |
+| [Sellbird](https://openfree.tools/zh/sellbird) | 在你已在用的 AI 中运行销售工具 | 9.5K | AGPL-3.0 | [官网](https://github.com/ethanplusai/sellbird) · [GitHub](https://github.com/ethanplusai/sellbird) |
 | [mcp-go](https://openfree.tools/zh/mcp-go) | 用于构建 MCP 服务器的 Go 库 | 9.3K | MIT | [官网](https://osp.fyi/mcp-go) · [GitHub](https://github.com/mark3labs/mcp-go) |
 | [universal-modder](https://openfree.tools/zh/universal-modder) | 让 AI 编码代理为你拥有的几乎任何 PC 游戏制作模组。 | 8.6K | MIT | [官网](https://github.com/rehan-remade/universal-modder) · [GitHub](https://github.com/rehan-remade/universal-modder) |
 | [GenOffice](https://openfree.tools/zh/genoffice) | 免费开源的桌面 AI 办公套件 | 7.9K | Apache-2.0 | [官网](https://genoffice.ai/) · [GitHub](https://github.com/genspark-ai/genoffice) |
@@ -711,6 +715,8 @@
 | [PipesHub](https://openfree.tools/zh/pipeshub) | 面向 AI 智能体的开源、权限感知上下文层 | 4.0K | Apache-2.0 | [官网](https://pipeshub.com/) · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) |
 | [fast-anything](https://openfree.tools/zh/fast-anything) | 无需重写整个应用，只把慢的那 5% 换成 Rust。 | 3.6K | MIT | [官网](https://osp.fyi/fast-anything) · [GitHub](https://github.com/EL4CTEO/fast-anything) |
 | [Mailflare](https://openfree.tools/zh/mailflare) | 面向个人与团队的专业邮箱 | 3.6K | AGPL-3.0 | [官网](https://mailflare.co/) · [GitHub](https://github.com/hieunc229/mailflare) |
+| [mcpfs](https://openfree.tools/zh/mcpfs) | 将 MCP 服务器映射为只读文件系统 | 3.4K | Apache-2.0 | [官网](https://github.com/openai/mcpfs) · [GitHub](https://github.com/openai/mcpfs) |
+| [Argent](https://openfree.tools/zh/argent) | 面向 AI 代理的移动应用控制、调试与分析工具包 | 3.3K | Apache-2.0 | [官网](https://argent.swmansion.com/) · [GitHub](https://github.com/software-mansion/argent) |
 | [Agent Toolkit for AWS](https://openfree.tools/zh/agent-toolkit-for-aws) | AWS 官方支持的 MCP 服务器、技能与插件，助力 AI 编码代理 | 3.0K | Apache-2.0 | [官网](https://github.com/aws/agent-toolkit-for-aws) · [GitHub](https://github.com/aws/agent-toolkit-for-aws) |
 | [open-computer-use](https://openfree.tools/zh/open-computer-use) | 以 MCP 封装的开源 Computer Use 服务 | 2.6K | MIT | [官网](https://github.com/iFurySt/open-computer-use) · [GitHub](https://github.com/iFurySt/open-computer-use) |
 | [Memanto](https://openfree.tools/zh/memanto) | AI 智能体钟爱的记忆层。 | 2.5K | Apache-2.0 | [官网](https://osp.fyi/memanto) · [GitHub](https://github.com/moorcheh-ai/memanto) |
@@ -725,6 +731,7 @@
 | [Captae](https://openfree.tools/zh/captae) | 本地媒体下载与管理工具，支持浏览器插件和 MCP | 1.4K | AGPL-3.0 | [官网](https://github.com/sol1560/Captae) · [GitHub](https://github.com/sol1560/Captae) |
 | [矩媒 MatrixMedia](https://openfree.tools/zh/matrixmedia) | 多平台视频矩阵发布与批量分发工具 | 1.3K | GPL-2.0 | [官网](https://hanliang97.github.io/MatrixMedia/) · [GitHub](https://github.com/hanliang97/MatrixMedia) |
 | [Pomerado](https://openfree.tools/zh/pomerado) | 几分钟把网站变成 API 或 MCP | 1.1K | MIT | [官网](https://github.com/Pomerado/pomerado) · [GitHub](https://github.com/Pomerado/pomerado) |
+| [rust-blender-mcp](https://openfree.tools/zh/rust-blender-mcp) | 基于 Rust 的 Blender MCP，工具调用更快 | 1.1K | Apache-2.0 | [官网](https://github.com/EL4CTEO/rust-blender-mcp) · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) |
 | [mcp-for-blender-pro](https://openfree.tools/zh/mcp-for-blender-pro) | Blender 的 AI 助手与 MCP 服务器 | 1.0K | MIT | [官网](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 | [RustXNG](https://openfree.tools/zh/rustxng) | 面向 AI 代理的自托管元搜索与页面文本引擎 | 0.9K | AGPL-3.0 | [官网](https://github.com/sahenjp/RustXNG) · [GitHub](https://github.com/sahenjp/RustXNG) |
 | [PaperPilot](https://openfree.tools/zh/paperpilot) | 面向 AI 代理与用户的本地 Rust PDF 工具箱 | 0.7K | Other | [官网](https://github.com/KrushnaVardhanReddy/PaperPilot) · [GitHub](https://github.com/KrushnaVardhanReddy/PaperPilot) |
@@ -884,6 +891,7 @@
 | [DwarfStar](https://openfree.tools/zh/dwarfstar) | 面向消费级硬件的精选大模型本地推理引擎 | 24.0K | MIT | [官网](https://github.com/antirez/ds4) · [GitHub](https://github.com/antirez/ds4) |
 | [DeepInfer](https://openfree.tools/zh/deepinfer) | 面向 DeepSeek 模型的高性能大规模推理框架 | 7.9K | Apache-2.0 | [官网](https://github.com/deepseek-ai/DeepInfer) · [GitHub](https://github.com/deepseek-ai/DeepInfer) |
 | [TrnRT](https://openfree.tools/zh/trnrt) | AWS Trainium 上的开放 LLM 推理引擎 | 1.6K | Apache-2.0 | [官网](https://osp.fyi/trnrt) · [GitHub](https://github.com/RunanywhereAI/trnrt) |
+| [COVEX Neuron](https://openfree.tools/zh/covex-neuron) | 面向 AWS Trainium 的 vLLM 吞吐量优化分支 | 1.3K | Apache-2.0 | [官网](https://github.com/Covex-Code/covex-neuron) · [GitHub](https://github.com/Covex-Code/covex-neuron) |
 
 <a id="category-quantization-acceleration"></a>
 
@@ -1238,6 +1246,7 @@
 | [WebLLM](https://openfree.tools/zh/webllm) | 高性能浏览器内大语言模型推理引擎 | 19.3K | Apache-2.0 | [官网](https://webllm.mlc.ai/) · [GitHub](https://github.com/mlc-ai/web-llm) |
 | [FreeToken](https://openfree.tools/zh/freetoken) | 在桌面端提供数据中心级 MoE 模型服务 | 15.1K | Apache-2.0 | [官网](https://github.com/FlashML-org/FreeToken) · [GitHub](https://github.com/FlashML-org/FreeToken) |
 | [Magnitude](https://openfree.tools/zh/magnitude) | 在现有硬件上运行强大的开放模型 | 11.2K | Apache-2.0 | [官网](https://github.com/magnitudedev/magnitude) · [GitHub](https://github.com/magnitudedev/magnitude) |
+| [llm.asm](https://openfree.tools/zh/llm-asm) | 裸机 UEFI AI 操作系统与 GPU 推理引擎 | 6.9K | MIT | [官网](https://github.com/alesha-pro/llm.asm) · [GitHub](https://github.com/alesha-pro/llm.asm) |
 | [Splash](https://openfree.tools/zh/splash) | 面向 Apple 芯片、围绕模型构建的本地推理引擎 | 2.6K | Apache-2.0 | [官网](https://inco.ai/blog/splash/) · [GitHub](https://github.com/incoai/splash) |
 | [TensorFold](https://openfree.tools/zh/tensorfold) | 面向 Metal 与 CUDA 的原生本地 LLM 推理 | 1.5K | Apache-2.0 | [官网](https://tensorfold.dev/) · [GitHub](https://github.com/ashhart/TensorFold) |
 
@@ -1259,6 +1268,7 @@
 | [Codex Security](https://openfree.tools/zh/codex-security) | 发现、验证并修复代码中的安全漏洞 | 11.4K | Apache-2.0 | [官网](https://github.com/openai/codex-security) · [GitHub](https://github.com/openai/codex-security) |
 | [ARTEX](https://openfree.tools/zh/artex) | 自主渗透测试，每项发现都有据可查 | 10.3K | AGPL-3.0 | [官网](https://osp.fyi/artex) · [GitHub](https://github.com/BaaRai/ARTEX) |
 | [ADR](https://openfree.tools/zh/adr) | 企业 AI 代理安全防护 | 2.1K | Apache-2.0 | [官网](https://arxiv.org/abs/2605.17380) · [GitHub](https://github.com/uber/ADR) |
+| [Anneal](https://openfree.tools/zh/anneal) | 基于 Lean 4 的 Rust 程序形式化验证框架 | 1.6K | Apache-2.0 | [官网](https://anneal.rs/) · [GitHub](https://github.com/google/anneal) |
 | [ArtexPot](https://openfree.tools/zh/artexpot) | 反向攻陷攻击型 AI 代理的蜜罐 | 1.0K | Other | [官网](https://osp.fyi/artexpot) · [GitHub](https://github.com/NebuSec/ArtexPot) |
 | [ZeroLeaks](https://openfree.tools/zh/zeroleaks) | 面向 AI 智能体的持续红队测试 | 0.7K | Other | [官网](https://zeroleaks.ai/) · [GitHub](https://github.com/ZeroLeaks/zeroleaks) |
 
