@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**555 projects · 83 subcategories · Synced daily**
+**565 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -261,8 +261,12 @@ No published projects yet.
 | [WSM](https://openfree.tools/wsm) | Run macOS apps on Windows, WSL-style | 3.2K | — | [Website](https://osp.fyi/wsm) · [GitHub](https://github.com/mxhm11cr/WSM) |
 | [serve-sim](https://openfree.tools/serve-sim) | The npx serve of Apple Simulators. | 3.0K | Apache-2.0 | [Website](https://osp.fyi/serve-sim) · [GitHub](https://github.com/EvanBacon/serve-sim) |
 | [Serie](https://openfree.tools/serie) | A rich, readable Git commit graph in your terminal | 2.2K | MIT | [Website](https://osp.fyi/serie) · [GitHub](https://github.com/lusingander/serie) |
+| [Sync-in](https://openfree.tools/sync-in) | Self-hosted file sync and collaboration workspace | 2.0K | AGPL-3.0 | [Website](https://osp.fyi/server) · [GitHub](https://github.com/Sync-in/server) |
+| [atvloadly](https://openfree.tools/atvloadly) | Sideload IPA apps to Apple TV with automatic refresh | 1.9K | AGPL-3.0 | [Website](https://github.com/bitxeno/atvloadly) · [GitHub](https://github.com/bitxeno/atvloadly) |
+| [MacPacker](https://openfree.tools/macpacker) | Browse archives like folders on macOS | 1.7K | GPL-3.0 | [Website](https://macpacker.app/) · [GitHub](https://github.com/MacPacker/MacPacker) |
 | [Prism](https://openfree.tools/prism) | Fast, free, open-source download manager | 1.7K | MIT | [Website](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
 | [FlowVision](https://openfree.tools/flowvision) | Open-source media browser for macOS | 1.5K | GPL-3.0 | [Website](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
+| [wasmdroid](https://openfree.tools/wasmdroid) | Android 17 running entirely in a browser tab | 1.2K | MIT | [Website](https://wasmdroid.dev/) · [GitHub](https://github.com/Aditya1404Sal/wasmdroid) |
 | [Raven](https://openfree.tools/raven-2) | A Windows your apps recognize. | 1.1K | Other | [Website](https://osp.fyi/raven) · [GitHub](https://github.com/mirkobrombin/raven) |
 | [Reims-Go](https://openfree.tools/reims-go) | GPU-accelerated macOS virtual machines for Windows | 1.0K | Apache-2.0 | [Website](https://github.com/Nwflower/Reims-Go) · [GitHub](https://github.com/Nwflower/Reims-Go) |
 | [OpenUU](https://openfree.tools/openuu) | Pull individual remote app windows onto your desktop | 1.0K | MIT | [Website](https://openuu.1kb.ren/) · [GitHub](https://github.com/onekb/OpenUU) |
@@ -359,6 +363,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [Spotube](https://openfree.tools/spotube) | Open-source cross-platform music streaming app | 51.2K | AGPL-3.0 | [Website](https://spotube.org/) · [GitHub](https://github.com/team-spotube/spotube) |
 | [Coda](https://openfree.tools/coda) | Good music, no walls. | 1.4K | AGPL-3.0 | [Website](https://wow-caicai.github.io/Coda/) · [GitHub](https://github.com/Wow-CaiCai/Coda) |
+| [Walzer](https://openfree.tools/walzer) | The three.js of audio for AI-first songwriting | 0.7K | MIT | [Website](https://dominikscholz.github.io/walzer/) · [GitHub](https://github.com/DominikScholz/walzer) |
 
 <a id="category-3d-generation-design"></a>
 
@@ -448,6 +453,7 @@ No published projects yet.
 | [magpie](https://openfree.tools/magpie) | Every agent's model. One place. | 3.9K | MIT | [Website](https://usemagpie.ai/) · [GitHub](https://github.com/yetone/magpie) |
 | [Cindy](https://openfree.tools/cindy) | The open-source AI agent that works out of the box | 3.7K | Apache-2.0 | [Website](https://github.com/makecindy/cindy) · [GitHub](https://github.com/makecindy/cindy) |
 | [Plannotator](https://openfree.tools/plannotator-2) | Plan and code review for your agents. | 3.6K | MIT | [Website](https://plannotator.ai/) · [GitHub](https://github.com/plannotator/effective-html) |
+| [MiniMax Code](https://openfree.tools/minimax-code) | Coding and office agent linking files, tools, and browser | 2.8K | MIT | [Website](https://github.com/MiniMax-AI/minimax-code) · [GitHub](https://github.com/MiniMax-AI/minimax-code) |
 | [OpenGame](https://openfree.tools/opengame) | Turn local coding agents into a full-stack AI game studio | 2.6K | Apache-2.0 | [Website](https://osp.fyi/opengame) · [GitHub](https://github.com/nexu-io/opengame) |
 | [dsh-superagent](https://openfree.tools/dsh-superagent) | A proactive coding agent for one GitHub repository | 2.5K | MIT | [Website](https://github.com/deepseek-ai/dsh-superagent-prototype) · [GitHub](https://github.com/deepseek-ai/dsh-superagent-prototype) |
 | [cinecode](https://openfree.tools/cinecode) | Films made with code by an AI coding agent | 2.1K | MIT | [Website](https://github.com/sarpstar/cinecode) · [GitHub](https://github.com/sarpstar/cinecode) |
@@ -723,6 +729,7 @@ No published projects yet.
 | [Memanto](https://openfree.tools/memanto) | Memory that AI agents love. | 2.5K | Apache-2.0 | [Website](https://osp.fyi/memanto) · [GitHub](https://github.com/moorcheh-ai/memanto) |
 | [Dulus](https://openfree.tools/dulus) | Your AI teammate for the desktop and terminal. | 2.4K | GPL-3.0 | [Website](https://osp.fyi/dulus) · [GitHub](https://github.com/KevRojo/Dulus) |
 | [Doop](https://openfree.tools/doop) | Design with AI agents on a live shared canvas | 2.2K | AGPL-3.0 | [Website](https://doop.design/) · [GitHub](https://github.com/kgoedecke/doop) |
+| [Zword](https://openfree.tools/zword) | Decompile whole binaries in seconds for AI agents | 2.2K | Apache-2.0 | [Website](https://osp.fyi/zword) · [GitHub](https://github.com/sai2fast/zword) |
 | [boss-agent-cli](https://openfree.tools/boss-agent-cli) | BOSS Zhipin CLI for humans and AI agents | 2.2K | MIT | [Website](https://can4hou6joeng4.github.io/boss-agent-cli/) · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) |
 | [GitLab MCP Server](https://openfree.tools/gitlab-mcp-server) | MCP server for GitLab projects, MRs, issues, and pipelines | 2.1K | MIT | [Website](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |
 | [earshot](https://openfree.tools/earshot) | Ears for coding agents: hear, review and make sound | 1.9K | MIT | [Website](https://github.com/Leonxlnx/earshot) · [GitHub](https://github.com/Leonxlnx/earshot) |
@@ -735,6 +742,7 @@ No published projects yet.
 | [rust-blender-mcp](https://openfree.tools/rust-blender-mcp) | Blender MCP in Rust with faster tool calls | 1.1K | Apache-2.0 | [Website](https://github.com/EL4CTEO/rust-blender-mcp) · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) |
 | [mcp-for-blender-pro](https://openfree.tools/mcp-for-blender-pro) | AI assistant and MCP server for Blender | 1.0K | MIT | [Website](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 | [RustXNG](https://openfree.tools/rustxng) | Self-hosted metasearch and grounding engine for AI agents | 0.9K | AGPL-3.0 | [Website](https://github.com/sahenjp/RustXNG) · [GitHub](https://github.com/sahenjp/RustXNG) |
+| [nanolize](https://openfree.tools/nanolize) | Shrink repositories for token-efficient coding agents | 0.8K | Apache-2.0 | [Website](https://osp.fyi/nanolize) · [GitHub](https://github.com/NVlabs/nanolize) |
 | [PaperPilot](https://openfree.tools/paperpilot) | Local Rust PDF toolkit for AI agents and people | 0.7K | Other | [Website](https://github.com/KrushnaVardhanReddy/PaperPilot) · [GitHub](https://github.com/KrushnaVardhanReddy/PaperPilot) |
 | [Augur](https://openfree.tools/augur) | Local-first investment research memory system | 0.7K | MIT | [Website](https://github.com/BruceLanLan/augur) · [GitHub](https://github.com/BruceLanLan/augur) |
 | [TemPad Dev](https://openfree.tools/tempad-dev) | Design &amp; dev. Connected. | 0.6K | MIT | [Website](https://tempad.dev/) · [GitHub](https://github.com/ecomfe/tempad-dev) |
@@ -1064,6 +1072,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [Unsloth](https://openfree.tools/unsloth) | Open-source framework to run and train LLMs locally | 76.8K | Apache-2.0 | [Website](https://unsloth.ai/docs) · [GitHub](https://github.com/unslothai/unsloth) |
+| [Agent Lightning](https://openfree.tools/agent-lightning) | Train AI agents with RL using real harnesses | 19.1K | MIT | [Website](https://osp.fyi/agent-lightning) · [GitHub](https://github.com/microsoft/agent-lightning) |
 | [SuperMimic](https://openfree.tools/supermimic) | Humanoid whole-body control via differentiable world model | 2.0K | Apache-2.0 | [Website](https://supermimic.github.io/) · [GitHub](https://github.com/HybridRobotics/supermimic) |
 | [Overmind](https://openfree.tools/overmind) | The training platform for specialized agents | 0.7K | AGPL-3.0 | [Website](https://overmindlab.ai/) · [GitHub](https://github.com/overmind-core/overmind) |
 
@@ -1136,6 +1145,7 @@ No published projects yet.
 | [Graphic Walker](https://openfree.tools/graphic-walker) | Embeddable React visual analytics for data exploration | 3.3K | Apache-2.0 | [Website](https://osp.fyi/graphic-walker) · [GitHub](https://github.com/Kanaries/graphic-walker) |
 | [Auto Ontology](https://openfree.tools/auto-ontology) | Semantic graph reasoning layer for trusted agent analytics | 3.0K | Apache-2.0 | [Website](https://github.com/NVIDIA/auto-ontology) · [GitHub](https://github.com/NVIDIA/auto-ontology) |
 | [DATAGEN](https://openfree.tools/datagen) | AI-driven multi-agent research assistant | 1.8K | MIT | [Website](https://github.com/zi-yue-1129/DATAGEN) · [GitHub](https://github.com/zi-yue-1129/DATAGEN) |
+| [Market Research Cockpit](https://openfree.tools/market-research-cockpit) | Single-screen real-time market research dashboard | 0.7K | MIT | [Website](https://mrd.hermes.cc.cd/) · [GitHub](https://github.com/theBigGavin/marketingdashboard) |
 | [Minilytics](https://openfree.tools/minilytics) | Revenue-first web analytics for indie founders | 0.3K | MIT | [Website](https://github.com/surendrapandar/minilytics) · [GitHub](https://github.com/surendrapandar/minilytics) |
 | [GEOInflow](https://openfree.tools/geoinflow) | Self-hosted web and AI crawler analytics | 0.2K | MIT | [Website](https://github.com/yaojingang/GEOInflow) · [GitHub](https://github.com/yaojingang/GEOInflow) |
 

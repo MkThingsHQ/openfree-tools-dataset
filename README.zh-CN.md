@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**555 个项目 · 83 个二级分类 · 每日同步**
+**565 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -260,8 +260,12 @@
 | [WSM](https://openfree.tools/zh/wsm) | 在 Windows 上以 WSL 方式运行 macOS 应用 | 3.2K | — | [官网](https://osp.fyi/wsm) · [GitHub](https://github.com/mxhm11cr/WSM) |
 | [serve-sim](https://openfree.tools/zh/serve-sim) | Apple 模拟器的 npx serve。 | 3.0K | Apache-2.0 | [官网](https://osp.fyi/serve-sim) · [GitHub](https://github.com/EvanBacon/serve-sim) |
 | [Serie](https://openfree.tools/zh/serie) | 在终端中清晰浏览 Git 提交图 | 2.2K | MIT | [官网](https://osp.fyi/serie) · [GitHub](https://github.com/lusingander/serie) |
+| [Sync-in](https://openfree.tools/zh/sync-in) | 自托管文件同步与协作工作空间 | 2.0K | AGPL-3.0 | [官网](https://osp.fyi/server) · [GitHub](https://github.com/Sync-in/server) |
+| [atvloadly](https://openfree.tools/zh/atvloadly) | 将 IPA 应用侧载到 Apple TV 并自动刷新签名 | 1.9K | AGPL-3.0 | [官网](https://github.com/bitxeno/atvloadly) · [GitHub](https://github.com/bitxeno/atvloadly) |
+| [MacPacker](https://openfree.tools/zh/macpacker) | 在 macOS 上像文件夹一样浏览压缩包 | 1.7K | GPL-3.0 | [官网](https://macpacker.app/) · [GitHub](https://github.com/MacPacker/MacPacker) |
 | [Prism](https://openfree.tools/zh/prism) | 快速、免费、开源的下载管理器 | 1.7K | MIT | [官网](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
 | [FlowVision](https://openfree.tools/zh/flowvision) | macOS 开源媒体浏览器 | 1.5K | GPL-3.0 | [官网](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
+| [wasmdroid](https://openfree.tools/zh/wasmdroid) | 在浏览器标签页中运行 Android 17 | 1.2K | MIT | [官网](https://wasmdroid.dev/) · [GitHub](https://github.com/Aditya1404Sal/wasmdroid) |
 | [Raven](https://openfree.tools/zh/raven-2) | 你的应用认得出的 Windows。 | 1.1K | Other | [官网](https://osp.fyi/raven) · [GitHub](https://github.com/mirkobrombin/raven) |
 | [Reims-Go](https://openfree.tools/zh/reims-go) | 为 Windows 打造的 macOS 虚拟机，图形加速、开箱即用。 | 1.0K | Apache-2.0 | [官网](https://github.com/Nwflower/Reims-Go) · [GitHub](https://github.com/Nwflower/Reims-Go) |
 | [OpenUU](https://openfree.tools/zh/openuu) | 把远端单个应用窗口直接拉到本地桌面 | 1.0K | MIT | [官网](https://openuu.1kb.ren/) · [GitHub](https://github.com/onekb/OpenUU) |
@@ -358,6 +362,7 @@
 | --- | --- | ---: | --- | --- |
 | [Spotube](https://openfree.tools/zh/spotube) | 开源跨平台音乐流媒体应用 | 51.2K | AGPL-3.0 | [官网](https://spotube.org/) · [GitHub](https://github.com/team-spotube/spotube) |
 | [Coda](https://openfree.tools/zh/coda) | 好的音乐，没有“围墙”。 | 1.4K | AGPL-3.0 | [官网](https://wow-caicai.github.io/Coda/) · [GitHub](https://github.com/Wow-CaiCai/Coda) |
+| [Walzer](https://openfree.tools/zh/walzer) | 音频版 three.js，AI 优先的写歌工具 | 0.7K | MIT | [官网](https://dominikscholz.github.io/walzer/) · [GitHub](https://github.com/DominikScholz/walzer) |
 
 <a id="category-3d-generation-design"></a>
 
@@ -447,6 +452,7 @@
 | [magpie](https://openfree.tools/zh/magpie) | 所有 agent 的模型，集中一处 | 3.9K | MIT | [官网](https://usemagpie.ai/) · [GitHub](https://github.com/yetone/magpie) |
 | [Cindy](https://openfree.tools/zh/cindy) | 开源、开箱即用的 AI Agent，想到就能做到 | 3.7K | Apache-2.0 | [官网](https://github.com/makecindy/cindy) · [GitHub](https://github.com/makecindy/cindy) |
 | [Plannotator](https://openfree.tools/zh/plannotator-2) | 为你的智能体提供计划与代码审查。 | 3.6K | MIT | [官网](https://plannotator.ai/) · [GitHub](https://github.com/plannotator/effective-html) |
+| [MiniMax Code](https://openfree.tools/zh/minimax-code) | 从编程到办公的智能体，连接本地文件、工具与浏览器 | 2.8K | MIT | [官网](https://github.com/MiniMax-AI/minimax-code) · [GitHub](https://github.com/MiniMax-AI/minimax-code) |
 | [OpenGame](https://openfree.tools/zh/opengame) | 将本地编码智能体变为全栈 AI 游戏工作室 | 2.6K | Apache-2.0 | [官网](https://osp.fyi/opengame) · [GitHub](https://github.com/nexu-io/opengame) |
 | [dsh-superagent](https://openfree.tools/zh/dsh-superagent) | 面向单个 GitHub 仓库的主动式编程代理 | 2.5K | MIT | [官网](https://github.com/deepseek-ai/dsh-superagent-prototype) · [GitHub](https://github.com/deepseek-ai/dsh-superagent-prototype) |
 | [cinecode](https://openfree.tools/zh/cinecode) | AI 编程代理以代码制作影片 | 2.1K | MIT | [官网](https://github.com/sarpstar/cinecode) · [GitHub](https://github.com/sarpstar/cinecode) |
@@ -722,6 +728,7 @@
 | [Memanto](https://openfree.tools/zh/memanto) | AI 智能体钟爱的记忆层。 | 2.5K | Apache-2.0 | [官网](https://osp.fyi/memanto) · [GitHub](https://github.com/moorcheh-ai/memanto) |
 | [Dulus](https://openfree.tools/zh/dulus) | 面向桌面与终端的 AI 队友。 | 2.4K | GPL-3.0 | [官网](https://osp.fyi/dulus) · [GitHub](https://github.com/KevRojo/Dulus) |
 | [Doop](https://openfree.tools/zh/doop) | 在共享画布上与 AI 智能体实时设计 | 2.2K | AGPL-3.0 | [官网](https://doop.design/) · [GitHub](https://github.com/kgoedecke/doop) |
+| [Zword](https://openfree.tools/zh/zword) | 数秒反编译整个二进制，服务 AI 智能体 | 2.2K | Apache-2.0 | [官网](https://osp.fyi/zword) · [GitHub](https://github.com/sai2fast/zword) |
 | [boss-agent-cli](https://openfree.tools/zh/boss-agent-cli) | 面向真人与 AI Agent 的 BOSS 直聘 CLI | 2.2K | MIT | [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) |
 | [GitLab MCP Server](https://openfree.tools/zh/gitlab-mcp-server) | 连接 AI 客户端与 GitLab 的 MCP 服务器 | 2.1K | MIT | [官网](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |
 | [earshot](https://openfree.tools/zh/earshot) | 为编程智能体提供听觉：听见、审查并制作声音 | 1.9K | MIT | [官网](https://github.com/Leonxlnx/earshot) · [GitHub](https://github.com/Leonxlnx/earshot) |
@@ -734,6 +741,7 @@
 | [rust-blender-mcp](https://openfree.tools/zh/rust-blender-mcp) | 基于 Rust 的 Blender MCP，工具调用更快 | 1.1K | Apache-2.0 | [官网](https://github.com/EL4CTEO/rust-blender-mcp) · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) |
 | [mcp-for-blender-pro](https://openfree.tools/zh/mcp-for-blender-pro) | Blender 的 AI 助手与 MCP 服务器 | 1.0K | MIT | [官网](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 | [RustXNG](https://openfree.tools/zh/rustxng) | 面向 AI 代理的自托管元搜索与页面文本引擎 | 0.9K | AGPL-3.0 | [官网](https://github.com/sahenjp/RustXNG) · [GitHub](https://github.com/sahenjp/RustXNG) |
+| [nanolize](https://openfree.tools/zh/nanolize) | 让现有编码智能体重写仓库以减少令牌消耗 | 0.8K | Apache-2.0 | [官网](https://osp.fyi/nanolize) · [GitHub](https://github.com/NVlabs/nanolize) |
 | [PaperPilot](https://openfree.tools/zh/paperpilot) | 面向 AI 代理与用户的本地 Rust PDF 工具箱 | 0.7K | Other | [官网](https://github.com/KrushnaVardhanReddy/PaperPilot) · [GitHub](https://github.com/KrushnaVardhanReddy/PaperPilot) |
 | [Augur](https://openfree.tools/zh/augur) | 本地优先的投资研究记忆系统 | 0.7K | MIT | [官网](https://github.com/BruceLanLan/augur) · [GitHub](https://github.com/BruceLanLan/augur) |
 | [TemPad Dev](https://openfree.tools/zh/tempad-dev) | 设计与开发，无缝连接。 | 0.6K | MIT | [官网](https://tempad.dev/) · [GitHub](https://github.com/ecomfe/tempad-dev) |
@@ -1063,6 +1071,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [Unsloth](https://openfree.tools/zh/unsloth) | 开源框架，用于在本地运行和训练LLM | 76.8K | Apache-2.0 | [官网](https://unsloth.ai/docs) · [GitHub](https://github.com/unslothai/unsloth) |
+| [Agent Lightning](https://openfree.tools/zh/agent-lightning) | 用真实代理框架通过强化学习训练 AI 代理 | 19.1K | MIT | [官网](https://osp.fyi/agent-lightning) · [GitHub](https://github.com/microsoft/agent-lightning) |
 | [SuperMimic](https://openfree.tools/zh/supermimic) | 用单一可微世界模型训练人形全身控制 | 2.0K | Apache-2.0 | [官网](https://supermimic.github.io/) · [GitHub](https://github.com/HybridRobotics/supermimic) |
 | [Overmind](https://openfree.tools/zh/overmind) | 面向专用智能体的训练平台 | 0.7K | AGPL-3.0 | [官网](https://overmindlab.ai/) · [GitHub](https://github.com/overmind-core/overmind) |
 
@@ -1135,6 +1144,7 @@
 | [Graphic Walker](https://openfree.tools/zh/graphic-walker) | 可嵌入React应用的拖拽式数据探索组件 | 3.3K | Apache-2.0 | [官网](https://osp.fyi/graphic-walker) · [GitHub](https://github.com/Kanaries/graphic-walker) |
 | [Auto Ontology](https://openfree.tools/zh/auto-ontology) | 面向可信智能体分析的语义图推理层 | 3.0K | Apache-2.0 | [官网](https://github.com/NVIDIA/auto-ontology) · [GitHub](https://github.com/NVIDIA/auto-ontology) |
 | [DATAGEN](https://openfree.tools/zh/datagen) | AI 驱动的多智能体研究助手 | 1.8K | MIT | [官网](https://github.com/zi-yue-1129/DATAGEN) · [GitHub](https://github.com/zi-yue-1129/DATAGEN) |
+| [市场研究驾驶舱](https://openfree.tools/zh/market-research-cockpit) | 一屏式实时行情与产业研究大屏 | 0.7K | MIT | [官网](https://mrd.hermes.cc.cd/) · [GitHub](https://github.com/theBigGavin/marketingdashboard) |
 | [Minilytics](https://openfree.tools/zh/minilytics) | 面向独立开发者的收入优先网站分析 | 0.3K | MIT | [官网](https://github.com/surendrapandar/minilytics) · [GitHub](https://github.com/surendrapandar/minilytics) |
 | [GEOInflow](https://openfree.tools/zh/geoinflow) | 面向GEO的自托管网站与AI爬虫分析系统 | 0.2K | MIT | [官网](https://github.com/yaojingang/GEOInflow) · [GitHub](https://github.com/yaojingang/GEOInflow) |
 
