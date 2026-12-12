@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**565 projects · 83 subcategories · Synced daily**
+**575 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -142,7 +142,9 @@ No sponsors yet.
 | [MausBot](https://openfree.tools/openmausbot) | Your own team of AI bots, on your machine | 7.1K | Apache-2.0 | [Website](https://github.com/milind-soni/OpenMausBot) · [GitHub](https://github.com/milind-soni/OpenMausBot) |
 | [OpenBot](https://openfree.tools/openbot) | The AI assistant your company can actually own. | 5.6K | MIT | [Website](https://www.copilotkit.ai/openbot) · [GitHub](https://github.com/CopilotKit/OpenBot) |
 | [Macro](https://openfree.tools/macro) | The unified workspace for your company | 5.2K | AGPL-3.0 | [Website](https://macro.com/) · [GitHub](https://github.com/macro-inc/macro) |
+| [CodexHost](https://openfree.tools/codexhost) | A multi-agent coding workbench for 20+ agents | 4.0K | LGPL-3.0 | [Website](https://chost.dev/) · [GitHub](https://github.com/BytePioneer-AI/codex-host) |
 | [Locally Uncensored](https://openfree.tools/locally-uncensored) | Free, open-source local AI studio for desktop | 3.0K | AGPL-3.0 | [Website](https://locallyuncensored.com/) · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) |
+| [Hermex](https://openfree.tools/hermex) | Native iPhone and iPad client for self-hosted Hermes agents | 2.2K | MIT | [Website](https://hermexapp.com/) · [GitHub](https://github.com/uzairansaruzi/hermex) |
 | [Switch AI](https://openfree.tools/switch-ai) | Manage your agentic workforce in shared chat rooms | 1.8K | Other | [Website](https://www.switchagents.ai/) · [GitHub](https://github.com/sandbox-quantum/switch) |
 | [agentes.chat](https://openfree.tools/agentes-chat) | AI agents in your team's chat | 1.4K | AGPL-3.0 | [Website](https://agentes.chat/) · [GitHub](https://github.com/agentes-chat/agentes-chat) |
 | [AnyModelBot](https://openfree.tools/anymodelbot) | Open-source, local-first AI assistant on your computer | 1.0K | MIT | [Website](https://anymodel.bot/) · [GitHub](https://github.com/modelflare-ai/AnyModelBot) |
@@ -324,6 +326,7 @@ No published projects yet.
 | [fframes](https://openfree.tools/fframes) | Render videos from Rust code, one SVG frame at a time | 5.2K | MIT | [Website](https://osp.fyi/fframes) · [GitHub](https://github.com/dmtrKovalenko/fframes) |
 | [LemoOpuscar](https://openfree.tools/lemo-opuscar) | Reusable style prompts and code-made short films | 5.0K | MIT | [Website](https://github.com/lemomo-ai/lemo-opuscar) · [GitHub](https://github.com/lemomo-ai/lemo-opuscar) |
 | [FreeVideo](https://openfree.tools/freevideo) | Make videos on the computer you already own | 4.7K | Apache-2.0 | [Website](https://osp.fyi/freevideo) · [GitHub](https://github.com/FlashML-org/FreeVideo) |
+| [LTX Desktop](https://openfree.tools/ltx-desktop) | Local AI video generation and editing with LTX models | 2.4K | Apache-2.0 | [Website](https://osp.fyi/ltx-desktop) · [GitHub](https://github.com/Lightricks/LTX-Desktop) |
 
 <a id="category-video-editing-animation"></a>
 
@@ -582,6 +585,7 @@ No published projects yet.
 | [PilotDeck](https://openfree.tools/pilotdeck) | Open-source AI Agent workspace for task-oriented work | 4.9K | AGPL-3.0 | [Website](https://pilotdeck.openbmb.cn/) · [GitHub](https://github.com/OpenBMB/PilotDeck) |
 | [Rakazo](https://openfree.tools/rakazo) | Open-source platform for persistent AI teammates | 3.0K | Apache-2.0 | [Website](https://rakazo.com/) · [GitHub](https://github.com/elie222/rakazo) |
 | [Freehand](https://openfree.tools/freehand) | An agent harness that leaves decisions to the model | 2.5K | MIT | [Website](https://osp.fyi/freehand) · [GitHub](https://github.com/microsoft/FreeHand) |
+| [Scion](https://openfree.tools/scion) | Open orchestration for collaborative AI agent teams | 2.2K | Apache-2.0 | [Website](https://github.com/GoogleCloudPlatform/scion) · [GitHub](https://github.com/GoogleCloudPlatform/scion) |
 | [AutoSwarm](https://openfree.tools/autoswarm) | All your agents, working as one | 2.0K | MIT | [Website](https://github.com/HKUDS/AutoSwarm) · [GitHub](https://github.com/HKUDS/AutoSwarm) |
 | [OpenDuet](https://openfree.tools/openduet) | An open-source proactive AI agent template | 1.8K | MIT | [Website](https://github.com/CopilotKit/OpenDuet) · [GitHub](https://github.com/CopilotKit/OpenDuet) |
 | [Bernstein](https://openfree.tools/bernstein) | Open-source governance layer for AI agents | 1.3K | Apache-2.0 | [Website](https://bernstein.run/) · [GitHub](https://github.com/sipyourdrink-ltd/bernstein) |
@@ -699,7 +703,9 @@ No published projects yet.
 | [AiToEarn](https://openfree.tools/aitoearn) | AI content marketing agent for OPC, creators, and brands | 26.6K | MIT | [Website](https://aitoearn.ai/) · [GitHub](https://github.com/yikart/AiToEarn) |
 | [OpenWork](https://openfree.tools/openwork) | Your AI workspace. Without vendor lock-in. | 23.7K | Other | [Website](https://openworklabs.com/) · [GitHub](https://github.com/different-ai/openwork) |
 | [OpenSEO](https://openfree.tools/openseo) | Open source alternative to Semrush and Ahrefs | 23.2K | MIT | [Website](https://openseo.so/) · [GitHub](https://github.com/every-app/open-seo) |
+| [GitDiagram](https://openfree.tools/gitdiagram) | Turn GitHub repos into diagrams and one-minute videos | 19.8K | MIT | [Website](https://gitdiagram.com/) · [GitHub](https://github.com/ahmedkhaleel2004/gitdiagram) |
 | [OpenWorker](https://openfree.tools/openworker) | AI that gets your everyday tasks done. | 18.3K | MIT | [Website](http://openworker.com/) · [GitHub](https://github.com/andrewyng/openworker) |
+| [Sculta](https://openfree.tools/sculta) | Pure-Rust 3D modeling engine for AI agents | 17.9K | GPL-3.0 | [Website](https://github.com/wrong-nebula/sculta) · [GitHub](https://github.com/wrong-nebula/sculta) |
 | [Bytebase](https://openfree.tools/bytebase) | Unified database governance for teams and AI agents | 14.6K | Other | [Website](https://github.com/bytebase/bytebase) · [GitHub](https://github.com/bytebase/bytebase) |
 | [BrowserOS neo](https://openfree.tools/browseros-neo) | A local, open-source browser your AI agents drive | 13.8K | AGPL-3.0 | [Website](https://browseros.com/) · [GitHub](https://github.com/browseros-ai/BrowserOS) |
 | [ARTEMIS](https://openfree.tools/artemis) | Reliable Android automation from natural language | 13.7K | Apache-2.0 | [Website](https://github.com/google/artemis) · [GitHub](https://github.com/google/artemis) |
@@ -970,6 +976,7 @@ No published projects yet.
 | [Oat UI](https://openfree.tools/oat-ui) | Semantic, minimal, dependency-free UI library | 5.6K | MIT | [Website](https://osp.fyi/oat) · [GitHub](https://github.com/knadh/oat) |
 | [LNDev UI](https://openfree.tools/lndev-ui) | Open-source shadcn/ui layouts for project management | 4.7K | MIT | [Website](https://circle.lndev.me/) · [GitHub](https://github.com/ln-dev7/circle) |
 | [Ollama JavaScript Library](https://openfree.tools/ollama-javascript-library) | Official JavaScript client for Ollama | 4.4K | MIT | [Website](https://osp.fyi/ollama-js) · [GitHub](https://github.com/ollama/ollama-js) |
+| [FluidAudio](https://openfree.tools/fluidaudio) | Local audio AI for Apple devices on the Neural Engine | 3.4K | Apache-2.0 | [Website](https://docs.fluidinference.com/introduction) · [GitHub](https://github.com/FluidInference/FluidAudio) |
 | [Free My TV](https://openfree.tools/free-my-tv) | A fast, ad-free TV home screen | 3.1K | MIT | [Website](https://freemytv.io/) · [GitHub](https://github.com/simbasjungles/free-my-tv) |
 | [Solid Glass](https://openfree.tools/solid-glass) | A tactile, physical design system for AI applications. | 2.1K | MIT | [Website](https://deeplethe.github.io/solid-glass) · [GitHub](https://github.com/deeplethe/solid-glass) |
 | [ExcalidrawZ](https://openfree.tools/excalidrawz) | Local-first Excalidraw client for Apple devices | 2.0K | MIT | [Website](https://excalidrawz.chocoford.com/) · [GitHub](https://github.com/chocoford/ExcalidrawZ) |
@@ -1157,6 +1164,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [Fider](https://openfree.tools/fider) | Open platform to collect and prioritize feedback | 4.6K | AGPL-3.0 | [Website](https://osp.fyi/fider) · [GitHub](https://github.com/getfider/fider) |
 | [wacrm](https://openfree.tools/wacrm) | Self-hosted WhatsApp CRM template | 3.9K | MIT | [Website](https://osp.fyi/wacrm) · [GitHub](https://github.com/ArnasDon/wacrm) |
+| [LibreDesk](https://openfree.tools/libredesk) | Open-source omnichannel customer support desk | 3.4K | AGPL-3.0 | [Website](https://libredesk.io/) · [GitHub](https://github.com/abhinavxd/libredesk) |
 
 <a id="category-sales-marketing-automation"></a>
 
@@ -1236,6 +1244,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [rea-video](https://openfree.tools/rea-video) | Reverse-engineer any video, shot by shot. | 18.0K | Apache-2.0 | [Website](https://www.reavideo.ai/) · [GitHub](https://github.com/JuneYaooo/rea-video) |
 | [AutoClip](https://openfree.tools/autoclip) | One link, one click to publish-ready clips. | 11.0K | MIT | [Website](https://github.com/zhouxiaoka/autoclip) · [GitHub](https://github.com/zhouxiaoka/autoclip) |
 | [VidBee](https://openfree.tools/vidbee) | Download videos and create searchable transcripts locally. | 10.8K | MIT | [Website](https://vidbee.org/) · [GitHub](https://github.com/nexmoe/VidBee) |
 | [Clipy](https://openfree.tools/clipy) | Open-source AI-native screen recorder for agents | 1.7K | Apache-2.0 | [Website](https://osp.fyi/clipy) · [GitHub](https://github.com/clipy-recorder/clipy) |
@@ -1276,6 +1285,7 @@ No published projects yet.
 | [iFixAi](https://openfree.tools/ifixai) | Independent auditing for AI agents | 46.9K | Apache-2.0 | [Website](https://osp.fyi/ifixai) · [GitHub](https://github.com/ifixai-ai/iFixAi) |
 | [promptfoo](https://openfree.tools/promptfoo) | Automated testing and red teaming for LLM apps | 26.1K | MIT | [Website](https://github.com/promptfoo/promptfoo) · [GitHub](https://github.com/promptfoo/promptfoo) |
 | [SkillSpector](https://openfree.tools/skillspector) | Scan AI agent skills for security risks before installation | 21.8K | Apache-2.0 | [Website](https://github.com/NVIDIA/SkillSpector) · [GitHub](https://github.com/NVIDIA/SkillSpector) |
+| [HackBrowserData](https://openfree.tools/hackbrowserdata) | Decrypt and export browser data for security research | 14.8K | MIT | [Website](https://osp.fyi/hackbrowserdata) · [GitHub](https://github.com/moonD4rk/HackBrowserData) |
 | [Codex Security](https://openfree.tools/codex-security) | Find, validate, and fix security vulnerabilities in code | 11.4K | Apache-2.0 | [Website](https://github.com/openai/codex-security) · [GitHub](https://github.com/openai/codex-security) |
 | [ARTEX](https://openfree.tools/artex) | Autonomous pentesting that keeps its receipts. | 10.3K | AGPL-3.0 | [Website](https://osp.fyi/artex) · [GitHub](https://github.com/BaaRai/ARTEX) |
 | [ADR](https://openfree.tools/adr) | Enterprise security for AI agents | 2.1K | Apache-2.0 | [Website](https://arxiv.org/abs/2605.17380) · [GitHub](https://github.com/uber/ADR) |

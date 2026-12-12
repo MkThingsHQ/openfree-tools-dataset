@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**565 个项目 · 83 个二级分类 · 每日同步**
+**575 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -141,7 +141,9 @@
 | [MausBot](https://openfree.tools/zh/openmausbot) | 在你自己的电脑上运行你的 AI 机器人团队 | 7.1K | Apache-2.0 | [官网](https://github.com/milind-soni/OpenMausBot) · [GitHub](https://github.com/milind-soni/OpenMausBot) |
 | [OpenBot](https://openfree.tools/zh/openbot) | 企业真正能够拥有的 AI 助手。 | 5.6K | MIT | [官网](https://www.copilotkit.ai/openbot) · [GitHub](https://github.com/CopilotKit/OpenBot) |
 | [Macro](https://openfree.tools/zh/macro) | 面向公司的统一工作空间 | 5.2K | AGPL-3.0 | [官网](https://macro.com/) · [GitHub](https://github.com/macro-inc/macro) |
+| [CodexHost](https://openfree.tools/zh/codexhost) | 把 20+ 款编程 Agent 收进一个界面的多 Agent 协作工作台 | 4.0K | LGPL-3.0 | [官网](https://chost.dev/) · [GitHub](https://github.com/BytePioneer-AI/codex-host) |
 | [Locally Uncensored](https://openfree.tools/zh/locally-uncensored) | 免费开源的桌面本地 AI 工作室 | 3.0K | AGPL-3.0 | [官网](https://locallyuncensored.com/) · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) |
+| [Hermex](https://openfree.tools/zh/hermex) | 用于自托管 Hermes 智能体的原生 iPhone 与 iPad 客户端 | 2.2K | MIT | [官网](https://hermexapp.com/) · [GitHub](https://github.com/uzairansaruzi/hermex) |
 | [Switch AI](https://openfree.tools/zh/switch-ai) | 在共享聊天室中管理智能体员工队伍 | 1.8K | Other | [官网](https://www.switchagents.ai/) · [GitHub](https://github.com/sandbox-quantum/switch) |
 | [agentes.chat](https://openfree.tools/zh/agentes-chat) | 把 AI Agent 放进团队聊天 | 1.4K | AGPL-3.0 | [官网](https://agentes.chat/) · [GitHub](https://github.com/agentes-chat/agentes-chat) |
 | [AnyModelBot](https://openfree.tools/zh/anymodelbot) | 住在你电脑里的开源 AI 搭子，一个 Key 畅用主流模型 | 1.0K | MIT | [官网](https://anymodel.bot/) · [GitHub](https://github.com/modelflare-ai/AnyModelBot) |
@@ -323,6 +325,7 @@
 | [fframes](https://openfree.tools/zh/fframes) | 用 Rust 代码渲染视频，每帧一个 SVG 树 | 5.2K | MIT | [官网](https://osp.fyi/fframes) · [GitHub](https://github.com/dmtrKovalenko/fframes) |
 | [LemoOpuscar](https://openfree.tools/zh/lemo-opuscar) | 可复用风格提示词与纯代码短片 | 5.0K | MIT | [官网](https://github.com/lemomo-ai/lemo-opuscar) · [GitHub](https://github.com/lemomo-ai/lemo-opuscar) |
 | [FreeVideo](https://openfree.tools/zh/freevideo) | 在你已有的电脑上制作视频 | 4.7K | Apache-2.0 | [官网](https://osp.fyi/freevideo) · [GitHub](https://github.com/FlashML-org/FreeVideo) |
+| [LTX Desktop](https://openfree.tools/zh/ltx-desktop) | 本地运行的 LTX 模型 AI 视频生成与编辑桌面应用 | 2.4K | Apache-2.0 | [官网](https://osp.fyi/ltx-desktop) · [GitHub](https://github.com/Lightricks/LTX-Desktop) |
 
 <a id="category-video-editing-animation"></a>
 
@@ -581,6 +584,7 @@
 | [PilotDeck](https://openfree.tools/zh/pilotdeck) | 开源、面向任务的 AI Agent 工作台 | 4.9K | AGPL-3.0 | [官网](https://pilotdeck.openbmb.cn/) · [GitHub](https://github.com/OpenBMB/PilotDeck) |
 | [Rakazo](https://openfree.tools/zh/rakazo) | 运行持久 AI 队友的开源平台 | 3.0K | Apache-2.0 | [官网](https://rakazo.com/) · [GitHub](https://github.com/elie222/rakazo) |
 | [Freehand](https://openfree.tools/zh/freehand) | 把决策交给模型的智能体运行框架 | 2.5K | MIT | [官网](https://osp.fyi/freehand) · [GitHub](https://github.com/microsoft/FreeHand) |
+| [Scion](https://openfree.tools/zh/scion) | 面向协作式 AI 代理团队的开源编排平台 | 2.2K | Apache-2.0 | [官网](https://github.com/GoogleCloudPlatform/scion) · [GitHub](https://github.com/GoogleCloudPlatform/scion) |
 | [AutoSwarm](https://openfree.tools/zh/autoswarm) | 所有智能体，协同如一 | 2.0K | MIT | [官网](https://github.com/HKUDS/AutoSwarm) · [GitHub](https://github.com/HKUDS/AutoSwarm) |
 | [OpenDuet](https://openfree.tools/zh/openduet) | 开源主动式 AI 智能体模板 | 1.8K | MIT | [官网](https://github.com/CopilotKit/OpenDuet) · [GitHub](https://github.com/CopilotKit/OpenDuet) |
 | [Bernstein](https://openfree.tools/zh/bernstein) | 面向 AI 智能体的开源治理层 | 1.3K | Apache-2.0 | [官网](https://bernstein.run/) · [GitHub](https://github.com/sipyourdrink-ltd/bernstein) |
@@ -698,7 +702,9 @@
 | [AiToEarn](https://openfree.tools/zh/aitoearn) | 面向 OPC、创作者与品牌的 AI 内容营销智能体 | 26.6K | MIT | [官网](https://aitoearn.ai/) · [GitHub](https://github.com/yikart/AiToEarn) |
 | [OpenWork](https://openfree.tools/zh/openwork) | 你的 AI 工作空间，无供应商锁定。 | 23.7K | Other | [官网](https://openworklabs.com/) · [GitHub](https://github.com/different-ai/openwork) |
 | [OpenSEO](https://openfree.tools/zh/openseo) | Semrush 和 Ahrefs 的开源替代方案 | 23.2K | MIT | [官网](https://openseo.so/) · [GitHub](https://github.com/every-app/open-seo) |
+| [GitDiagram](https://openfree.tools/zh/gitdiagram) | 把 GitHub 仓库变成架构图和一分钟视频 | 19.8K | MIT | [官网](https://gitdiagram.com/) · [GitHub](https://github.com/ahmedkhaleel2004/gitdiagram) |
 | [OpenWorker](https://openfree.tools/zh/openworker) | AI 帮你把日常任务做完 | 18.3K | MIT | [官网](http://openworker.com/) · [GitHub](https://github.com/andrewyng/openworker) |
+| [Sculta](https://openfree.tools/zh/sculta) | 面向 AI 智能体的纯 Rust 3D 建模引擎 | 17.9K | GPL-3.0 | [官网](https://github.com/wrong-nebula/sculta) · [GitHub](https://github.com/wrong-nebula/sculta) |
 | [Bytebase](https://openfree.tools/zh/bytebase) | 统一数据库治理，覆盖团队与 AI 代理 | 14.6K | Other | [官网](https://github.com/bytebase/bytebase) · [GitHub](https://github.com/bytebase/bytebase) |
 | [BrowserOS neo](https://openfree.tools/zh/browseros-neo) | 为AI智能体打造的开源本地浏览器 | 13.8K | AGPL-3.0 | [官网](https://browseros.com/) · [GitHub](https://github.com/browseros-ai/BrowserOS) |
 | [ARTEMIS](https://openfree.tools/zh/artemis) | 以自然语言驱动可靠的 Android 自动化 | 13.7K | Apache-2.0 | [官网](https://github.com/google/artemis) · [GitHub](https://github.com/google/artemis) |
@@ -969,6 +975,7 @@
 | [Oat UI](https://openfree.tools/zh/oat-ui) | 轻量、无依赖的语义化 UI 组件库 | 5.6K | MIT | [官网](https://osp.fyi/oat) · [GitHub](https://github.com/knadh/oat) |
 | [LNDev UI](https://openfree.tools/zh/lndev-ui) | 基于 shadcn/ui 的开源项目管理界面布局 | 4.7K | MIT | [官网](https://circle.lndev.me/) · [GitHub](https://github.com/ln-dev7/circle) |
 | [Ollama JavaScript Library](https://openfree.tools/zh/ollama-javascript-library) | Ollama 的官方 JavaScript 客户端 | 4.4K | MIT | [官网](https://osp.fyi/ollama-js) · [GitHub](https://github.com/ollama/ollama-js) |
+| [FluidAudio](https://openfree.tools/zh/fluidaudio) | 面向 Apple 设备的本地音频 AI，运行于神经引擎 | 3.4K | Apache-2.0 | [官网](https://docs.fluidinference.com/introduction) · [GitHub](https://github.com/FluidInference/FluidAudio) |
 | [Free My TV](https://openfree.tools/zh/free-my-tv) | 快速、无广告的电视首页 | 3.1K | MIT | [官网](https://freemytv.io/) · [GitHub](https://github.com/simbasjungles/free-my-tv) |
 | [Solid Glass](https://openfree.tools/zh/solid-glass) | 面向 AI 应用的触感化实体设计系统。 | 2.1K | MIT | [官网](https://deeplethe.github.io/solid-glass) · [GitHub](https://github.com/deeplethe/solid-glass) |
 | [ExcalidrawZ](https://openfree.tools/zh/excalidrawz) | 面向 Apple 设备的本地优先 Excalidraw 客户端 | 2.0K | MIT | [官网](https://excalidrawz.chocoford.com/) · [GitHub](https://github.com/chocoford/ExcalidrawZ) |
@@ -1156,6 +1163,7 @@
 | --- | --- | ---: | --- | --- |
 | [Fider](https://openfree.tools/zh/fider) | 收集并排序反馈的开放平台 | 4.6K | AGPL-3.0 | [官网](https://osp.fyi/fider) · [GitHub](https://github.com/getfider/fider) |
 | [wacrm](https://openfree.tools/zh/wacrm) | 可自托管的 WhatsApp CRM 模板 | 3.9K | MIT | [官网](https://osp.fyi/wacrm) · [GitHub](https://github.com/ArnasDon/wacrm) |
+| [LibreDesk](https://openfree.tools/zh/libredesk) | 开源全渠道客户支持系统 | 3.4K | AGPL-3.0 | [官网](https://libredesk.io/) · [GitHub](https://github.com/abhinavxd/libredesk) |
 
 <a id="category-sales-marketing-automation"></a>
 
@@ -1235,6 +1243,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [rea-video](https://openfree.tools/zh/rea-video) | 逐镜头逆向解析任意视频 | 18.0K | Apache-2.0 | [官网](https://www.reavideo.ai/) · [GitHub](https://github.com/JuneYaooo/rea-video) |
 | [AutoClip](https://openfree.tools/zh/autoclip) | 一个链接，一键出片。 | 11.0K | MIT | [官网](https://github.com/zhouxiaoka/autoclip) · [GitHub](https://github.com/zhouxiaoka/autoclip) |
 | [VidBee](https://openfree.tools/zh/vidbee) | 下载视频并在本机生成可搜索的转录文本。 | 10.8K | MIT | [官网](https://vidbee.org/) · [GitHub](https://github.com/nexmoe/VidBee) |
 | [Clipy](https://openfree.tools/zh/clipy) | 开源 AI 原生屏幕录制工具，让智能体看见屏幕与视频 | 1.7K | Apache-2.0 | [官网](https://osp.fyi/clipy) · [GitHub](https://github.com/clipy-recorder/clipy) |
@@ -1275,6 +1284,7 @@
 | [iFixAi](https://openfree.tools/zh/ifixai) | AI 智能体的独立审计层 | 46.9K | Apache-2.0 | [官网](https://osp.fyi/ifixai) · [GitHub](https://github.com/ifixai-ai/iFixAi) |
 | [Promptfoo](https://openfree.tools/zh/promptfoo) | 面向 LLM 应用的自动化测试与红队工具 | 26.1K | MIT | [官网](https://github.com/promptfoo/promptfoo) · [GitHub](https://github.com/promptfoo/promptfoo) |
 | [SkillSpector](https://openfree.tools/zh/skillspector) | 安装前扫描 AI 智能体技能的安全风险 | 21.8K | Apache-2.0 | [官网](https://github.com/NVIDIA/SkillSpector) · [GitHub](https://github.com/NVIDIA/SkillSpector) |
+| [HackBrowserData](https://openfree.tools/zh/hackbrowserdata) | 用于安全研究的浏览器数据解密与导出工具 | 14.8K | MIT | [官网](https://osp.fyi/hackbrowserdata) · [GitHub](https://github.com/moonD4rk/HackBrowserData) |
 | [Codex Security](https://openfree.tools/zh/codex-security) | 发现、验证并修复代码中的安全漏洞 | 11.4K | Apache-2.0 | [官网](https://github.com/openai/codex-security) · [GitHub](https://github.com/openai/codex-security) |
 | [ARTEX](https://openfree.tools/zh/artex) | 自主渗透测试，每项发现都有据可查 | 10.3K | AGPL-3.0 | [官网](https://osp.fyi/artex) · [GitHub](https://github.com/BaaRai/ARTEX) |
 | [ADR](https://openfree.tools/zh/adr) | 企业 AI 代理安全防护 | 2.1K | Apache-2.0 | [官网](https://arxiv.org/abs/2605.17380) · [GitHub](https://github.com/uber/ADR) |
