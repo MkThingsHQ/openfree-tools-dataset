@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**575 个项目 · 83 个二级分类 · 每日同步**
+**584 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -242,16 +242,21 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [AeroSpace](https://openfree.tools/zh/aerospace) | 面向 macOS 的 i3 风格平铺窗口管理器 | 24.1K | MIT | [官网](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
+| [Cosmopolitan](https://openfree.tools/zh/cosmopolitan) | 一次构建，跨平台运行的 C 库 | 21.6K | ISC | [官网](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
 | [TinyGo](https://openfree.tools/zh/tinygo) | 面向微控制器、WebAssembly 和命令行工具的 Go 编译器 | 18.2K | Other | [官网](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
+| [Portmaster](https://openfree.tools/zh/portmaster) | 免费开源应用防火墙，帮助抵抗网络监控 | 14.3K | GPL-3.0 | [官网](https://safing.io/) · [GitHub](https://github.com/safing/portmaster) |
 | [Aegis Authenticator](https://openfree.tools/zh/aegis-authenticator) | 面向 Android 的加密开源两步验证器 | 13.7K | GPL-3.0 | [官网](https://osp.fyi/aegis) · [GitHub](https://github.com/beemdevelopment/Aegis) |
 | [CleanYourTV](https://openfree.tools/zh/cleanyourtv) | 让电视告别广告。 | 12.8K | Other | [官网](https://cleanyour.tv/) · [GitHub](https://github.com/Gathin23/cleanyourtv) |
 | [DiscordChatExporter](https://openfree.tools/zh/discordchatexporter) | 将 Discord 频道历史导出为文件 | 12.5K | MIT | [官网](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
 | [Nginx UI](https://openfree.tools/zh/nginx-ui) | 用于管理 Nginx 的 Web 控制面板 | 11.9K | AGPL-3.0 | [官网](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
 | [Homer](https://openfree.tools/zh/homer) | 面向服务器的简洁静态首页 | 11.7K | Apache-2.0 | [官网](https://osp.fyi/homer) · [GitHub](https://github.com/homer-dashboard/homer) |
 | [ApkStart](https://openfree.tools/zh/apkstart) | 在 Windows 上把 Android 应用当作原生软件运行 | 10.9K | MIT | [官网](https://osp.fyi/apkstart) · [GitHub](https://github.com/RoutineMiku/apkstart) |
+| [iDroid](https://openfree.tools/zh/idroid) | 打开 App，就是 iOS | 10.1K | GPL-3.0 | [官网](https://idroid.run/) · [GitHub](https://github.com/tiann/iDroid) |
 | [Windhawk](https://openfree.tools/zh/windhawk) | Windows 程序的自定义应用市场 | 10.0K | GPL-3.0 | [官网](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) |
 | [FileBrowser Quantum](https://openfree.tools/zh/filebrowser-quantum) | 最佳免费自托管网页文件管理器 | 9.4K | Apache-2.0 | [官网](https://osp.fyi/filebrowser) · [GitHub](https://github.com/gtsteffaniak/filebrowser) |
 | [Floccus](https://openfree.tools/zh/floccus) | 在浏览器和设备间私密同步书签 | 8.7K | MPL-2.0 | [官网](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
+| [TelemetryCleaner](https://openfree.tools/zh/telemetrycleaner) | 免 Root 清理国产安卓预装运营商遥测组件 | 8.6K | MIT | [官网](https://github.com/Eynnzerr/TelemetryCleaner) · [GitHub](https://github.com/Eynnzerr/TelemetryCleaner) |
 | [Mountpoint for Amazon S3](https://openfree.tools/zh/mountpoint-for-amazon-s3) | 将 Amazon S3 存储桶挂载为本地文件系统 | 5.8K | Apache-2.0 | [官网](https://osp.fyi/mountpoint-s3) · [GitHub](https://github.com/awslabs/mountpoint-s3) |
 | [Nginx Ultimate Bad Bot Blocker](https://openfree.tools/zh/nginx-ultimate-bad-bot-blocker) | 在 Nginx 层提前拦截恶意爬虫与垃圾流量 | 4.9K | Other | [官网](https://osp.fyi/nginx-ultimate-bad-bot-blocker) · [GitHub](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) |
 | [Mochy Music](https://openfree.tools/zh/mochy-music) | 不收集数据的开源 Android 音乐播放器 | 4.7K | GPL-3.0 | [官网](https://osp.fyi/mochy-music) · [GitHub](https://github.com/realidkroo/Mochy-Music) |
@@ -575,6 +580,7 @@
 | [InkOS](https://openfree.tools/zh/inkos) | 面向小说、剧本与互动影游的故事创作智能体 | 10.9K | AGPL-3.0 | [官网](https://github.com/Narcooo/inkos) · [GitHub](https://github.com/Narcooo/inkos) |
 | [Omnigent](https://openfree.tools/zh/omnigent) | 面向所有 AI 代理的开源元框架 | 10.2K | Apache-2.0 | [官网](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
 | [Decepticon](https://openfree.tools/zh/decepticon) | 面向安全研究的自主红队智能体 | 7.3K | Apache-2.0 | [官网](https://github.com/BitterSecurity/Decepticon) · [GitHub](https://github.com/BitterSecurity/Decepticon) |
+| [Oh My Hermes](https://openfree.tools/zh/oh-my-hermes) | 内置 AI 协作伙伴的超强工作智能体 | 6.6K | MIT | [官网](https://omher.app/) · [GitHub](https://github.com/rlaope/oh-my-hermes) |
 | [TrueForge](https://openfree.tools/zh/trueforge) | 将 LLM 转化为可用智能体的开源运行时 | 6.3K | MIT | [官网](https://trueforge.dev/) · [GitHub](https://github.com/truefoundry/trueforge) |
 | [Rivet](https://openfree.tools/zh/rivet) | 面向智能体工作负载的编排器 | 6.2K | Apache-2.0 | [官网](https://www.rivet.dev/) · [GitHub](https://github.com/rivet-dev/rivet) |
 | [Raven](https://openfree.tools/zh/raven) | 面向递归自我改进的自进化多智能体编排生态 | 5.9K | Apache-2.0 | [官网](https://raven.evermind.ai/) · [GitHub](https://github.com/EverMind-AI/Raven) |
@@ -695,6 +701,7 @@
 | [goose](https://openfree.tools/zh/goose) | 你的原生开源 AI 智能体 | 56.0K | Apache-2.0 | [官网](https://goose-docs.ai/) · [GitHub](https://github.com/aaif-goose/goose) |
 | [Chrome DevTools for agents](https://openfree.tools/zh/chrome-devtools-mcp) | 让 AI 编码代理控制并检查实时 Chrome 浏览器 | 53.7K | Apache-2.0 | [官网](https://github.com/ChromeDevTools/chrome-devtools-mcp) · [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | [Codebase Memory](https://openfree.tools/zh/codebase-memory) | 面向 AI 编程助手的持久代码知识图谱 | 47.5K | MIT | [官网](https://deusdata.github.io/codebase-memory-mcp/) · [GitHub](https://github.com/DeusData/codebase-memory-mcp) |
+| [GitHub MCP Server](https://openfree.tools/zh/github-mcp-server) | 将 AI 工具直接连接到 GitHub 平台 | 33.2K | MIT | [官网](https://github.com/github/github-mcp-server) · [GitHub](https://github.com/github/github-mcp-server) |
 | [GBrain](https://openfree.tools/zh/gbrain) | 为 AI 代理提供可控的共享记忆层 | 31.9K | MIT | [官网](https://github.com/garrytan/gbrain) · [GitHub](https://github.com/garrytan/gbrain) |
 | [MCP for Blender](https://openfree.tools/zh/mcp-for-blender) | 用任意 LLM 控制 Blender 3D | 31.6K | MIT | [官网](https://www.mcp-for-blender.com/) · [GitHub](https://github.com/ahujasid/mcp-for-blender) |
 | [Cognee](https://openfree.tools/zh/cognee) | 面向 AI 智能体的开源记忆平台 | 31.0K | Apache-2.0 | [官网](https://www.cognee.ai/) · [GitHub](https://github.com/topoteretes/cognee) |
@@ -705,6 +712,7 @@
 | [GitDiagram](https://openfree.tools/zh/gitdiagram) | 把 GitHub 仓库变成架构图和一分钟视频 | 19.8K | MIT | [官网](https://gitdiagram.com/) · [GitHub](https://github.com/ahmedkhaleel2004/gitdiagram) |
 | [OpenWorker](https://openfree.tools/zh/openworker) | AI 帮你把日常任务做完 | 18.3K | MIT | [官网](http://openworker.com/) · [GitHub](https://github.com/andrewyng/openworker) |
 | [Sculta](https://openfree.tools/zh/sculta) | 面向 AI 智能体的纯 Rust 3D 建模引擎 | 17.9K | GPL-3.0 | [官网](https://github.com/wrong-nebula/sculta) · [GitHub](https://github.com/wrong-nebula/sculta) |
+| [MCP Toolbox for Databases](https://openfree.tools/zh/mcp-toolbox-for-databases) | 开源的企业数据库 MCP 服务器 | 17.2K | Apache-2.0 | [官网](https://mcp-toolbox.dev/documentation/introduction/) · [GitHub](https://github.com/googleapis/mcp-toolbox) |
 | [Bytebase](https://openfree.tools/zh/bytebase) | 统一数据库治理，覆盖团队与 AI 代理 | 14.6K | Other | [官网](https://github.com/bytebase/bytebase) · [GitHub](https://github.com/bytebase/bytebase) |
 | [BrowserOS neo](https://openfree.tools/zh/browseros-neo) | 为AI智能体打造的开源本地浏览器 | 13.8K | AGPL-3.0 | [官网](https://browseros.com/) · [GitHub](https://github.com/browseros-ai/BrowserOS) |
 | [ARTEMIS](https://openfree.tools/zh/artemis) | 以自然语言驱动可靠的 Android 自动化 | 13.7K | Apache-2.0 | [官网](https://github.com/google/artemis) · [GitHub](https://github.com/google/artemis) |
@@ -1186,6 +1194,7 @@
 | [Sure](https://openfree.tools/zh/sure) | 面向所有人、由社区共同打造的个人财务应用 | 15.5K | AGPL-3.0 | [官网](https://sure.am/) · [GitHub](https://github.com/we-promise/sure) |
 | [NOFX](https://openfree.tools/zh/nofx) | AI 提议交易，你批准或启用 Autopilot | 13.2K | AGPL-3.0 | [官网](https://osp.fyi/nofx) · [GitHub](https://github.com/NoFxAiOS/nofx) |
 | [Wealthfolio](https://openfree.tools/zh/wealthfolio) | 隐私优先的开源个人财务追踪工具 | 9.7K | AGPL-3.0 | [官网](https://wealthfolio.app/) · [GitHub](https://github.com/wealthfolio/wealthfolio) |
+| [Wallos](https://openfree.tools/zh/wallos) | 开源个人订阅追踪工具 | 9.0K | GPL-3.0 | [官网](https://wallosapp.com/) · [GitHub](https://github.com/ellite/Wallos) |
 
 <a id="category-legal-compliance"></a>
 

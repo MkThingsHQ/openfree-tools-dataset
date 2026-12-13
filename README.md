@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**575 projects · 83 subcategories · Synced daily**
+**584 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -243,16 +243,21 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [AeroSpace](https://openfree.tools/aerospace) | i3-like tiling window manager for macOS | 24.1K | MIT | [Website](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
+| [Cosmopolitan](https://openfree.tools/cosmopolitan) | Build-once run-anywhere C library | 21.6K | ISC | [Website](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
 | [TinyGo](https://openfree.tools/tinygo) | Go compiler for microcontrollers, WebAssembly, and CLI tools | 18.2K | Other | [Website](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
+| [Portmaster](https://openfree.tools/portmaster) | Free and open-source application firewall | 14.3K | GPL-3.0 | [Website](https://safing.io/) · [GitHub](https://github.com/safing/portmaster) |
 | [Aegis Authenticator](https://openfree.tools/aegis-authenticator) | Encrypted, open source 2FA for Android | 13.7K | GPL-3.0 | [Website](https://osp.fyi/aegis) · [GitHub](https://github.com/beemdevelopment/Aegis) |
 | [CleanYourTV](https://openfree.tools/cleanyourtv) | Your TV, minus the ads. | 12.8K | Other | [Website](https://cleanyour.tv/) · [GitHub](https://github.com/Gathin23/cleanyourtv) |
 | [DiscordChatExporter](https://openfree.tools/discordchatexporter) | Export Discord channel history to files | 12.5K | MIT | [Website](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
 | [Nginx UI](https://openfree.tools/nginx-ui) | Web-based control panel for Nginx | 11.9K | AGPL-3.0 | [Website](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
 | [Homer](https://openfree.tools/homer) | A simple static homepage for your server | 11.7K | Apache-2.0 | [Website](https://osp.fyi/homer) · [GitHub](https://github.com/homer-dashboard/homer) |
 | [ApkStart](https://openfree.tools/apkstart) | Run Android apps on Windows like native software | 10.9K | MIT | [Website](https://osp.fyi/apkstart) · [GitHub](https://github.com/RoutineMiku/apkstart) |
+| [iDroid](https://openfree.tools/idroid) | Run unmodified iOS natively on Android, inside an app. | 10.1K | GPL-3.0 | [Website](https://idroid.run/) · [GitHub](https://github.com/tiann/iDroid) |
 | [Windhawk](https://openfree.tools/windhawk) | Customization marketplace for Windows programs | 10.0K | GPL-3.0 | [Website](https://windhawk.net/) · [GitHub](https://github.com/ramensoftware/windhawk) |
 | [FileBrowser Quantum](https://openfree.tools/filebrowser-quantum) | The best free self-hosted web-based file manager. | 9.4K | Apache-2.0 | [Website](https://osp.fyi/filebrowser) · [GitHub](https://github.com/gtsteffaniak/filebrowser) |
 | [Floccus](https://openfree.tools/floccus) | Sync your bookmarks privately across browsers and devices | 8.7K | MPL-2.0 | [Website](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
+| [TelemetryCleaner](https://openfree.tools/telemetrycleaner) | No-root cleanup of carrier telemetry on Chinese Android | 8.6K | MIT | [Website](https://github.com/Eynnzerr/TelemetryCleaner) · [GitHub](https://github.com/Eynnzerr/TelemetryCleaner) |
 | [Mountpoint for Amazon S3](https://openfree.tools/mountpoint-for-amazon-s3) | Mount an Amazon S3 bucket as a local file system | 5.8K | Apache-2.0 | [Website](https://osp.fyi/mountpoint-s3) · [GitHub](https://github.com/awslabs/mountpoint-s3) |
 | [Nginx Ultimate Bad Bot Blocker](https://openfree.tools/nginx-ultimate-bad-bot-blocker) | Block bad bots and spam referrers at the Nginx level | 4.9K | Other | [Website](https://osp.fyi/nginx-ultimate-bad-bot-blocker) · [GitHub](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) |
 | [Mochy Music](https://openfree.tools/mochy-music) | Open-source Android music player that doesn't phone home | 4.7K | GPL-3.0 | [Website](https://osp.fyi/mochy-music) · [GitHub](https://github.com/realidkroo/Mochy-Music) |
@@ -576,6 +581,7 @@ No published projects yet.
 | [InkOS](https://openfree.tools/inkos) | AI agent for novels, scripts, and interactive games | 10.9K | AGPL-3.0 | [Website](https://github.com/Narcooo/inkos) · [GitHub](https://github.com/Narcooo/inkos) |
 | [Omnigent](https://openfree.tools/omnigent) | The open-source meta-harness for all your AI agents. | 10.2K | Apache-2.0 | [Website](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
 | [Decepticon](https://openfree.tools/decepticon) | Autonomous red team agent for security research | 7.3K | Apache-2.0 | [Website](https://github.com/BitterSecurity/Decepticon) · [GitHub](https://github.com/BitterSecurity/Decepticon) |
+| [Oh My Hermes](https://openfree.tools/oh-my-hermes) | The ultrawork agent with AI coworkers wired into you. | 6.6K | MIT | [Website](https://omher.app/) · [GitHub](https://github.com/rlaope/oh-my-hermes) |
 | [TrueForge](https://openfree.tools/trueforge) | Open-source runtime for turning LLMs into agents | 6.3K | MIT | [Website](https://trueforge.dev/) · [GitHub](https://github.com/truefoundry/trueforge) |
 | [Rivet](https://openfree.tools/rivet) | The orchestrator for agentic workloads. | 6.2K | Apache-2.0 | [Website](https://www.rivet.dev/) · [GitHub](https://github.com/rivet-dev/rivet) |
 | [Raven](https://openfree.tools/raven) | A self-evolving multi-agent orchestration ecosystem | 5.9K | Apache-2.0 | [Website](https://raven.evermind.ai/) · [GitHub](https://github.com/EverMind-AI/Raven) |
@@ -696,6 +702,7 @@ No published projects yet.
 | [goose](https://openfree.tools/goose) | Your native open source AI agent | 56.0K | Apache-2.0 | [Website](https://goose-docs.ai/) · [GitHub](https://github.com/aaif-goose/goose) |
 | [Chrome DevTools for agents](https://openfree.tools/chrome-devtools-mcp) | Live Chrome browser control for AI coding agents | 53.7K | Apache-2.0 | [Website](https://github.com/ChromeDevTools/chrome-devtools-mcp) · [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | [Codebase Memory](https://openfree.tools/codebase-memory) | Persistent code knowledge graph for AI coding agents | 47.5K | MIT | [Website](https://deusdata.github.io/codebase-memory-mcp/) · [GitHub](https://github.com/DeusData/codebase-memory-mcp) |
+| [GitHub MCP Server](https://openfree.tools/github-mcp-server) | Connect AI tools directly to GitHub's platform | 33.2K | MIT | [Website](https://github.com/github/github-mcp-server) · [GitHub](https://github.com/github/github-mcp-server) |
 | [GBrain](https://openfree.tools/gbrain) | A controllable shared memory layer for AI agents | 31.9K | MIT | [Website](https://github.com/garrytan/gbrain) · [GitHub](https://github.com/garrytan/gbrain) |
 | [MCP for Blender](https://openfree.tools/mcp-for-blender) | Control Blender 3D with any LLM | 31.6K | MIT | [Website](https://www.mcp-for-blender.com/) · [GitHub](https://github.com/ahujasid/mcp-for-blender) |
 | [Cognee](https://openfree.tools/cognee) | Open-source memory platform for AI agents | 31.0K | Apache-2.0 | [Website](https://www.cognee.ai/) · [GitHub](https://github.com/topoteretes/cognee) |
@@ -706,6 +713,7 @@ No published projects yet.
 | [GitDiagram](https://openfree.tools/gitdiagram) | Turn GitHub repos into diagrams and one-minute videos | 19.8K | MIT | [Website](https://gitdiagram.com/) · [GitHub](https://github.com/ahmedkhaleel2004/gitdiagram) |
 | [OpenWorker](https://openfree.tools/openworker) | AI that gets your everyday tasks done. | 18.3K | MIT | [Website](http://openworker.com/) · [GitHub](https://github.com/andrewyng/openworker) |
 | [Sculta](https://openfree.tools/sculta) | Pure-Rust 3D modeling engine for AI agents | 17.9K | GPL-3.0 | [Website](https://github.com/wrong-nebula/sculta) · [GitHub](https://github.com/wrong-nebula/sculta) |
+| [MCP Toolbox for Databases](https://openfree.tools/mcp-toolbox-for-databases) | Open source MCP server for enterprise databases | 17.2K | Apache-2.0 | [Website](https://mcp-toolbox.dev/documentation/introduction/) · [GitHub](https://github.com/googleapis/mcp-toolbox) |
 | [Bytebase](https://openfree.tools/bytebase) | Unified database governance for teams and AI agents | 14.6K | Other | [Website](https://github.com/bytebase/bytebase) · [GitHub](https://github.com/bytebase/bytebase) |
 | [BrowserOS neo](https://openfree.tools/browseros-neo) | A local, open-source browser your AI agents drive | 13.8K | AGPL-3.0 | [Website](https://browseros.com/) · [GitHub](https://github.com/browseros-ai/BrowserOS) |
 | [ARTEMIS](https://openfree.tools/artemis) | Reliable Android automation from natural language | 13.7K | Apache-2.0 | [Website](https://github.com/google/artemis) · [GitHub](https://github.com/google/artemis) |
@@ -1187,6 +1195,7 @@ No published projects yet.
 | [Sure](https://openfree.tools/sure) | The personal finance app for everyone | 15.5K | AGPL-3.0 | [Website](https://sure.am/) · [GitHub](https://github.com/we-promise/sure) |
 | [NOFX](https://openfree.tools/nofx) | AI proposes trades; you approve or run Autopilot | 13.2K | AGPL-3.0 | [Website](https://osp.fyi/nofx) · [GitHub](https://github.com/NoFxAiOS/nofx) |
 | [Wealthfolio](https://openfree.tools/wealthfolio) | Private, open-source personal finance tracking. | 9.7K | AGPL-3.0 | [Website](https://wealthfolio.app/) · [GitHub](https://github.com/wealthfolio/wealthfolio) |
+| [Wallos](https://openfree.tools/wallos) | Open-source personal subscription tracker | 9.0K | GPL-3.0 | [Website](https://wallosapp.com/) · [GitHub](https://github.com/ellite/Wallos) |
 
 <a id="category-legal-compliance"></a>
 
