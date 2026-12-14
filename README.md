@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**584 projects · 83 subcategories · Synced daily**
+**590 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -279,6 +279,7 @@ No published projects yet.
 | [OpenUU](https://openfree.tools/openuu) | Pull individual remote app windows onto your desktop | 1.0K | MIT | [Website](https://openuu.1kb.ren/) · [GitHub](https://github.com/onekb/OpenUU) |
 | [Rowel](https://openfree.tools/rowel) | Free, open-source, local-first secrets manager | 1.0K | GPL-3.0 | [Website](https://rowel.app/) · [GitHub](https://github.com/fwdai/rowel) |
 | [TubeHaus](https://openfree.tools/tubehaus) | YouTube without Google looking over your shoulder. | 1.0K | AGPL-3.0 | [Website](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
+| [TeleDrive](https://openfree.tools/teledrive) | A cloud drive in your own Telegram | 0.8K | Apache-2.0 | [Website](https://mahmud0808.github.io/TeleDrive/) · [GitHub](https://github.com/Mahmud0808/TeleDrive) |
 | [rustyfiles](https://openfree.tools/rustyfiles) | A fast file manager that never freezes | 0.6K | MIT | [Website](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | [Fresher](https://openfree.tools/fresher) | See what fills your developer Mac and reclaim space safely. | 0.5K | Apache-2.0 | [Website](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
 
@@ -525,6 +526,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [V](https://openfree.tools/v) | A small, fast, safe compiled language | 38.2K | MIT | [Website](https://osp.fyi/v) · [GitHub](https://github.com/vlang/v) |
 | [ccstatusline](https://openfree.tools/ccstatusline) | Customizable status line formatter for Claude Code CLI | 13.4K | MIT | [Website](https://github.com/sirmalloc/ccstatusline) · [GitHub](https://github.com/sirmalloc/ccstatusline) |
+| [Kaku](https://openfree.tools/kaku) | A fast, AI-friendly Mac terminal | 6.3K | MIT | [Website](https://kaku.fun/) · [GitHub](https://github.com/tw93/Kaku) |
 | [tuios](https://openfree.tools/tuios) | A terminal window manager for coding agents. | 5.9K | MIT | [Website](https://tuios.dev/) · [GitHub](https://github.com/Gaurav-Gosain/tuios) |
 | [rust-anything](https://openfree.tools/rust-anything) | Rewrite your app in Rust, one verified piece at a time. | 4.1K | MIT | [Website](https://www.npmjs.com/package/rust-anything) · [GitHub](https://github.com/erkamyaman/rust-anything) |
 | [Pebrel](https://openfree.tools/pebrel) | GPU-accelerated terminal and SSH workspace for AI CLI work | 3.5K | GPL-3.0 | [Website](https://github.com/Kuddev/pebrel) · [GitHub](https://github.com/Kuddev/pebrel) |
@@ -538,6 +540,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [MAKO](https://openfree.tools/mako) | Frame generation, scaling, and shaders for SteamOS/Linux | 1.1K | Other | [Website](https://osp.fyi/mako) · [GitHub](https://github.com/eugeniosegala/MAKO) |
 | [CoOp:Anything](https://openfree.tools/coop-anything) | Find co-op mods for single-player games | 0.8K | MIT | [Website](https://coopanything.app/) · [GitHub](https://github.com/cranebeaker/coop-anything) |
+| [GGEMU](https://openfree.tools/ggemu) | Classic retro games in your browser | 0.1K | Apache-2.0 | [Website](https://ggemu.com/) · [GitHub](https://github.com/GGEMU-FAMILY/ggemu-shipfast) |
 
 <a id="category-agents-automation"></a>
 
@@ -666,6 +669,7 @@ No published projects yet.
 | [Apprise](https://openfree.tools/apprise) | One notification library for almost every service | 17.8K | BSD-2-Clause | [Website](https://osp.fyi/apprise) · [GitHub](https://github.com/caronc/apprise) |
 | [Worktrunk](https://openfree.tools/worktrunk) | Git worktrees as easy as branches for parallel AI agents | 9.3K | Other | [Website](https://worktrunk.dev/) · [GitHub](https://github.com/max-sixty/worktrunk) |
 | [Filee](https://openfree.tools/filee) | Drag. Drop. Converted. | 8.6K | MIT | [Website](https://filee.sh/) · [GitHub](https://github.com/KnifeLemon/Filee) |
+| [Easy\!Appointments](https://openfree.tools/easy-appointments) | Self-hosted open-source appointment scheduling | 4.5K | GPL-3.0 | [Website](https://easyappointments.org/) · [GitHub](https://github.com/alextselegidis/easyappointments) |
 | [HolyArrs](https://openfree.tools/holyarrs) | One app for your whole media server | 3.1K | AGPL-3.0 | [Website](https://holyarrs.com/) · [GitHub](https://github.com/HolyArrs/HolyArrs) |
 | [It’s a Plan](https://openfree.tools/it-s-a-plan) | Self-hosted issue tracking with no-code AI agents | 3.0K | AGPL-3.0 | [Website](https://itsaplan.dev/) · [GitHub](https://github.com/croffasia/itsaplan) |
 | [Agent Autoloop](https://openfree.tools/agent-autoloop) | Background loop for CLI agents, asking only when needed | 3.0K | MIT | [Website](https://github.com/KKKKhazix/agent-autoloop) · [GitHub](https://github.com/KKKKhazix/agent-autoloop) |
@@ -758,6 +762,7 @@ No published projects yet.
 | [RustXNG](https://openfree.tools/rustxng) | Self-hosted metasearch and grounding engine for AI agents | 0.9K | AGPL-3.0 | [Website](https://github.com/sahenjp/RustXNG) · [GitHub](https://github.com/sahenjp/RustXNG) |
 | [nanolize](https://openfree.tools/nanolize) | Shrink repositories for token-efficient coding agents | 0.8K | Apache-2.0 | [Website](https://osp.fyi/nanolize) · [GitHub](https://github.com/NVlabs/nanolize) |
 | [PaperPilot](https://openfree.tools/paperpilot) | Local Rust PDF toolkit for AI agents and people | 0.7K | Other | [Website](https://github.com/KrushnaVardhanReddy/PaperPilot) · [GitHub](https://github.com/KrushnaVardhanReddy/PaperPilot) |
+| [Poo](https://openfree.tools/poo) | Safely free disk space from dev builds, caches and worktrees | 0.7K | MIT | [Website](https://poo.morajabi.com/) · [GitHub](https://github.com/morajabi/poo) |
 | [Augur](https://openfree.tools/augur) | Local-first investment research memory system | 0.7K | MIT | [Website](https://github.com/BruceLanLan/augur) · [GitHub](https://github.com/BruceLanLan/augur) |
 | [TemPad Dev](https://openfree.tools/tempad-dev) | Design &amp; dev. Connected. | 0.6K | MIT | [Website](https://tempad.dev/) · [GitHub](https://github.com/ecomfe/tempad-dev) |
 | [mcp-ssh-manager](https://openfree.tools/mcp-ssh-manager) | SSH access for AI agents, with human approval | 0.5K | MIT | [Website](https://www.npmjs.com/package/mcp-ssh-manager) · [GitHub](https://github.com/bvisible/mcp-ssh-manager) |
@@ -799,6 +804,7 @@ No published projects yet.
 | [Browser Use](https://openfree.tools/browser-use) | Agents that use the browser. | 116.3K | MIT | [Website](https://browser-use.com/) · [GitHub](https://github.com/browser-use/browser-use) |
 | [Jev Ultrafast](https://openfree.tools/jev-ultrafast) | Fastest and cheapest web agent | 23.3K | MIT | [Website](https://browser-use.com/) · [GitHub](https://github.com/browser-use/jev-ultrafast) |
 | [NVIDIA NemoClaw](https://openfree.tools/nvidia-nemoclaw) | Run AI agents safely in NVIDIA OpenShell sandboxes | 23.0K | Apache-2.0 | [Website](https://docs.nvidia.com/nemoclaw/latest/) · [GitHub](https://github.com/NVIDIA/NemoClaw) |
+| [notebooklm-py](https://openfree.tools/notebooklm-py) | Unofficial Python API and agentic skill for Gemini Notebook | 20.6K | MIT | [Website](https://github.com/teng-lin/notebooklm-py) · [GitHub](https://github.com/teng-lin/notebooklm-py) |
 | [Moli](https://openfree.tools/moli) | Open-source headless browser for AI agents | 20.6K | Apache-2.0 | [Website](https://browser.lexmount.com/) · [GitHub](https://github.com/lexmount/moli) |
 | [OpenShell](https://openfree.tools/openshell) | Safe, private runtime for autonomous AI agents. | 17.7K | Apache-2.0 | [Website](https://docs.nvidia.com/openshell/latest/) · [GitHub](https://github.com/NVIDIA/OpenShell) |
 | [AX](https://openfree.tools/ax) | Declarative orchestration for agentic workloads at scale | 14.4K | Apache-2.0 | [Website](https://agentexecutor.io/) · [GitHub](https://github.com/google/ax) |

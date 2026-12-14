@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**584 个项目 · 83 个二级分类 · 每日同步**
+**590 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -278,6 +278,7 @@
 | [OpenUU](https://openfree.tools/zh/openuu) | 把远端单个应用窗口直接拉到本地桌面 | 1.0K | MIT | [官网](https://openuu.1kb.ren/) · [GitHub](https://github.com/onekb/OpenUU) |
 | [Rowel](https://openfree.tools/zh/rowel) | 免费开源的本地优先密码与机密管理器 | 1.0K | GPL-3.0 | [官网](https://rowel.app/) · [GitHub](https://github.com/fwdai/rowel) |
 | [TubeHaus](https://openfree.tools/zh/tubehaus) | 自托管 YouTube 客户端，无需 Google 账户 | 1.0K | AGPL-3.0 | [官网](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
+| [TeleDrive](https://openfree.tools/zh/teledrive) | 把私有 Telegram 频道变成个人云盘 | 0.8K | Apache-2.0 | [官网](https://mahmud0808.github.io/TeleDrive/) · [GitHub](https://github.com/Mahmud0808/TeleDrive) |
 | [rustyfiles](https://openfree.tools/zh/rustyfiles) | 永不卡顿的快速文件管理器 | 0.6K | MIT | [官网](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | [Fresher](https://openfree.tools/zh/fresher) | 看清开发者 Mac 的空间去向，安全回收 | 0.5K | Apache-2.0 | [官网](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
 
@@ -524,6 +525,7 @@
 | --- | --- | ---: | --- | --- |
 | [V](https://openfree.tools/zh/v) | 小型、快速、安全的编译型语言 | 38.2K | MIT | [官网](https://osp.fyi/v) · [GitHub](https://github.com/vlang/v) |
 | [ccstatusline](https://openfree.tools/zh/ccstatusline) | 可定制的 Claude Code CLI 状态行格式化工具 | 13.4K | MIT | [官网](https://github.com/sirmalloc/ccstatusline) · [GitHub](https://github.com/sirmalloc/ccstatusline) |
+| [Kaku](https://openfree.tools/zh/kaku) | 快速、对 AI 友好的 Mac 终端 | 6.3K | MIT | [官网](https://kaku.fun/) · [GitHub](https://github.com/tw93/Kaku) |
 | [tuios](https://openfree.tools/zh/tuios) | 面向编码代理的终端窗口管理器。 | 5.9K | MIT | [官网](https://tuios.dev/) · [GitHub](https://github.com/Gaurav-Gosain/tuios) |
 | [rust-anything](https://openfree.tools/zh/rust-anything) | 用 Rust 逐步重写应用，每一块都经过验证。 | 4.1K | MIT | [官网](https://www.npmjs.com/package/rust-anything) · [GitHub](https://github.com/erkamyaman/rust-anything) |
 | [Pebrel](https://openfree.tools/zh/pebrel) | 面向 AI CLI 的 GPU 加速终端与 SSH 工作台 | 3.5K | GPL-3.0 | [官网](https://github.com/Kuddev/pebrel) · [GitHub](https://github.com/Kuddev/pebrel) |
@@ -537,6 +539,7 @@
 | --- | --- | ---: | --- | --- |
 | [MAKO](https://openfree.tools/zh/mako) | 面向 SteamOS/Linux 的帧生成、缩放与着色器工具 | 1.1K | Other | [官网](https://osp.fyi/mako) · [GitHub](https://github.com/eugeniosegala/MAKO) |
 | [CoOp:Anything](https://openfree.tools/zh/coop-anything) | 查找单人游戏的合作模组 | 0.8K | MIT | [官网](https://coopanything.app/) · [GitHub](https://github.com/cranebeaker/coop-anything) |
+| [GGEMU](https://openfree.tools/zh/ggemu) | 浏览器畅玩经典复古游戏 | 0.1K | Apache-2.0 | [官网](https://ggemu.com/) · [GitHub](https://github.com/GGEMU-FAMILY/ggemu-shipfast) |
 
 <a id="category-agents-automation"></a>
 
@@ -665,6 +668,7 @@
 | [Apprise](https://openfree.tools/zh/apprise) | 一个通知库，覆盖几乎主流服务 | 17.8K | BSD-2-Clause | [官网](https://osp.fyi/apprise) · [GitHub](https://github.com/caronc/apprise) |
 | [Worktrunk](https://openfree.tools/zh/worktrunk) | 让 Git worktree 像分支一样简单，服务并行 AI 代理 | 9.3K | Other | [官网](https://worktrunk.dev/) · [GitHub](https://github.com/max-sixty/worktrunk) |
 | [Filee](https://openfree.tools/zh/filee) | 拖拽，放下，转换完成。 | 8.6K | MIT | [官网](https://filee.sh/) · [GitHub](https://github.com/KnifeLemon/Filee) |
+| [Easy\!Appointments](https://openfree.tools/zh/easy-appointments) | 自托管开源预约调度平台 | 4.5K | GPL-3.0 | [官网](https://easyappointments.org/) · [GitHub](https://github.com/alextselegidis/easyappointments) |
 | [HolyArrs](https://openfree.tools/zh/holyarrs) | 一站式管理整个媒体服务器的应用 | 3.1K | AGPL-3.0 | [官网](https://holyarrs.com/) · [GitHub](https://github.com/HolyArrs/HolyArrs) |
 | [It’s a Plan](https://openfree.tools/zh/it-s-a-plan) | 自托管问题跟踪，内置无代码 AI 智能体 | 3.0K | AGPL-3.0 | [官网](https://itsaplan.dev/) · [GitHub](https://github.com/croffasia/itsaplan) |
 | [Agent Autoloop](https://openfree.tools/zh/agent-autoloop) | 让命令行 Agent 在后台自己接活、跟进到底 | 3.0K | MIT | [官网](https://github.com/KKKKhazix/agent-autoloop) · [GitHub](https://github.com/KKKKhazix/agent-autoloop) |
@@ -757,6 +761,7 @@
 | [RustXNG](https://openfree.tools/zh/rustxng) | 面向 AI 代理的自托管元搜索与页面文本引擎 | 0.9K | AGPL-3.0 | [官网](https://github.com/sahenjp/RustXNG) · [GitHub](https://github.com/sahenjp/RustXNG) |
 | [nanolize](https://openfree.tools/zh/nanolize) | 让现有编码智能体重写仓库以减少令牌消耗 | 0.8K | Apache-2.0 | [官网](https://osp.fyi/nanolize) · [GitHub](https://github.com/NVlabs/nanolize) |
 | [PaperPilot](https://openfree.tools/zh/paperpilot) | 面向 AI 代理与用户的本地 Rust PDF 工具箱 | 0.7K | Other | [官网](https://github.com/KrushnaVardhanReddy/PaperPilot) · [GitHub](https://github.com/KrushnaVardhanReddy/PaperPilot) |
+| [Poo](https://openfree.tools/zh/poo) | 安全释放开发构建、缓存与代理工作树占用的磁盘空间 | 0.7K | MIT | [官网](https://poo.morajabi.com/) · [GitHub](https://github.com/morajabi/poo) |
 | [Augur](https://openfree.tools/zh/augur) | 本地优先的投资研究记忆系统 | 0.7K | MIT | [官网](https://github.com/BruceLanLan/augur) · [GitHub](https://github.com/BruceLanLan/augur) |
 | [TemPad Dev](https://openfree.tools/zh/tempad-dev) | 设计与开发，无缝连接。 | 0.6K | MIT | [官网](https://tempad.dev/) · [GitHub](https://github.com/ecomfe/tempad-dev) |
 | [mcp-ssh-manager](https://openfree.tools/zh/mcp-ssh-manager) | 面向 AI 代理的 SSH 访问，支持人工审批 | 0.5K | MIT | [官网](https://www.npmjs.com/package/mcp-ssh-manager) · [GitHub](https://github.com/bvisible/mcp-ssh-manager) |
@@ -798,6 +803,7 @@
 | [Browser Use](https://openfree.tools/zh/browser-use) | 使用浏览器的智能体。 | 116.3K | MIT | [官网](https://browser-use.com/) · [GitHub](https://github.com/browser-use/browser-use) |
 | [Jev Ultrafast](https://openfree.tools/zh/jev-ultrafast) | 最快、最便宜的网络智能体 | 23.3K | MIT | [官网](https://browser-use.com/) · [GitHub](https://github.com/browser-use/jev-ultrafast) |
 | [NVIDIA NemoClaw](https://openfree.tools/zh/nvidia-nemoclaw) | 在 NVIDIA OpenShell 沙箱中更安全地运行 AI 代理 | 23.0K | Apache-2.0 | [官网](https://docs.nvidia.com/nemoclaw/latest/) · [GitHub](https://github.com/NVIDIA/NemoClaw) |
+| [notebooklm-py](https://openfree.tools/zh/notebooklm-py) | Google Gemini Notebook 的非官方 Python API 与智能体技能 | 20.6K | MIT | [官网](https://github.com/teng-lin/notebooklm-py) · [GitHub](https://github.com/teng-lin/notebooklm-py) |
 | [Moli](https://openfree.tools/zh/moli) | 面向 AI 智能体的开源无头浏览器 | 20.6K | Apache-2.0 | [官网](https://browser.lexmount.com/) · [GitHub](https://github.com/lexmount/moli) |
 | [OpenShell](https://openfree.tools/zh/openshell) | 面向自主 AI 智能体的安全、私密运行时 | 17.7K | Apache-2.0 | [官网](https://docs.nvidia.com/openshell/latest/) · [GitHub](https://github.com/NVIDIA/OpenShell) |
 | [AX](https://openfree.tools/zh/ax) | 面向规模化智能体工作负载的声明式编排 | 14.4K | Apache-2.0 | [官网](https://agentexecutor.io/) · [GitHub](https://github.com/google/ax) |
