@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**590 个项目 · 83 个二级分类 · 每日同步**
+**593 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -597,6 +597,7 @@
 | [AutoSwarm](https://openfree.tools/zh/autoswarm) | 所有智能体，协同如一 | 2.0K | MIT | [官网](https://github.com/HKUDS/AutoSwarm) · [GitHub](https://github.com/HKUDS/AutoSwarm) |
 | [OpenDuet](https://openfree.tools/zh/openduet) | 开源主动式 AI 智能体模板 | 1.8K | MIT | [官网](https://github.com/CopilotKit/OpenDuet) · [GitHub](https://github.com/CopilotKit/OpenDuet) |
 | [Bernstein](https://openfree.tools/zh/bernstein) | 面向 AI 智能体的开源治理层 | 1.3K | Apache-2.0 | [官网](https://bernstein.run/) · [GitHub](https://github.com/sipyourdrink-ltd/bernstein) |
+| [any-agent](https://openfree.tools/zh/any-agent) | 一个接口，多种智能体框架 | 1.3K | Apache-2.0 | [官网](https://docs.mozilla.ai/any-agent) · [GitHub](https://github.com/mozilla-ai/any-agent) |
 | [sapper-v2](https://openfree.tools/zh/sapper-v2) | 面向自主渗透测试的 AI 指挥官与执行集群 | 0.9K | MIT | [官网](https://github.com/N1nEmAn/sapper-v2) · [GitHub](https://github.com/N1nEmAn/sapper-v2) |
 | [MetaHarness](https://openfree.tools/zh/metaharness) | 从任意仓库铸造自定义 AI 智能体框架。 | 0.7K | MIT | [官网](https://cognitum.one/) · [GitHub](https://github.com/ruvnet/metaharness) |
 | [Poki](https://openfree.tools/zh/poki) | 让 AI 代理像你一样操作真实 iPhone | 0.5K | AGPL-3.0 | [官网](https://poki.bot/) · [GitHub](https://github.com/JosssphZhou/poki) |
@@ -760,6 +761,7 @@
 | [mcp-for-blender-pro](https://openfree.tools/zh/mcp-for-blender-pro) | Blender 的 AI 助手与 MCP 服务器 | 1.0K | MIT | [官网](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 | [RustXNG](https://openfree.tools/zh/rustxng) | 面向 AI 代理的自托管元搜索与页面文本引擎 | 0.9K | AGPL-3.0 | [官网](https://github.com/sahenjp/RustXNG) · [GitHub](https://github.com/sahenjp/RustXNG) |
 | [nanolize](https://openfree.tools/zh/nanolize) | 让现有编码智能体重写仓库以减少令牌消耗 | 0.8K | Apache-2.0 | [官网](https://osp.fyi/nanolize) · [GitHub](https://github.com/NVlabs/nanolize) |
+| [GeminiDock](https://openfree.tools/zh/geminidock) | 将 macOS Gemini.app 任务模式变为零弹窗后台 CLI 与 MCP 子代理 | 0.7K | MIT | [官网](https://github.com/hejingzhouai/geminidock) · [GitHub](https://github.com/hejingzhouai/geminidock) |
 | [PaperPilot](https://openfree.tools/zh/paperpilot) | 面向 AI 代理与用户的本地 Rust PDF 工具箱 | 0.7K | Other | [官网](https://github.com/KrushnaVardhanReddy/PaperPilot) · [GitHub](https://github.com/KrushnaVardhanReddy/PaperPilot) |
 | [Poo](https://openfree.tools/zh/poo) | 安全释放开发构建、缓存与代理工作树占用的磁盘空间 | 0.7K | MIT | [官网](https://poo.morajabi.com/) · [GitHub](https://github.com/morajabi/poo) |
 | [Augur](https://openfree.tools/zh/augur) | 本地优先的投资研究记忆系统 | 0.7K | MIT | [官网](https://github.com/BruceLanLan/augur) · [GitHub](https://github.com/BruceLanLan/augur) |
@@ -1162,6 +1164,7 @@
 | [Rerun](https://openfree.tools/zh/rerun) | 面向物理 AI 的数据层，覆盖从采集到训练 | 11.6K | Apache-2.0 | [官网](https://github.com/rerun-io/rerun) · [GitHub](https://github.com/rerun-io/rerun) |
 | [NiubiGEO](https://openfree.tools/zh/niubigeo) | 开源 GEO 研究，让每个分数都有证据 | 10.6K | Apache-2.0 | [官网](https://osp.fyi/niubigeo) · [GitHub](https://github.com/Albert-Weasker/niubigeo) |
 | [同花顺金融数据](https://openfree.tools/zh/listing) | 灵活接入，金融数据能力已内置 | 4.3K | MIT | [官网](https://fuyao.aicubes.cn/) · [GitHub](https://github.com/Hithink-Tech-Org/Financial-API) |
+| [pg\_duckdb](https://openfree.tools/zh/pg-duckdb) | 基于 DuckDB 的 PostgreSQL 分析扩展 | 3.3K | MIT | [官网](https://github.com/duckdb/pg_duckdb) · [GitHub](https://github.com/duckdb/pg_duckdb) |
 | [Graphic Walker](https://openfree.tools/zh/graphic-walker) | 可嵌入React应用的拖拽式数据探索组件 | 3.3K | Apache-2.0 | [官网](https://osp.fyi/graphic-walker) · [GitHub](https://github.com/Kanaries/graphic-walker) |
 | [Auto Ontology](https://openfree.tools/zh/auto-ontology) | 面向可信智能体分析的语义图推理层 | 3.0K | Apache-2.0 | [官网](https://github.com/NVIDIA/auto-ontology) · [GitHub](https://github.com/NVIDIA/auto-ontology) |
 | [DATAGEN](https://openfree.tools/zh/datagen) | AI 驱动的多智能体研究助手 | 1.8K | MIT | [官网](https://github.com/zi-yue-1129/DATAGEN) · [GitHub](https://github.com/zi-yue-1129/DATAGEN) |

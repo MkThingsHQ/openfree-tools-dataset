@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**590 projects · 83 subcategories · Synced daily**
+**593 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -598,6 +598,7 @@ No published projects yet.
 | [AutoSwarm](https://openfree.tools/autoswarm) | All your agents, working as one | 2.0K | MIT | [Website](https://github.com/HKUDS/AutoSwarm) · [GitHub](https://github.com/HKUDS/AutoSwarm) |
 | [OpenDuet](https://openfree.tools/openduet) | An open-source proactive AI agent template | 1.8K | MIT | [Website](https://github.com/CopilotKit/OpenDuet) · [GitHub](https://github.com/CopilotKit/OpenDuet) |
 | [Bernstein](https://openfree.tools/bernstein) | Open-source governance layer for AI agents | 1.3K | Apache-2.0 | [Website](https://bernstein.run/) · [GitHub](https://github.com/sipyourdrink-ltd/bernstein) |
+| [any-agent](https://openfree.tools/any-agent) | One interface for multiple agent frameworks | 1.3K | Apache-2.0 | [Website](https://docs.mozilla.ai/any-agent) · [GitHub](https://github.com/mozilla-ai/any-agent) |
 | [sapper-v2](https://openfree.tools/sapper-v2) | AI commander and worker swarm for autonomous pentests | 0.9K | MIT | [Website](https://github.com/N1nEmAn/sapper-v2) · [GitHub](https://github.com/N1nEmAn/sapper-v2) |
 | [MetaHarness](https://openfree.tools/metaharness) | Mint a custom AI agent harness from any repo. | 0.7K | MIT | [Website](https://cognitum.one/) · [GitHub](https://github.com/ruvnet/metaharness) |
 | [Poki](https://openfree.tools/poki) | Let AI agents operate a real iPhone | 0.5K | AGPL-3.0 | [Website](https://poki.bot/) · [GitHub](https://github.com/JosssphZhou/poki) |
@@ -761,6 +762,7 @@ No published projects yet.
 | [mcp-for-blender-pro](https://openfree.tools/mcp-for-blender-pro) | AI assistant and MCP server for Blender | 1.0K | MIT | [Website](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 | [RustXNG](https://openfree.tools/rustxng) | Self-hosted metasearch and grounding engine for AI agents | 0.9K | AGPL-3.0 | [Website](https://github.com/sahenjp/RustXNG) · [GitHub](https://github.com/sahenjp/RustXNG) |
 | [nanolize](https://openfree.tools/nanolize) | Shrink repositories for token-efficient coding agents | 0.8K | Apache-2.0 | [Website](https://osp.fyi/nanolize) · [GitHub](https://github.com/NVlabs/nanolize) |
+| [GeminiDock](https://openfree.tools/geminidock) | macOS Gemini.app Task mode as zero-popup CLI and MCP agent | 0.7K | MIT | [Website](https://github.com/hejingzhouai/geminidock) · [GitHub](https://github.com/hejingzhouai/geminidock) |
 | [PaperPilot](https://openfree.tools/paperpilot) | Local Rust PDF toolkit for AI agents and people | 0.7K | Other | [Website](https://github.com/KrushnaVardhanReddy/PaperPilot) · [GitHub](https://github.com/KrushnaVardhanReddy/PaperPilot) |
 | [Poo](https://openfree.tools/poo) | Safely free disk space from dev builds, caches and worktrees | 0.7K | MIT | [Website](https://poo.morajabi.com/) · [GitHub](https://github.com/morajabi/poo) |
 | [Augur](https://openfree.tools/augur) | Local-first investment research memory system | 0.7K | MIT | [Website](https://github.com/BruceLanLan/augur) · [GitHub](https://github.com/BruceLanLan/augur) |
@@ -1163,6 +1165,7 @@ No published projects yet.
 | [Rerun](https://openfree.tools/rerun) | The data layer for physical AI. From collection to training. | 11.6K | Apache-2.0 | [Website](https://github.com/rerun-io/rerun) · [GitHub](https://github.com/rerun-io/rerun) |
 | [NiubiGEO](https://openfree.tools/niubigeo) | Open-source GEO research with evidence behind every score | 10.6K | Apache-2.0 | [Website](https://osp.fyi/niubigeo) · [GitHub](https://github.com/Albert-Weasker/niubigeo) |
 | [同花顺金融数据](https://openfree.tools/listing) | Flexible access with built-in financial data capabilities | 4.3K | MIT | [Website](https://fuyao.aicubes.cn/) · [GitHub](https://github.com/Hithink-Tech-Org/Financial-API) |
+| [pg\_duckdb](https://openfree.tools/pg-duckdb) | DuckDB-powered PostgreSQL extension for analytics | 3.3K | MIT | [Website](https://github.com/duckdb/pg_duckdb) · [GitHub](https://github.com/duckdb/pg_duckdb) |
 | [Graphic Walker](https://openfree.tools/graphic-walker) | Embeddable React visual analytics for data exploration | 3.3K | Apache-2.0 | [Website](https://osp.fyi/graphic-walker) · [GitHub](https://github.com/Kanaries/graphic-walker) |
 | [Auto Ontology](https://openfree.tools/auto-ontology) | Semantic graph reasoning layer for trusted agent analytics | 3.0K | Apache-2.0 | [Website](https://github.com/NVIDIA/auto-ontology) · [GitHub](https://github.com/NVIDIA/auto-ontology) |
 | [DATAGEN](https://openfree.tools/datagen) | AI-driven multi-agent research assistant | 1.8K | MIT | [Website](https://github.com/zi-yue-1129/DATAGEN) · [GitHub](https://github.com/zi-yue-1129/DATAGEN) |
