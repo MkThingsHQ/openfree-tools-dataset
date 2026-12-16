@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**598 projects · 83 subcategories · Synced daily**
+**604 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -248,10 +248,12 @@ No published projects yet.
 | [AeroSpace](https://openfree.tools/aerospace) | i3-like tiling window manager for macOS | 24.1K | MIT | [Website](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
 | [Cosmopolitan](https://openfree.tools/cosmopolitan) | Build-once run-anywhere C library | 21.6K | ISC | [Website](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
 | [TinyGo](https://openfree.tools/tinygo) | Go compiler for microcontrollers, WebAssembly, and CLI tools | 18.2K | Other | [Website](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
+| [Snipe-IT](https://openfree.tools/snipe-it) | Open source IT asset and license management | 15.4K | AGPL-3.0 | [Website](https://snipeitapp.com/) · [GitHub](https://github.com/grokability/snipe-it) |
 | [Portmaster](https://openfree.tools/portmaster) | Free and open-source application firewall | 14.3K | GPL-3.0 | [Website](https://safing.io/) · [GitHub](https://github.com/safing/portmaster) |
 | [Aegis Authenticator](https://openfree.tools/aegis-authenticator) | Encrypted, open source 2FA for Android | 13.7K | GPL-3.0 | [Website](https://osp.fyi/aegis) · [GitHub](https://github.com/beemdevelopment/Aegis) |
 | [CleanYourTV](https://openfree.tools/cleanyourtv) | Your TV, minus the ads. | 12.8K | Other | [Website](https://cleanyour.tv/) · [GitHub](https://github.com/Gathin23/cleanyourtv) |
 | [DiscordChatExporter](https://openfree.tools/discordchatexporter) | Export Discord channel history to files | 12.5K | MIT | [Website](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
+| [Driver Store Explorer](https://openfree.tools/driver-store-explorer) | View, manage, and clean the Windows driver store | 12.4K | GPL-2.0 | [Website](https://github.com/lostindark/DriverStoreExplorer) · [GitHub](https://github.com/lostindark/DriverStoreExplorer) |
 | [Nginx UI](https://openfree.tools/nginx-ui) | Web-based control panel for Nginx | 11.9K | AGPL-3.0 | [Website](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
 | [Homer](https://openfree.tools/homer) | A simple static homepage for your server | 11.7K | Apache-2.0 | [Website](https://osp.fyi/homer) · [GitHub](https://github.com/homer-dashboard/homer) |
 | [ApkStart](https://openfree.tools/apkstart) | Run Android apps on Windows like native software | 10.9K | MIT | [Website](https://osp.fyi/apkstart) · [GitHub](https://github.com/RoutineMiku/apkstart) |
@@ -637,6 +639,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [OpenMontage](https://openfree.tools/openmontage) | The open-source, agentic video production system | 61.5K | AGPL-3.0 | [Website](https://www.openmontage.video/) · [GitHub](https://github.com/calesthio/OpenMontage) |
+| [ToolJet](https://openfree.tools/tooljet) | Build custom business applications. Fast. | 41.4K | AGPL-3.0 | [Website](https://tooljet.com/) · [GitHub](https://github.com/ToolJet/ToolJet) |
 | [OhMyGame](https://openfree.tools/ohmygame) | The open-source studio for making games with AI. | 5.2K | Apache-2.0 | [Website](https://osp.fyi/ohmygame) · [GitHub](https://github.com/WhiteTowerAI/ohmygame) |
 | [Omnara](https://openfree.tools/omnara) | Open-source managed agent platform | 3.2K | Apache-2.0 | [Website](https://www.omnara.com/) · [GitHub](https://github.com/omnara-ai/omnara) |
 | [OpenComputer](https://openfree.tools/opencomputer) | The platform for long-running agents. | 0.6K | Apache-2.0 | [Website](https://opencomputer.dev/) · [GitHub](https://github.com/diggerhq/opencomputer) |
@@ -925,6 +928,7 @@ No published projects yet.
 | [vLLM](https://openfree.tools/vllm) | Easy, fast, and cost-efficient LLM serving for everyone. | 94.2K | Apache-2.0 | [Website](https://vllm.ai/) · [GitHub](https://github.com/vllm-project/vllm) |
 | [DwarfStar](https://openfree.tools/dwarfstar) | Local inference engine for DeepSeek, GLM, and Qwen | 24.0K | MIT | [Website](https://github.com/antirez/ds4) · [GitHub](https://github.com/antirez/ds4) |
 | [DeepInfer](https://openfree.tools/deepinfer) | High-performance inference framework for DeepSeek models | 7.9K | Apache-2.0 | [Website](https://github.com/deepseek-ai/DeepInfer) · [GitHub](https://github.com/deepseek-ai/DeepInfer) |
+| [vLLM Ascend Plugin](https://openfree.tools/vllm-ascend) | Community hardware plugin for vLLM on Ascend NPU | 3.3K | Apache-2.0 | [Website](https://github.com/vllm-project/vllm-ascend) · [GitHub](https://github.com/vllm-project/vllm-ascend) |
 | [TrnRT](https://openfree.tools/trnrt) | Open LLM inference engine for AWS Trainium | 1.6K | Apache-2.0 | [Website](https://osp.fyi/trnrt) · [GitHub](https://github.com/RunanywhereAI/trnrt) |
 | [COVEX Neuron](https://openfree.tools/covex-neuron) | Verified throughput optimizations for vLLM on AWS Trainium | 1.3K | Apache-2.0 | [Website](https://github.com/Covex-Code/covex-neuron) · [GitHub](https://github.com/Covex-Code/covex-neuron) |
 
@@ -1147,6 +1151,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [Postal](https://openfree.tools/postal) | Tools for installing and running Postal | 17.0K | MIT | [Website](https://postalserver.io/) · [GitHub](https://github.com/postalserver/postal) |
 | [Kiri](https://openfree.tools/kiri) | A small, fast Docker-compatible container runtime | 14.5K | Apache-2.0 | [Website](https://runkiri.com/) · [GitHub](https://github.com/libracoder/kiri) |
 | [FlashMLA](https://openfree.tools/flashmla) | Optimized attention kernels for DeepSeek inference | 13.1K | MIT | [Website](https://github.com/deepseek-ai/FlashMLA) · [GitHub](https://github.com/deepseek-ai/FlashMLA) |
 | [CUDA Rust](https://openfree.tools/cuda-rust) | NVIDIA's CUDA platform for Rust | 3.9K | Apache-2.0 | [Website](https://nvidia.github.io/cuda-rust/) · [GitHub](https://github.com/NVIDIA/cuda-rust) |
@@ -1165,6 +1170,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [World Monitor](https://openfree.tools/world-monitor) | Real-time global intelligence on one live map | 90.0K | AGPL-3.0 | [Website](https://worldmonitor.app/) · [GitHub](https://github.com/koala73/worldmonitor) |
 | [God's Eye View](https://openfree.tools/god-s-eye-view) | A spy-satellite simulator with real data | 64.6K | Other | [Website](https://godseyeview.ai/) · [GitHub](https://github.com/bilawalsidhu/gods-eye-view) |
+| [DBeaver](https://openfree.tools/dbeaver) | Free, open-source universal database tool and SQL client | 52.7K | Apache-2.0 | [Website](https://dbeaver.io/) · [GitHub](https://github.com/dbeaver/dbeaver) |
 | [Scientific Agent Skills](https://openfree.tools/scientific-agent-skills) | Procedural knowledge library for scientific AI agents | 51.8K | MIT | [Website](https://github.com/K-Dense-AI/scientific-agent-skills) · [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [Rerun](https://openfree.tools/rerun) | The data layer for physical AI. From collection to training. | 11.6K | Apache-2.0 | [Website](https://github.com/rerun-io/rerun) · [GitHub](https://github.com/rerun-io/rerun) |
 | [NiubiGEO](https://openfree.tools/niubigeo) | Open-source GEO research with evidence behind every score | 10.6K | Apache-2.0 | [Website](https://osp.fyi/niubigeo) · [GitHub](https://github.com/Albert-Weasker/niubigeo) |

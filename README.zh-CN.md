@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**598 个项目 · 83 个二级分类 · 每日同步**
+**604 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -247,10 +247,12 @@
 | [AeroSpace](https://openfree.tools/zh/aerospace) | 面向 macOS 的 i3 风格平铺窗口管理器 | 24.1K | MIT | [官网](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
 | [Cosmopolitan](https://openfree.tools/zh/cosmopolitan) | 一次构建，跨平台运行的 C 库 | 21.6K | ISC | [官网](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
 | [TinyGo](https://openfree.tools/zh/tinygo) | 面向微控制器、WebAssembly 和命令行工具的 Go 编译器 | 18.2K | Other | [官网](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
+| [Snipe-IT](https://openfree.tools/zh/snipe-it) | 开源 IT 资产与许可证管理系统 | 15.4K | AGPL-3.0 | [官网](https://snipeitapp.com/) · [GitHub](https://github.com/grokability/snipe-it) |
 | [Portmaster](https://openfree.tools/zh/portmaster) | 免费开源应用防火墙，帮助抵抗网络监控 | 14.3K | GPL-3.0 | [官网](https://safing.io/) · [GitHub](https://github.com/safing/portmaster) |
 | [Aegis Authenticator](https://openfree.tools/zh/aegis-authenticator) | 面向 Android 的加密开源两步验证器 | 13.7K | GPL-3.0 | [官网](https://osp.fyi/aegis) · [GitHub](https://github.com/beemdevelopment/Aegis) |
 | [CleanYourTV](https://openfree.tools/zh/cleanyourtv) | 让电视告别广告。 | 12.8K | Other | [官网](https://cleanyour.tv/) · [GitHub](https://github.com/Gathin23/cleanyourtv) |
 | [DiscordChatExporter](https://openfree.tools/zh/discordchatexporter) | 将 Discord 频道历史导出为文件 | 12.5K | MIT | [官网](https://osp.fyi/discordchatexporter) · [GitHub](https://github.com/Tyrrrz/DiscordChatExporter) |
+| [Driver Store Explorer](https://openfree.tools/zh/driver-store-explorer) | 查看、管理和清理 Windows 驱动程序存储 | 12.4K | GPL-2.0 | [官网](https://github.com/lostindark/DriverStoreExplorer) · [GitHub](https://github.com/lostindark/DriverStoreExplorer) |
 | [Nginx UI](https://openfree.tools/zh/nginx-ui) | 用于管理 Nginx 的 Web 控制面板 | 11.9K | AGPL-3.0 | [官网](https://osp.fyi/nginx-ui) · [GitHub](https://github.com/0xJacky/nginx-ui) |
 | [Homer](https://openfree.tools/zh/homer) | 面向服务器的简洁静态首页 | 11.7K | Apache-2.0 | [官网](https://osp.fyi/homer) · [GitHub](https://github.com/homer-dashboard/homer) |
 | [ApkStart](https://openfree.tools/zh/apkstart) | 在 Windows 上把 Android 应用当作原生软件运行 | 10.9K | MIT | [官网](https://osp.fyi/apkstart) · [GitHub](https://github.com/RoutineMiku/apkstart) |
@@ -636,6 +638,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [OpenMontage](https://openfree.tools/zh/openmontage) | 开源、智能体驱动的视频制作系统 | 61.5K | AGPL-3.0 | [官网](https://www.openmontage.video/) · [GitHub](https://github.com/calesthio/OpenMontage) |
+| [ToolJet](https://openfree.tools/zh/tooljet) | 快速构建定制业务应用 | 41.4K | AGPL-3.0 | [官网](https://tooljet.com/) · [GitHub](https://github.com/ToolJet/ToolJet) |
 | [OhMyGame](https://openfree.tools/zh/ohmygame) | 用 AI 制作游戏的开源工作室 | 5.2K | Apache-2.0 | [官网](https://osp.fyi/ohmygame) · [GitHub](https://github.com/WhiteTowerAI/ohmygame) |
 | [Omnara](https://openfree.tools/zh/omnara) | 开源托管式智能体平台 | 3.2K | Apache-2.0 | [官网](https://www.omnara.com/) · [GitHub](https://github.com/omnara-ai/omnara) |
 | [OpenComputer](https://openfree.tools/zh/opencomputer) | 面向长期运行智能体的平台。 | 0.6K | Apache-2.0 | [官网](https://opencomputer.dev/) · [GitHub](https://github.com/diggerhq/opencomputer) |
@@ -924,6 +927,7 @@
 | [vLLM](https://openfree.tools/zh/vllm) | 面向所有人，简单、快速且经济高效的 LLM 服务。 | 94.2K | Apache-2.0 | [官网](https://vllm.ai/) · [GitHub](https://github.com/vllm-project/vllm) |
 | [DwarfStar](https://openfree.tools/zh/dwarfstar) | 面向消费级硬件的精选大模型本地推理引擎 | 24.0K | MIT | [官网](https://github.com/antirez/ds4) · [GitHub](https://github.com/antirez/ds4) |
 | [DeepInfer](https://openfree.tools/zh/deepinfer) | 面向 DeepSeek 模型的高性能大规模推理框架 | 7.9K | Apache-2.0 | [官网](https://github.com/deepseek-ai/DeepInfer) · [GitHub](https://github.com/deepseek-ai/DeepInfer) |
+| [vLLM Ascend Plugin](https://openfree.tools/zh/vllm-ascend) | 适用于华为昇腾 NPU 的 vLLM 社区硬件插件 | 3.3K | Apache-2.0 | [官网](https://github.com/vllm-project/vllm-ascend) · [GitHub](https://github.com/vllm-project/vllm-ascend) |
 | [TrnRT](https://openfree.tools/zh/trnrt) | AWS Trainium 上的开放 LLM 推理引擎 | 1.6K | Apache-2.0 | [官网](https://osp.fyi/trnrt) · [GitHub](https://github.com/RunanywhereAI/trnrt) |
 | [COVEX Neuron](https://openfree.tools/zh/covex-neuron) | 面向 AWS Trainium 的 vLLM 吞吐量优化分支 | 1.3K | Apache-2.0 | [官网](https://github.com/Covex-Code/covex-neuron) · [GitHub](https://github.com/Covex-Code/covex-neuron) |
 
@@ -1146,6 +1150,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [Postal](https://openfree.tools/zh/postal) | 用于安装和运行 Postal 的工具集 | 17.0K | MIT | [官网](https://postalserver.io/) · [GitHub](https://github.com/postalserver/postal) |
 | [Kiri](https://openfree.tools/zh/kiri) | 轻量快速的 Docker 兼容容器运行时 | 14.5K | Apache-2.0 | [官网](https://runkiri.com/) · [GitHub](https://github.com/libracoder/kiri) |
 | [FlashMLA](https://openfree.tools/zh/flashmla) | 面向 DeepSeek 推理的优化注意力算子 | 13.1K | MIT | [官网](https://github.com/deepseek-ai/FlashMLA) · [GitHub](https://github.com/deepseek-ai/FlashMLA) |
 | [CUDA Rust](https://openfree.tools/zh/cuda-rust) | NVIDIA 面向 Rust 的 CUDA 平台 | 3.9K | Apache-2.0 | [官网](https://nvidia.github.io/cuda-rust/) · [GitHub](https://github.com/NVIDIA/cuda-rust) |
@@ -1164,6 +1169,7 @@
 | --- | --- | ---: | --- | --- |
 | [World Monitor](https://openfree.tools/zh/world-monitor) | 实时全球情报，一图尽览 | 90.0K | AGPL-3.0 | [官网](https://worldmonitor.app/) · [GitHub](https://github.com/koala73/worldmonitor) |
 | [God's Eye View](https://openfree.tools/zh/god-s-eye-view) | 真实数据的间谍卫星模拟器 | 64.6K | Other | [官网](https://godseyeview.ai/) · [GitHub](https://github.com/bilawalsidhu/gods-eye-view) |
+| [DBeaver](https://openfree.tools/zh/dbeaver) | 免费开源的通用数据库工具与 SQL 客户端 | 52.7K | Apache-2.0 | [官网](https://dbeaver.io/) · [GitHub](https://github.com/dbeaver/dbeaver) |
 | [Scientific Agent Skills](https://openfree.tools/zh/scientific-agent-skills) | 面向科研 AI 智能体的科学流程知识库 | 51.8K | MIT | [官网](https://github.com/K-Dense-AI/scientific-agent-skills) · [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | [Rerun](https://openfree.tools/zh/rerun) | 面向物理 AI 的数据层，覆盖从采集到训练 | 11.6K | Apache-2.0 | [官网](https://github.com/rerun-io/rerun) · [GitHub](https://github.com/rerun-io/rerun) |
 | [NiubiGEO](https://openfree.tools/zh/niubigeo) | 开源 GEO 研究，让每个分数都有证据 | 10.6K | Apache-2.0 | [官网](https://osp.fyi/niubigeo) · [GitHub](https://github.com/Albert-Weasker/niubigeo) |
