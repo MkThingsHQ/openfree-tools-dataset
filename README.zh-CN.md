@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**593 个项目 · 83 个二级分类 · 每日同步**
+**598 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -159,6 +159,7 @@
 | [OpenClaw](https://openfree.tools/zh/openclaw) | 真正能做事的AI | 390.5K | Other | [官网](https://openclaw.ai/) · [GitHub](https://github.com/openclaw/openclaw) |
 | [Mole](https://openfree.tools/zh/mole) | Mac 清理、软件管理与实时状态 | 72.0K | GPL-3.0 | [官网](https://mole.fit/) · [GitHub](https://github.com/tw93/Mole) |
 | [SurfSense](https://openfree.tools/zh/surfsense) | 离线、开源的 NotebookLM 替代品 | 16.3K | Other | [官网](https://www.surfsense.com/) · [GitHub](https://github.com/MODSetter/SurfSense) |
+| [Easydict](https://openfree.tools/zh/easydict) | 简洁优雅的 macOS 词典与翻译应用 | 15.6K | GPL-3.0 | [官网](https://github.com/tisfeng/Easydict) · [GitHub](https://github.com/tisfeng/Easydict) |
 | [Inbox Zero](https://openfree.tools/zh/inbox-zero) | 开源 AI 邮件助手，快速实现收件箱清零 | 12.6K | Other | [官网](https://getinboxzero.com/) · [GitHub](https://github.com/elie222/inbox-zero) |
 | [OpenWhispr](https://openfree.tools/zh/openwhispr) | 隐私优先的语音转文字与会议笔记 | 9.6K | MIT | [官网](https://openwhispr.com/) · [GitHub](https://github.com/OpenWhispr/openwhispr) |
 | [Open Duet](https://openfree.tools/zh/open-duet) | 可自托管的 AI 同事，带记忆与审批 | 6.0K | Apache-2.0 | [官网](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
@@ -242,6 +243,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [lazygit](https://openfree.tools/zh/lazygit) | 简洁的 Git 命令终端界面 | 84.5K | MIT | [官网](https://github.com/jesseduffield/lazygit) · [GitHub](https://github.com/jesseduffield/lazygit) |
 | [AeroSpace](https://openfree.tools/zh/aerospace) | 面向 macOS 的 i3 风格平铺窗口管理器 | 24.1K | MIT | [官网](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
 | [Cosmopolitan](https://openfree.tools/zh/cosmopolitan) | 一次构建，跨平台运行的 C 库 | 21.6K | ISC | [官网](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
 | [TinyGo](https://openfree.tools/zh/tinygo) | 面向微控制器、WebAssembly 和命令行工具的 Go 编译器 | 18.2K | Other | [官网](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
@@ -257,6 +259,7 @@
 | [FileBrowser Quantum](https://openfree.tools/zh/filebrowser-quantum) | 最佳免费自托管网页文件管理器 | 9.4K | Apache-2.0 | [官网](https://osp.fyi/filebrowser) · [GitHub](https://github.com/gtsteffaniak/filebrowser) |
 | [Floccus](https://openfree.tools/zh/floccus) | 在浏览器和设备间私密同步书签 | 8.7K | MPL-2.0 | [官网](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
 | [TelemetryCleaner](https://openfree.tools/zh/telemetrycleaner) | 免 Root 清理国产安卓预装运营商遥测组件 | 8.6K | MIT | [官网](https://github.com/Eynnzerr/TelemetryCleaner) · [GitHub](https://github.com/Eynnzerr/TelemetryCleaner) |
+| [KeePassDX](https://openfree.tools/zh/keepassdx) | 安卓开源密码与通行密钥管理器 | 7.9K | GPL-3.0 | [官网](https://www.keepassdx.com/) · [GitHub](https://github.com/Kunzisoft/KeePassDX) |
 | [Mountpoint for Amazon S3](https://openfree.tools/zh/mountpoint-for-amazon-s3) | 将 Amazon S3 存储桶挂载为本地文件系统 | 5.8K | Apache-2.0 | [官网](https://osp.fyi/mountpoint-s3) · [GitHub](https://github.com/awslabs/mountpoint-s3) |
 | [Nginx Ultimate Bad Bot Blocker](https://openfree.tools/zh/nginx-ultimate-bad-bot-blocker) | 在 Nginx 层提前拦截恶意爬虫与垃圾流量 | 4.9K | Other | [官网](https://osp.fyi/nginx-ultimate-bad-bot-blocker) · [GitHub](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) |
 | [Mochy Music](https://openfree.tools/zh/mochy-music) | 不收集数据的开源 Android 音乐播放器 | 4.7K | GPL-3.0 | [官网](https://osp.fyi/mochy-music) · [GitHub](https://github.com/realidkroo/Mochy-Music) |
@@ -581,6 +584,7 @@
 | [Browser Harness](https://openfree.tools/zh/browser-harness) | 基于 CDP 的自愈式浏览器代理工具 | 18.1K | MIT | [官网](https://browser-harness.com/) · [GitHub](https://github.com/browser-use/browser-harness) |
 | [QM](https://openfree.tools/zh/qm) | 面向团队的开源多人 Agent 运行框架 | 16.3K | MIT | [官网](https://labs.ycombinator.com/qm) · [GitHub](https://github.com/yc-software/qm) |
 | [InkOS](https://openfree.tools/zh/inkos) | 面向小说、剧本与互动影游的故事创作智能体 | 10.9K | AGPL-3.0 | [官网](https://github.com/Narcooo/inkos) · [GitHub](https://github.com/Narcooo/inkos) |
+| [AI Town](https://openfree.tools/zh/ai-town) | 可部署的 AI 角色虚拟小镇启动套件 | 10.9K | MIT | [官网](https://convex.dev/ai-town) · [GitHub](https://github.com/a16z-infra/ai-town) |
 | [Omnigent](https://openfree.tools/zh/omnigent) | 面向所有 AI 代理的开源元框架 | 10.2K | Apache-2.0 | [官网](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
 | [Decepticon](https://openfree.tools/zh/decepticon) | 面向安全研究的自主红队智能体 | 7.3K | Apache-2.0 | [官网](https://github.com/BitterSecurity/Decepticon) · [GitHub](https://github.com/BitterSecurity/Decepticon) |
 | [Oh My Hermes](https://openfree.tools/zh/oh-my-hermes) | 内置 AI 协作伙伴的超强工作智能体 | 6.6K | MIT | [官网](https://omher.app/) · [GitHub](https://github.com/rlaope/oh-my-hermes) |
@@ -1204,6 +1208,7 @@
 | [NOFX](https://openfree.tools/zh/nofx) | AI 提议交易，你批准或启用 Autopilot | 13.2K | AGPL-3.0 | [官网](https://osp.fyi/nofx) · [GitHub](https://github.com/NoFxAiOS/nofx) |
 | [Wealthfolio](https://openfree.tools/zh/wealthfolio) | 隐私优先的开源个人财务追踪工具 | 9.7K | AGPL-3.0 | [官网](https://wealthfolio.app/) · [GitHub](https://github.com/wealthfolio/wealthfolio) |
 | [Wallos](https://openfree.tools/zh/wallos) | 开源个人订阅追踪工具 | 9.0K | GPL-3.0 | [官网](https://wallosapp.com/) · [GitHub](https://github.com/ellite/Wallos) |
+| [BTCPay Server](https://openfree.tools/zh/btcpay-server) | 自托管、零手续费的比特币支付处理器 | 8.0K | MIT | [官网](https://btcpayserver.org/) · [GitHub](https://github.com/btcpayserver/btcpayserver) |
 
 <a id="category-legal-compliance"></a>
 

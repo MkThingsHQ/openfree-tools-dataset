@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**593 projects · 83 subcategories · Synced daily**
+**598 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -160,6 +160,7 @@ No sponsors yet.
 | [OpenClaw](https://openfree.tools/openclaw) | The AI that really does things. | 390.5K | Other | [Website](https://openclaw.ai/) · [GitHub](https://github.com/openclaw/openclaw) |
 | [Mole](https://openfree.tools/mole) | Cleanup, software, and status for your Mac. | 72.0K | GPL-3.0 | [Website](https://mole.fit/) · [GitHub](https://github.com/tw93/Mole) |
 | [SurfSense](https://openfree.tools/surfsense) | The air-gapped, open-source NotebookLM alternative. | 16.3K | Other | [Website](https://www.surfsense.com/) · [GitHub](https://github.com/MODSetter/SurfSense) |
+| [Easydict](https://openfree.tools/easydict) | Concise, elegant macOS dictionary and translation app | 15.6K | GPL-3.0 | [Website](https://github.com/tisfeng/Easydict) · [GitHub](https://github.com/tisfeng/Easydict) |
 | [Inbox Zero](https://openfree.tools/inbox-zero) | Open-source AI email assistant to reach inbox zero fast | 12.6K | Other | [Website](https://getinboxzero.com/) · [GitHub](https://github.com/elie222/inbox-zero) |
 | [OpenWhispr](https://openfree.tools/openwhispr) | Privacy-first voice-to-text dictation and meeting notes | 9.6K | MIT | [Website](https://openwhispr.com/) · [GitHub](https://github.com/OpenWhispr/openwhispr) |
 | [Open Duet](https://openfree.tools/open-duet) | Self-hosted AI coworkers with memory and approvals | 6.0K | Apache-2.0 | [Website](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
@@ -243,6 +244,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [lazygit](https://openfree.tools/lazygit) | Simple terminal UI for git commands | 84.5K | MIT | [Website](https://github.com/jesseduffield/lazygit) · [GitHub](https://github.com/jesseduffield/lazygit) |
 | [AeroSpace](https://openfree.tools/aerospace) | i3-like tiling window manager for macOS | 24.1K | MIT | [Website](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
 | [Cosmopolitan](https://openfree.tools/cosmopolitan) | Build-once run-anywhere C library | 21.6K | ISC | [Website](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
 | [TinyGo](https://openfree.tools/tinygo) | Go compiler for microcontrollers, WebAssembly, and CLI tools | 18.2K | Other | [Website](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
@@ -258,6 +260,7 @@ No published projects yet.
 | [FileBrowser Quantum](https://openfree.tools/filebrowser-quantum) | The best free self-hosted web-based file manager. | 9.4K | Apache-2.0 | [Website](https://osp.fyi/filebrowser) · [GitHub](https://github.com/gtsteffaniak/filebrowser) |
 | [Floccus](https://openfree.tools/floccus) | Sync your bookmarks privately across browsers and devices | 8.7K | MPL-2.0 | [Website](https://osp.fyi/floccus) · [GitHub](https://github.com/floccusaddon/floccus) |
 | [TelemetryCleaner](https://openfree.tools/telemetrycleaner) | No-root cleanup of carrier telemetry on Chinese Android | 8.6K | MIT | [Website](https://github.com/Eynnzerr/TelemetryCleaner) · [GitHub](https://github.com/Eynnzerr/TelemetryCleaner) |
+| [KeePassDX](https://openfree.tools/keepassdx) | Open source password and passkey manager for Android | 7.9K | GPL-3.0 | [Website](https://www.keepassdx.com/) · [GitHub](https://github.com/Kunzisoft/KeePassDX) |
 | [Mountpoint for Amazon S3](https://openfree.tools/mountpoint-for-amazon-s3) | Mount an Amazon S3 bucket as a local file system | 5.8K | Apache-2.0 | [Website](https://osp.fyi/mountpoint-s3) · [GitHub](https://github.com/awslabs/mountpoint-s3) |
 | [Nginx Ultimate Bad Bot Blocker](https://openfree.tools/nginx-ultimate-bad-bot-blocker) | Block bad bots and spam referrers at the Nginx level | 4.9K | Other | [Website](https://osp.fyi/nginx-ultimate-bad-bot-blocker) · [GitHub](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) |
 | [Mochy Music](https://openfree.tools/mochy-music) | Open-source Android music player that doesn't phone home | 4.7K | GPL-3.0 | [Website](https://osp.fyi/mochy-music) · [GitHub](https://github.com/realidkroo/Mochy-Music) |
@@ -582,6 +585,7 @@ No published projects yet.
 | [Browser Harness](https://openfree.tools/browser-harness) | Self-healing browser agents built directly on CDP | 18.1K | MIT | [Website](https://browser-harness.com/) · [GitHub](https://github.com/browser-use/browser-harness) |
 | [QM](https://openfree.tools/qm) | Open-source multiplayer agent harness for teams | 16.3K | MIT | [Website](https://labs.ycombinator.com/qm) · [GitHub](https://github.com/yc-software/qm) |
 | [InkOS](https://openfree.tools/inkos) | AI agent for novels, scripts, and interactive games | 10.9K | AGPL-3.0 | [Website](https://github.com/Narcooo/inkos) · [GitHub](https://github.com/Narcooo/inkos) |
+| [AI Town](https://openfree.tools/ai-town) | Deployable starter kit for AI character towns | 10.9K | MIT | [Website](https://convex.dev/ai-town) · [GitHub](https://github.com/a16z-infra/ai-town) |
 | [Omnigent](https://openfree.tools/omnigent) | The open-source meta-harness for all your AI agents. | 10.2K | Apache-2.0 | [Website](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
 | [Decepticon](https://openfree.tools/decepticon) | Autonomous red team agent for security research | 7.3K | Apache-2.0 | [Website](https://github.com/BitterSecurity/Decepticon) · [GitHub](https://github.com/BitterSecurity/Decepticon) |
 | [Oh My Hermes](https://openfree.tools/oh-my-hermes) | The ultrawork agent with AI coworkers wired into you. | 6.6K | MIT | [Website](https://omher.app/) · [GitHub](https://github.com/rlaope/oh-my-hermes) |
@@ -1205,6 +1209,7 @@ No published projects yet.
 | [NOFX](https://openfree.tools/nofx) | AI proposes trades; you approve or run Autopilot | 13.2K | AGPL-3.0 | [Website](https://osp.fyi/nofx) · [GitHub](https://github.com/NoFxAiOS/nofx) |
 | [Wealthfolio](https://openfree.tools/wealthfolio) | Private, open-source personal finance tracking. | 9.7K | AGPL-3.0 | [Website](https://wealthfolio.app/) · [GitHub](https://github.com/wealthfolio/wealthfolio) |
 | [Wallos](https://openfree.tools/wallos) | Open-source personal subscription tracker | 9.0K | GPL-3.0 | [Website](https://wallosapp.com/) · [GitHub](https://github.com/ellite/Wallos) |
+| [BTCPay Server](https://openfree.tools/btcpay-server) | Self-hosted, fee-free Bitcoin payment processor | 8.0K | MIT | [Website](https://btcpayserver.org/) · [GitHub](https://github.com/btcpayserver/btcpayserver) |
 
 <a id="category-legal-compliance"></a>
 
