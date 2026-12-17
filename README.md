@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**604 projects · 83 subcategories · Synced daily**
+**614 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -247,6 +247,7 @@ No published projects yet.
 | [lazygit](https://openfree.tools/lazygit) | Simple terminal UI for git commands | 84.5K | MIT | [Website](https://github.com/jesseduffield/lazygit) · [GitHub](https://github.com/jesseduffield/lazygit) |
 | [AeroSpace](https://openfree.tools/aerospace) | i3-like tiling window manager for macOS | 24.1K | MIT | [Website](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
 | [Cosmopolitan](https://openfree.tools/cosmopolitan) | Build-once run-anywhere C library | 21.6K | ISC | [Website](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
+| [Magika](https://openfree.tools/magika) | AI-powered file type detection in milliseconds | 18.9K | Apache-2.0 | [Website](https://securityresearch.google/magika/) · [GitHub](https://github.com/google/magika) |
 | [TinyGo](https://openfree.tools/tinygo) | Go compiler for microcontrollers, WebAssembly, and CLI tools | 18.2K | Other | [Website](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
 | [Snipe-IT](https://openfree.tools/snipe-it) | Open source IT asset and license management | 15.4K | AGPL-3.0 | [Website](https://snipeitapp.com/) · [GitHub](https://github.com/grokability/snipe-it) |
 | [Portmaster](https://openfree.tools/portmaster) | Free and open-source application firewall | 14.3K | GPL-3.0 | [Website](https://safing.io/) · [GitHub](https://github.com/safing/portmaster) |
@@ -487,6 +488,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [Impeccable](https://openfree.tools/impeccable) | Turn AI slop into interfaces you're proud to ship | 96.5K | Apache-2.0 | [Website](https://impeccable.style/) · [GitHub](https://github.com/pbakaus/impeccable) |
 | [Hallmark](https://openfree.tools/hallmark) | Anti-AI-slop design skill for AI coding agents. | 30.6K | MIT | [Website](https://www.usehallmark.com/) · [GitHub](https://github.com/Nutlope/hallmark) |
+| [Puck](https://openfree.tools/puck) | The visual editor for React | 13.9K | MIT | [Website](https://puckeditor.com/) · [GitHub](https://github.com/puckeditor/puck) |
 | [OpenUI](https://openfree.tools/openui) | Open Standard for Generative UI | 11.4K | MIT | [Website](https://github.com/thesysdev/openui) · [GitHub](https://github.com/thesysdev/openui) |
 | [M3E Canvas](https://openfree.tools/m3e-canvas) | Sketch Material 3 Expressive screens for AI coding. | 8.3K | MIT | [Website](https://lnkiai.github.io/m3e-canvas/) · [GitHub](https://github.com/lnkiai/m3e-canvas) |
 | [Open CoDesign](https://openfree.tools/open-codesign) | Design with intent. | 8.1K | MIT | [Website](https://opencoworkai.github.io/open-codesign/) · [GitHub](https://github.com/OpenCoworkAI/open-codesign) |
@@ -586,6 +588,7 @@ No published projects yet.
 | [RocketRide](https://openfree.tools/rocketride) | Open-source AI pipeline engine for LLM workflows | 18.8K | MIT | [Website](https://github.com/rocketride-org/rocketride-server) · [GitHub](https://github.com/rocketride-org/rocketride-server) |
 | [Browser Harness](https://openfree.tools/browser-harness) | Self-healing browser agents built directly on CDP | 18.1K | MIT | [Website](https://browser-harness.com/) · [GitHub](https://github.com/browser-use/browser-harness) |
 | [QM](https://openfree.tools/qm) | Open-source multiplayer agent harness for teams | 16.3K | MIT | [Website](https://labs.ycombinator.com/qm) · [GitHub](https://github.com/yc-software/qm) |
+| [Agent S](https://openfree.tools/agent-s) | Open-source computer-use agents for desktop and web apps | 13.2K | Apache-2.0 | [Website](https://www.simular.ai/) · [GitHub](https://github.com/simular-ai/Agent-S) |
 | [InkOS](https://openfree.tools/inkos) | AI agent for novels, scripts, and interactive games | 10.9K | AGPL-3.0 | [Website](https://github.com/Narcooo/inkos) · [GitHub](https://github.com/Narcooo/inkos) |
 | [AI Town](https://openfree.tools/ai-town) | Deployable starter kit for AI character towns | 10.9K | MIT | [Website](https://convex.dev/ai-town) · [GitHub](https://github.com/a16z-infra/ai-town) |
 | [Omnigent](https://openfree.tools/omnigent) | The open-source meta-harness for all your AI agents. | 10.2K | Apache-2.0 | [Website](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
@@ -624,6 +627,7 @@ No published projects yet.
 | [OpenMAIC](https://openfree.tools/openmaic) | One-click immersive multi-agent learning | 42.0K | MIT | [Website](https://github.com/THU-MAIC/OpenMAIC) · [GitHub](https://github.com/THU-MAIC/OpenMAIC) |
 | [cmux](https://openfree.tools/cmux) | Ghostty-based macOS terminal for coding agents | 28.2K | Other | [Website](https://github.com/manaflow-ai/cmux) · [GitHub](https://github.com/manaflow-ai/cmux) |
 | [Nasiko](https://openfree.tools/nasiko) | The OpenRuntime for AI agents | 11.9K | Other | [Website](https://www.nasiko.com/) · [GitHub](https://github.com/Nasiko-Labs/nasiko) |
+| [LobsterAI](https://openfree.tools/lobsterai) | Out-of-the-box desktop office Agent | 6.8K | MIT | [Website](https://lobsterai.youdao.com/) · [GitHub](https://github.com/netease-youdao/LobsterAI) |
 | [Orkas](https://openfree.tools/orkas) | Open-source local-first AI team for your desktop | 5.9K | MIT | [Website](https://github.com/Orkas-AI/Orkas) · [GitHub](https://github.com/Orkas-AI/Orkas) |
 | [LayerFS](https://openfree.tools/layerfs) | Ephemeral workspaces, durable shared history | 1.9K | MIT | [Website](https://layerfs.ai/) · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) |
 | [SoduWork](https://openfree.tools/soduwork) | The AI-native engine for teams and their agents | 0.8K | MIT | [Website](https://www.soduwork.ai/) · [GitHub](https://github.com/mdiri-ai/SoduWork) |
@@ -673,6 +677,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [Home Assistant](https://openfree.tools/home-assistant) | Open source home automation, local control and privacy first | 92.9K | Apache-2.0 | [Website](https://www.home-assistant.io/) · [GitHub](https://github.com/home-assistant/core) |
 | [VideoLingo](https://openfree.tools/videolingo) | AI subtitle cutting, translation, alignment, and dubbing | 18.7K | Apache-2.0 | [Website](https://docs.videolingo.io/) · [GitHub](https://github.com/Huanshere/VideoLingo) |
 | [Apprise](https://openfree.tools/apprise) | One notification library for almost every service | 17.8K | BSD-2-Clause | [Website](https://osp.fyi/apprise) · [GitHub](https://github.com/caronc/apprise) |
 | [Worktrunk](https://openfree.tools/worktrunk) | Git worktrees as easy as branches for parallel AI agents | 9.3K | Other | [Website](https://worktrunk.dev/) · [GitHub](https://github.com/max-sixty/worktrunk) |
@@ -723,6 +728,7 @@ No published projects yet.
 | [OpenWork](https://openfree.tools/openwork) | Your AI workspace. Without vendor lock-in. | 23.7K | Other | [Website](https://openworklabs.com/) · [GitHub](https://github.com/different-ai/openwork) |
 | [OpenSEO](https://openfree.tools/openseo) | Open source alternative to Semrush and Ahrefs | 23.2K | MIT | [Website](https://openseo.so/) · [GitHub](https://github.com/every-app/open-seo) |
 | [GitDiagram](https://openfree.tools/gitdiagram) | Turn GitHub repos into diagrams and one-minute videos | 19.8K | MIT | [Website](https://gitdiagram.com/) · [GitHub](https://github.com/ahmedkhaleel2004/gitdiagram) |
+| [Freefall](https://openfree.tools/freefall) | Talk, it clicks. | 18.5K | MIT | [Website](https://github.com/walidboulanouar/freefall) · [GitHub](https://github.com/walidboulanouar/freefall) |
 | [OpenWorker](https://openfree.tools/openworker) | AI that gets your everyday tasks done. | 18.3K | MIT | [Website](http://openworker.com/) · [GitHub](https://github.com/andrewyng/openworker) |
 | [Sculta](https://openfree.tools/sculta) | Pure-Rust 3D modeling engine for AI agents | 17.9K | GPL-3.0 | [Website](https://github.com/wrong-nebula/sculta) · [GitHub](https://github.com/wrong-nebula/sculta) |
 | [MCP Toolbox for Databases](https://openfree.tools/mcp-toolbox-for-databases) | Open source MCP server for enterprise databases | 17.2K | Apache-2.0 | [Website](https://mcp-toolbox.dev/documentation/introduction/) · [GitHub](https://github.com/googleapis/mcp-toolbox) |
@@ -993,6 +999,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [Motion](https://openfree.tools/motion) | The animation library for React, Vue and JavaScript | 36.8K | MIT | [Website](https://motion.dev/) · [GitHub](https://github.com/motiondivision/motion) |
 | [Univer](https://openfree.tools/univer) | Open-source Office SDK for apps and AI agents | 25.0K | Apache-2.0 | [Website](https://github.com/dream-num/univer) · [GitHub](https://github.com/dream-num/univer) |
 | [AG-UI](https://openfree.tools/ag-ui) | Open event-based protocol for agent-user interaction | 17.2K | MIT | [Website](https://github.com/ag-ui-protocol/ag-ui) · [GitHub](https://github.com/ag-ui-protocol/ag-ui) |
 | [Astryx](https://openfree.tools/astryx) | Fully customizable, agent-ready React design system | 13.8K | MIT | [Website](http://astryx.atmeta.com/) · [GitHub](https://github.com/meta/astryx) |
@@ -1136,6 +1143,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [py-spy](https://openfree.tools/py-spy) | Low-overhead sampling profiler for Python programs | 15.7K | MIT | [Website](https://github.com/benfred/py-spy) · [GitHub](https://github.com/benfred/py-spy) |
 | [Checkmate](https://openfree.tools/checkmate) | Open-source self-hosted uptime monitoring | 11.1K | AGPL-3.0 | [Website](https://osp.fyi/checkmate) · [GitHub](https://github.com/bluewave-labs/Checkmate) |
 | [Homelable](https://openfree.tools/homelable) | Self-hosted homelab visualizer with live monitoring | 5.2K | MIT | [Website](https://osp.fyi/homelable) · [GitHub](https://github.com/Pouzor/homelable) |
 
@@ -1283,7 +1291,9 @@ No published projects yet.
 
 ### Robotics &amp; Embodied Intelligence
 
-No published projects yet.
+| Project | Description | Stars | License | Links |
+| --- | --- | ---: | --- | --- |
+| [openpilot](https://openfree.tools/openpilot) | Hands free driving for the car you already have | 63.7K | MIT | [Website](https://comma.ai/openpilot) · [GitHub](https://github.com/commaai/openpilot) |
 
 <a id="category-edge-on-device-inference"></a>
 
@@ -1312,6 +1322,7 @@ No published projects yet.
 | [Strix](https://openfree.tools/strix) | Autonomous AI pentesting for code, APIs, and cloud | 70.3K | Apache-2.0 | [Website](https://strix.ai/) · [GitHub](https://github.com/usestrix/strix) |
 | [Shannon](https://openfree.tools/shannon) | Continuous agentic pentesting with proven exploits | 51.3K | AGPL-3.0 | [Website](https://keygraph.io/) · [GitHub](https://github.com/KeygraphHQ/shannon) |
 | [iFixAi](https://openfree.tools/ifixai) | Independent auditing for AI agents | 46.9K | Apache-2.0 | [Website](https://osp.fyi/ifixai) · [GitHub](https://github.com/ifixai-ai/iFixAi) |
+| [Gitleaks](https://openfree.tools/gitleaks) | Open-source secret scanner for git, files, and directories | 31.9K | MIT | [Website](https://gitleaks.io/) · [GitHub](https://github.com/gitleaks/gitleaks) |
 | [promptfoo](https://openfree.tools/promptfoo) | Automated testing and red teaming for LLM apps | 26.1K | MIT | [Website](https://github.com/promptfoo/promptfoo) · [GitHub](https://github.com/promptfoo/promptfoo) |
 | [SkillSpector](https://openfree.tools/skillspector) | Scan AI agent skills for security risks before installation | 21.8K | Apache-2.0 | [Website](https://github.com/NVIDIA/SkillSpector) · [GitHub](https://github.com/NVIDIA/SkillSpector) |
 | [HackBrowserData](https://openfree.tools/hackbrowserdata) | Decrypt and export browser data for security research | 14.8K | MIT | [Website](https://osp.fyi/hackbrowserdata) · [GitHub](https://github.com/moonD4rk/HackBrowserData) |

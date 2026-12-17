@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**604 个项目 · 83 个二级分类 · 每日同步**
+**614 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -246,6 +246,7 @@
 | [lazygit](https://openfree.tools/zh/lazygit) | 简洁的 Git 命令终端界面 | 84.5K | MIT | [官网](https://github.com/jesseduffield/lazygit) · [GitHub](https://github.com/jesseduffield/lazygit) |
 | [AeroSpace](https://openfree.tools/zh/aerospace) | 面向 macOS 的 i3 风格平铺窗口管理器 | 24.1K | MIT | [官网](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
 | [Cosmopolitan](https://openfree.tools/zh/cosmopolitan) | 一次构建，跨平台运行的 C 库 | 21.6K | ISC | [官网](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
+| [Magika](https://openfree.tools/zh/magika) | 毫秒级 AI 文件类型检测 | 18.9K | Apache-2.0 | [官网](https://securityresearch.google/magika/) · [GitHub](https://github.com/google/magika) |
 | [TinyGo](https://openfree.tools/zh/tinygo) | 面向微控制器、WebAssembly 和命令行工具的 Go 编译器 | 18.2K | Other | [官网](https://osp.fyi/tinygo) · [GitHub](https://github.com/tinygo-org/tinygo) |
 | [Snipe-IT](https://openfree.tools/zh/snipe-it) | 开源 IT 资产与许可证管理系统 | 15.4K | AGPL-3.0 | [官网](https://snipeitapp.com/) · [GitHub](https://github.com/grokability/snipe-it) |
 | [Portmaster](https://openfree.tools/zh/portmaster) | 免费开源应用防火墙，帮助抵抗网络监控 | 14.3K | GPL-3.0 | [官网](https://safing.io/) · [GitHub](https://github.com/safing/portmaster) |
@@ -486,6 +487,7 @@
 | --- | --- | ---: | --- | --- |
 | [Impeccable](https://openfree.tools/zh/impeccable) | 为编码代理补上设计词汇，告别 AI 味 | 96.5K | Apache-2.0 | [官网](https://impeccable.style/) · [GitHub](https://github.com/pbakaus/impeccable) |
 | [Hallmark](https://openfree.tools/zh/hallmark) | 面向 Claude Code、Cursor 和 Codex 的反套路设计技能。 | 30.6K | MIT | [官网](https://www.usehallmark.com/) · [GitHub](https://github.com/Nutlope/hallmark) |
+| [Puck](https://openfree.tools/zh/puck) | 面向 React 的可视化编辑器 | 13.9K | MIT | [官网](https://puckeditor.com/) · [GitHub](https://github.com/puckeditor/puck) |
 | [OpenUI](https://openfree.tools/zh/openui) | 面向生成式 UI 的开放标准 | 11.4K | MIT | [官网](https://github.com/thesysdev/openui) · [GitHub](https://github.com/thesysdev/openui) |
 | [M3E Canvas](https://openfree.tools/zh/m3e-canvas) | 在浏览器中绘制 Material 3 Expressive 界面并生成 AI 编程提示词 | 8.3K | MIT | [官网](https://lnkiai.github.io/m3e-canvas/) · [GitHub](https://github.com/lnkiai/m3e-canvas) |
 | [Open CoDesign](https://openfree.tools/zh/open-codesign) | 以意图驱动设计。 | 8.1K | MIT | [官网](https://opencoworkai.github.io/open-codesign/) · [GitHub](https://github.com/OpenCoworkAI/open-codesign) |
@@ -585,6 +587,7 @@
 | [RocketRide](https://openfree.tools/zh/rocketride) | 开源 AI 流水线引擎，面向 LLM 工作流 | 18.8K | MIT | [官网](https://github.com/rocketride-org/rocketride-server) · [GitHub](https://github.com/rocketride-org/rocketride-server) |
 | [Browser Harness](https://openfree.tools/zh/browser-harness) | 基于 CDP 的自愈式浏览器代理工具 | 18.1K | MIT | [官网](https://browser-harness.com/) · [GitHub](https://github.com/browser-use/browser-harness) |
 | [QM](https://openfree.tools/zh/qm) | 面向团队的开源多人 Agent 运行框架 | 16.3K | MIT | [官网](https://labs.ycombinator.com/qm) · [GitHub](https://github.com/yc-software/qm) |
+| [Agent S](https://openfree.tools/zh/agent-s) | 开源计算机使用智能体，支持桌面与网页应用 | 13.2K | Apache-2.0 | [官网](https://www.simular.ai/) · [GitHub](https://github.com/simular-ai/Agent-S) |
 | [InkOS](https://openfree.tools/zh/inkos) | 面向小说、剧本与互动影游的故事创作智能体 | 10.9K | AGPL-3.0 | [官网](https://github.com/Narcooo/inkos) · [GitHub](https://github.com/Narcooo/inkos) |
 | [AI Town](https://openfree.tools/zh/ai-town) | 可部署的 AI 角色虚拟小镇启动套件 | 10.9K | MIT | [官网](https://convex.dev/ai-town) · [GitHub](https://github.com/a16z-infra/ai-town) |
 | [Omnigent](https://openfree.tools/zh/omnigent) | 面向所有 AI 代理的开源元框架 | 10.2K | Apache-2.0 | [官网](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
@@ -623,6 +626,7 @@
 | [OpenMAIC](https://openfree.tools/zh/openmaic) | 一键开启沉浸式多智能体学习 | 42.0K | MIT | [官网](https://github.com/THU-MAIC/OpenMAIC) · [GitHub](https://github.com/THU-MAIC/OpenMAIC) |
 | [cmux](https://openfree.tools/zh/cmux) | 基于 Ghostty 的 macOS 终端，为编码代理打造 | 28.2K | Other | [官网](https://github.com/manaflow-ai/cmux) · [GitHub](https://github.com/manaflow-ai/cmux) |
 | [Nasiko](https://openfree.tools/zh/nasiko) | AI 代理的开放运行时 | 11.9K | Other | [官网](https://www.nasiko.com/) · [GitHub](https://github.com/Nasiko-Labs/nasiko) |
+| [LobsterAI](https://openfree.tools/zh/lobsterai) | 开箱即用的桌面办公 Agent | 6.8K | MIT | [官网](https://lobsterai.youdao.com/) · [GitHub](https://github.com/netease-youdao/LobsterAI) |
 | [Orkas](https://openfree.tools/zh/orkas) | 开源、本地优先的桌面 AI 团队 | 5.9K | MIT | [官网](https://github.com/Orkas-AI/Orkas) · [GitHub](https://github.com/Orkas-AI/Orkas) |
 | [LayerFS](https://openfree.tools/zh/layerfs) | 临时工作区，持久共享历史 | 1.9K | MIT | [官网](https://layerfs.ai/) · [GitHub](https://github.com/Ephemeral-AI-Lab/layerfs) |
 | [SoduWork](https://openfree.tools/zh/soduwork) | 面向团队及其智能体的 AI 原生引擎，多执行框架、多智能体、可自托管 | 0.8K | MIT | [官网](https://www.soduwork.ai/) · [GitHub](https://github.com/mdiri-ai/SoduWork) |
@@ -672,6 +676,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [Home Assistant](https://openfree.tools/zh/home-assistant) | 开源家庭自动化，本地控制与隐私优先 | 92.9K | Apache-2.0 | [官网](https://www.home-assistant.io/) · [GitHub](https://github.com/home-assistant/core) |
 | [VideoLingo](https://openfree.tools/zh/videolingo) | Netflix 级字幕切割、翻译、对齐与配音，一键全自动视频本地化 AI 字幕组 | 18.7K | Apache-2.0 | [官网](https://docs.videolingo.io/) · [GitHub](https://github.com/Huanshere/VideoLingo) |
 | [Apprise](https://openfree.tools/zh/apprise) | 一个通知库，覆盖几乎主流服务 | 17.8K | BSD-2-Clause | [官网](https://osp.fyi/apprise) · [GitHub](https://github.com/caronc/apprise) |
 | [Worktrunk](https://openfree.tools/zh/worktrunk) | 让 Git worktree 像分支一样简单，服务并行 AI 代理 | 9.3K | Other | [官网](https://worktrunk.dev/) · [GitHub](https://github.com/max-sixty/worktrunk) |
@@ -722,6 +727,7 @@
 | [OpenWork](https://openfree.tools/zh/openwork) | 你的 AI 工作空间，无供应商锁定。 | 23.7K | Other | [官网](https://openworklabs.com/) · [GitHub](https://github.com/different-ai/openwork) |
 | [OpenSEO](https://openfree.tools/zh/openseo) | Semrush 和 Ahrefs 的开源替代方案 | 23.2K | MIT | [官网](https://openseo.so/) · [GitHub](https://github.com/every-app/open-seo) |
 | [GitDiagram](https://openfree.tools/zh/gitdiagram) | 把 GitHub 仓库变成架构图和一分钟视频 | 19.8K | MIT | [官网](https://gitdiagram.com/) · [GitHub](https://github.com/ahmedkhaleel2004/gitdiagram) |
+| [Freefall](https://openfree.tools/zh/freefall) | 开口即操作。 | 18.5K | MIT | [官网](https://github.com/walidboulanouar/freefall) · [GitHub](https://github.com/walidboulanouar/freefall) |
 | [OpenWorker](https://openfree.tools/zh/openworker) | AI 帮你把日常任务做完 | 18.3K | MIT | [官网](http://openworker.com/) · [GitHub](https://github.com/andrewyng/openworker) |
 | [Sculta](https://openfree.tools/zh/sculta) | 面向 AI 智能体的纯 Rust 3D 建模引擎 | 17.9K | GPL-3.0 | [官网](https://github.com/wrong-nebula/sculta) · [GitHub](https://github.com/wrong-nebula/sculta) |
 | [MCP Toolbox for Databases](https://openfree.tools/zh/mcp-toolbox-for-databases) | 开源的企业数据库 MCP 服务器 | 17.2K | Apache-2.0 | [官网](https://mcp-toolbox.dev/documentation/introduction/) · [GitHub](https://github.com/googleapis/mcp-toolbox) |
@@ -992,6 +998,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [Motion](https://openfree.tools/zh/motion) | 面向 React、Vue 和 JavaScript 的动画库 | 36.8K | MIT | [官网](https://motion.dev/) · [GitHub](https://github.com/motiondivision/motion) |
 | [Univer](https://openfree.tools/zh/univer) | 面向应用与 AI 代理的开源 Office SDK | 25.0K | Apache-2.0 | [官网](https://github.com/dream-num/univer) · [GitHub](https://github.com/dream-num/univer) |
 | [AG-UI](https://openfree.tools/zh/ag-ui) | 开放、轻量、事件驱动的智能体与用户交互协议 | 17.2K | MIT | [官网](https://github.com/ag-ui-protocol/ag-ui) · [GitHub](https://github.com/ag-ui-protocol/ag-ui) |
 | [Astryx](https://openfree.tools/zh/astryx) | 可完全定制、面向智能体的 React 设计系统 | 13.8K | MIT | [官网](http://astryx.atmeta.com/) · [GitHub](https://github.com/meta/astryx) |
@@ -1135,6 +1142,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [py-spy](https://openfree.tools/zh/py-spy) | 低开销的 Python 程序采样分析器 | 15.7K | MIT | [官网](https://github.com/benfred/py-spy) · [GitHub](https://github.com/benfred/py-spy) |
 | [Checkmate](https://openfree.tools/zh/checkmate) | 开源自托管可用性与基础设施监控 | 11.1K | AGPL-3.0 | [官网](https://osp.fyi/checkmate) · [GitHub](https://github.com/bluewave-labs/Checkmate) |
 | [Homelable](https://openfree.tools/zh/homelable) | 自托管的家庭实验室可视化与实时监控 | 5.2K | MIT | [官网](https://osp.fyi/homelable) · [GitHub](https://github.com/Pouzor/homelable) |
 
@@ -1282,7 +1290,9 @@
 
 ### 机器人与具身智能
 
-暂无已发布项目。
+| 项目 | 简介 | Stars | 许可证 | 链接 |
+| --- | --- | ---: | --- | --- |
+| [openpilot](https://openfree.tools/zh/openpilot) | 让您现有车辆实现免手动驾驶 | 63.7K | MIT | [官网](https://comma.ai/openpilot) · [GitHub](https://github.com/commaai/openpilot) |
 
 <a id="category-edge-on-device-inference"></a>
 
@@ -1311,6 +1321,7 @@
 | [Strix](https://openfree.tools/zh/strix) | 面向代码、API 与云端的自主 AI 渗透测试 | 70.3K | Apache-2.0 | [官网](https://strix.ai/) · [GitHub](https://github.com/usestrix/strix) |
 | [Shannon](https://openfree.tools/zh/shannon) | 持续智能体渗透测试，验证真实漏洞利用 | 51.3K | AGPL-3.0 | [官网](https://keygraph.io/) · [GitHub](https://github.com/KeygraphHQ/shannon) |
 | [iFixAi](https://openfree.tools/zh/ifixai) | AI 智能体的独立审计层 | 46.9K | Apache-2.0 | [官网](https://osp.fyi/ifixai) · [GitHub](https://github.com/ifixai-ai/iFixAi) |
+| [Gitleaks](https://openfree.tools/zh/gitleaks) | 面向 Git 仓库、文件与目录的开源密钥扫描器 | 31.9K | MIT | [官网](https://gitleaks.io/) · [GitHub](https://github.com/gitleaks/gitleaks) |
 | [Promptfoo](https://openfree.tools/zh/promptfoo) | 面向 LLM 应用的自动化测试与红队工具 | 26.1K | MIT | [官网](https://github.com/promptfoo/promptfoo) · [GitHub](https://github.com/promptfoo/promptfoo) |
 | [SkillSpector](https://openfree.tools/zh/skillspector) | 安装前扫描 AI 智能体技能的安全风险 | 21.8K | Apache-2.0 | [官网](https://github.com/NVIDIA/SkillSpector) · [GitHub](https://github.com/NVIDIA/SkillSpector) |
 | [HackBrowserData](https://openfree.tools/zh/hackbrowserdata) | 用于安全研究的浏览器数据解密与导出工具 | 14.8K | MIT | [官网](https://osp.fyi/hackbrowserdata) · [GitHub](https://github.com/moonD4rk/HackBrowserData) |
