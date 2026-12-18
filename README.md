@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**614 projects · 83 subcategories · Synced daily**
+**617 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -162,6 +162,7 @@ No sponsors yet.
 | [SurfSense](https://openfree.tools/surfsense) | The air-gapped, open-source NotebookLM alternative. | 16.3K | Other | [Website](https://www.surfsense.com/) · [GitHub](https://github.com/MODSetter/SurfSense) |
 | [Easydict](https://openfree.tools/easydict) | Concise, elegant macOS dictionary and translation app | 15.6K | GPL-3.0 | [Website](https://github.com/tisfeng/Easydict) · [GitHub](https://github.com/tisfeng/Easydict) |
 | [Inbox Zero](https://openfree.tools/inbox-zero) | Open-source AI email assistant to reach inbox zero fast | 12.6K | Other | [Website](https://getinboxzero.com/) · [GitHub](https://github.com/elie222/inbox-zero) |
+| [Anarlog](https://openfree.tools/anarlog) | Bot-free, local-first AI notepad for meetings | 10.3K | MIT | [Website](https://anarlog.so/) · [GitHub](https://github.com/fastrepl/anarlog) |
 | [OpenWhispr](https://openfree.tools/openwhispr) | Privacy-first voice-to-text dictation and meeting notes | 9.6K | MIT | [Website](https://openwhispr.com/) · [GitHub](https://github.com/OpenWhispr/openwhispr) |
 | [Open Duet](https://openfree.tools/open-duet) | Self-hosted AI coworkers with memory and approvals | 6.0K | Apache-2.0 | [Website](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
 | [claude-desktop-debian](https://openfree.tools/claude-desktop-debian) | Unofficial Claude Desktop packaging for Linux | 5.5K | Apache-2.0 | [Website](https://github.com/aaddrick/claude-desktop-debian) · [GitHub](https://github.com/aaddrick/claude-desktop-debian) |
@@ -245,6 +246,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [lazygit](https://openfree.tools/lazygit) | Simple terminal UI for git commands | 84.5K | MIT | [Website](https://github.com/jesseduffield/lazygit) · [GitHub](https://github.com/jesseduffield/lazygit) |
+| [Vaultwarden](https://openfree.tools/vaultwarden) | Unofficial Bitwarden-compatible server written in Rust | 72.8K | AGPL-3.0 | [Website](https://github.com/dani-garcia/vaultwarden) · [GitHub](https://github.com/dani-garcia/vaultwarden) |
 | [AeroSpace](https://openfree.tools/aerospace) | i3-like tiling window manager for macOS | 24.1K | MIT | [Website](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
 | [Cosmopolitan](https://openfree.tools/cosmopolitan) | Build-once run-anywhere C library | 21.6K | ISC | [Website](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
 | [Magika](https://openfree.tools/magika) | AI-powered file type detection in milliseconds | 18.9K | Apache-2.0 | [Website](https://securityresearch.google/magika/) · [GitHub](https://github.com/google/magika) |
@@ -1111,6 +1113,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [Unsloth](https://openfree.tools/unsloth) | Open-source framework to run and train LLMs locally | 76.8K | Apache-2.0 | [Website](https://unsloth.ai/docs) · [GitHub](https://github.com/unslothai/unsloth) |
 | [Agent Lightning](https://openfree.tools/agent-lightning) | Train AI agents with RL using real harnesses | 19.1K | MIT | [Website](https://osp.fyi/agent-lightning) · [GitHub](https://github.com/microsoft/agent-lightning) |
+| [NVIDIA PhysicsNeMo](https://openfree.tools/physicsnemo) | Open-source Python framework for physics AI at scale | 3.7K | Apache-2.0 | [Website](https://github.com/NVIDIA/physicsnemo) · [GitHub](https://github.com/NVIDIA/physicsnemo) |
 | [SuperMimic](https://openfree.tools/supermimic) | Humanoid whole-body control via differentiable world model | 2.0K | Apache-2.0 | [Website](https://supermimic.github.io/) · [GitHub](https://github.com/HybridRobotics/supermimic) |
 | [Overmind](https://openfree.tools/overmind) | The training platform for specialized agents | 0.7K | AGPL-3.0 | [Website](https://overmindlab.ai/) · [GitHub](https://github.com/overmind-core/overmind) |
 

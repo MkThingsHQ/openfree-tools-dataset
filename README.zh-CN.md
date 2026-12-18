@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**614 个项目 · 83 个二级分类 · 每日同步**
+**617 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -161,6 +161,7 @@
 | [SurfSense](https://openfree.tools/zh/surfsense) | 离线、开源的 NotebookLM 替代品 | 16.3K | Other | [官网](https://www.surfsense.com/) · [GitHub](https://github.com/MODSetter/SurfSense) |
 | [Easydict](https://openfree.tools/zh/easydict) | 简洁优雅的 macOS 词典与翻译应用 | 15.6K | GPL-3.0 | [官网](https://github.com/tisfeng/Easydict) · [GitHub](https://github.com/tisfeng/Easydict) |
 | [Inbox Zero](https://openfree.tools/zh/inbox-zero) | 开源 AI 邮件助手，快速实现收件箱清零 | 12.6K | Other | [官网](https://getinboxzero.com/) · [GitHub](https://github.com/elie222/inbox-zero) |
+| [Anarlog](https://openfree.tools/zh/anarlog) | 无需机器人入会的本地优先 AI 会议记事本 | 10.3K | MIT | [官网](https://anarlog.so/) · [GitHub](https://github.com/fastrepl/anarlog) |
 | [OpenWhispr](https://openfree.tools/zh/openwhispr) | 隐私优先的语音转文字与会议笔记 | 9.6K | MIT | [官网](https://openwhispr.com/) · [GitHub](https://github.com/OpenWhispr/openwhispr) |
 | [Open Duet](https://openfree.tools/zh/open-duet) | 可自托管的 AI 同事，带记忆与审批 | 6.0K | Apache-2.0 | [官网](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
 | [claude-desktop-debian](https://openfree.tools/zh/claude-desktop-debian) | 面向 Linux 的非官方 Claude Desktop 打包 | 5.5K | Apache-2.0 | [官网](https://github.com/aaddrick/claude-desktop-debian) · [GitHub](https://github.com/aaddrick/claude-desktop-debian) |
@@ -244,6 +245,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [lazygit](https://openfree.tools/zh/lazygit) | 简洁的 Git 命令终端界面 | 84.5K | MIT | [官网](https://github.com/jesseduffield/lazygit) · [GitHub](https://github.com/jesseduffield/lazygit) |
+| [Vaultwarden](https://openfree.tools/zh/vaultwarden) | 用 Rust 编写的非官方 Bitwarden 兼容服务器 | 72.8K | AGPL-3.0 | [官网](https://github.com/dani-garcia/vaultwarden) · [GitHub](https://github.com/dani-garcia/vaultwarden) |
 | [AeroSpace](https://openfree.tools/zh/aerospace) | 面向 macOS 的 i3 风格平铺窗口管理器 | 24.1K | MIT | [官网](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
 | [Cosmopolitan](https://openfree.tools/zh/cosmopolitan) | 一次构建，跨平台运行的 C 库 | 21.6K | ISC | [官网](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
 | [Magika](https://openfree.tools/zh/magika) | 毫秒级 AI 文件类型检测 | 18.9K | Apache-2.0 | [官网](https://securityresearch.google/magika/) · [GitHub](https://github.com/google/magika) |
@@ -1110,6 +1112,7 @@
 | --- | --- | ---: | --- | --- |
 | [Unsloth](https://openfree.tools/zh/unsloth) | 开源框架，用于在本地运行和训练LLM | 76.8K | Apache-2.0 | [官网](https://unsloth.ai/docs) · [GitHub](https://github.com/unslothai/unsloth) |
 | [Agent Lightning](https://openfree.tools/zh/agent-lightning) | 用真实代理框架通过强化学习训练 AI 代理 | 19.1K | MIT | [官网](https://osp.fyi/agent-lightning) · [GitHub](https://github.com/microsoft/agent-lightning) |
+| [NVIDIA PhysicsNeMo](https://openfree.tools/zh/physicsnemo) | 面向规模化物理 AI 的开源 Python 框架 | 3.7K | Apache-2.0 | [官网](https://github.com/NVIDIA/physicsnemo) · [GitHub](https://github.com/NVIDIA/physicsnemo) |
 | [SuperMimic](https://openfree.tools/zh/supermimic) | 用单一可微世界模型训练人形全身控制 | 2.0K | Apache-2.0 | [官网](https://supermimic.github.io/) · [GitHub](https://github.com/HybridRobotics/supermimic) |
 | [Overmind](https://openfree.tools/zh/overmind) | 面向专用智能体的训练平台 | 0.7K | AGPL-3.0 | [官网](https://overmindlab.ai/) · [GitHub](https://github.com/overmind-core/overmind) |
 
