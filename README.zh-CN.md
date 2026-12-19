@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**617 个项目 · 83 个二级分类 · 每日同步**
+**627 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -244,6 +244,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [LocalSend](https://openfree.tools/zh/localsend) | 无需联网，安全快速分享本地文件 | 104.7K | Apache-2.0 | [官网](https://localsend.org/) · [GitHub](https://github.com/localsend/localsend) |
 | [lazygit](https://openfree.tools/zh/lazygit) | 简洁的 Git 命令终端界面 | 84.5K | MIT | [官网](https://github.com/jesseduffield/lazygit) · [GitHub](https://github.com/jesseduffield/lazygit) |
 | [Vaultwarden](https://openfree.tools/zh/vaultwarden) | 用 Rust 编写的非官方 Bitwarden 兼容服务器 | 72.8K | AGPL-3.0 | [官网](https://github.com/dani-garcia/vaultwarden) · [GitHub](https://github.com/dani-garcia/vaultwarden) |
 | [AeroSpace](https://openfree.tools/zh/aerospace) | 面向 macOS 的 i3 风格平铺窗口管理器 | 24.1K | MIT | [官网](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
@@ -392,6 +393,7 @@
 | [COLMAP](https://openfree.tools/zh/colmap) | 通用 SfM 与 MVS 三维重建流水线 | 13.3K | Other | [官网](https://osp.fyi/colmap) · [GitHub](https://github.com/colmap/colmap) |
 | [Chili3D](https://openfree.tools/zh/chili3d) | 面向 AI、参数化与直接建模的浏览器 3D CAD | 5.0K | AGPL-3.0 | [官网](https://osp.fyi/chili3d) · [GitHub](https://github.com/xiangechen/chili3d) |
 | [OpenMVS](https://openfree.tools/zh/openmvs) | 从相机位姿与稀疏点云生成带纹理三维网格 | 4.2K | AGPL-3.0 | [官网](https://osp.fyi/openmvs) · [GitHub](https://github.com/cdcseacave/openMVS) |
+| [Humanoit](https://openfree.tools/zh/humanoit) | 在浏览器中塑造、装扮并动画化 3D 角色。 | 2.4K | MIT | [官网](https://humanoit.dev/) · [GitHub](https://github.com/azakhary/humanoit) |
 | [mcp-for-blender-pro](https://openfree.tools/zh/mcp-for-blender-pro) | Blender 的 AI 助手与 MCP 服务器 | 1.0K | MIT | [官网](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 
 <a id="category-avatars-digital-humans"></a>
@@ -546,6 +548,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [Godot Engine](https://openfree.tools/zh/godot-engine) | 免费开源的跨平台 2D 与 3D 游戏引擎 | 122.5K | MIT | [官网](https://godotengine.org/) · [GitHub](https://github.com/godotengine/godot) |
 | [MAKO](https://openfree.tools/zh/mako) | 面向 SteamOS/Linux 的帧生成、缩放与着色器工具 | 1.1K | Other | [官网](https://osp.fyi/mako) · [GitHub](https://github.com/eugeniosegala/MAKO) |
 | [CoOp:Anything](https://openfree.tools/zh/coop-anything) | 查找单人游戏的合作模组 | 0.8K | MIT | [官网](https://coopanything.app/) · [GitHub](https://github.com/cranebeaker/coop-anything) |
 | [GGEMU](https://openfree.tools/zh/ggemu) | 浏览器畅玩经典复古游戏 | 0.1K | Apache-2.0 | [官网](https://ggemu.com/) · [GitHub](https://github.com/GGEMU-FAMILY/ggemu-shipfast) |
@@ -838,6 +841,7 @@
 | --- | --- | ---: | --- | --- |
 | [Keploy](https://openfree.tools/zh/keploy) | 随处录制，随处回放。 | 18.8K | Apache-2.0 | [官网](https://keploy.io/) · [GitHub](https://github.com/keploy/keploy) |
 | [Monty](https://openfree.tools/zh/monty) | 面向 AI 代码的 Rust 安全 Python 沙箱 | 8.9K | MIT | [官网](https://pydantic.dev/docs/monty/) · [GitHub](https://github.com/pydantic/monty) |
+| [zerolang](https://openfree.tools/zh/zerolang) | 面向智能体编写的机器码工具链 | 5.8K | Apache-2.0 | [官网](https://zerolang.ai/) · [GitHub](https://github.com/vercel-labs/zerolang) |
 | [SPACE](https://openfree.tools/zh/space) | 面向智能体代码执行的隔离沙箱平台 | 0.9K | Apache-2.0 | [官网](https://github.com/perplexityai/SPACE) · [GitHub](https://github.com/perplexityai/SPACE) |
 
 <a id="category-agent-skills-tool-libraries"></a>
@@ -1199,6 +1203,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [Discourse](https://openfree.tools/zh/discourse) | 可定制、可扩展的社区平台 | 48.2K | GPL-2.0 | [官网](https://www.discourse.org/) · [GitHub](https://github.com/discourse/discourse) |
 | [Fider](https://openfree.tools/zh/fider) | 收集并排序反馈的开放平台 | 4.6K | AGPL-3.0 | [官网](https://osp.fyi/fider) · [GitHub](https://github.com/getfider/fider) |
 | [wacrm](https://openfree.tools/zh/wacrm) | 可自托管的 WhatsApp CRM 模板 | 3.9K | MIT | [官网](https://osp.fyi/wacrm) · [GitHub](https://github.com/ArnasDon/wacrm) |
 | [LibreDesk](https://openfree.tools/zh/libredesk) | 开源全渠道客户支持系统 | 3.4K | AGPL-3.0 | [官网](https://libredesk.io/) · [GitHub](https://github.com/abhinavxd/libredesk) |
@@ -1226,6 +1231,7 @@
 | [Wealthfolio](https://openfree.tools/zh/wealthfolio) | 隐私优先的开源个人财务追踪工具 | 9.7K | AGPL-3.0 | [官网](https://wealthfolio.app/) · [GitHub](https://github.com/wealthfolio/wealthfolio) |
 | [Wallos](https://openfree.tools/zh/wallos) | 开源个人订阅追踪工具 | 9.0K | GPL-3.0 | [官网](https://wallosapp.com/) · [GitHub](https://github.com/ellite/Wallos) |
 | [BTCPay Server](https://openfree.tools/zh/btcpay-server) | 自托管、零手续费的比特币支付处理器 | 8.0K | MIT | [官网](https://btcpayserver.org/) · [GitHub](https://github.com/btcpayserver/btcpayserver) |
+| [btcd](https://openfree.tools/zh/btcd) | 用 Go 编写的比特币全节点替代实现 | 6.7K | ISC | [官网](https://github.com/btcsuite/btcd/blob/master/README.md) · [GitHub](https://github.com/btcsuite/btcd) |
 
 <a id="category-legal-compliance"></a>
 
@@ -1249,6 +1255,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [Game-Anything](https://openfree.tools/zh/game-anything) | 玩游戏，学万物 | 8.4K | MIT | [官网](https://agx.cool/) · [GitHub](https://github.com/HKUDS/Game-Anything) |
 | [Vibe Learning](https://openfree.tools/zh/vibe-learning) | 让 AI 边讲边画，把想学的概念画成图 | 0.8K | MIT | [官网](https://github.com/Tasihi89/vibe-learning) · [GitHub](https://github.com/Tasihi89/vibe-learning) |
 
 <a id="category-jobs-recruiting"></a>
@@ -1330,8 +1337,10 @@
 | [HackBrowserData](https://openfree.tools/zh/hackbrowserdata) | 用于安全研究的浏览器数据解密与导出工具 | 14.8K | MIT | [官网](https://osp.fyi/hackbrowserdata) · [GitHub](https://github.com/moonD4rk/HackBrowserData) |
 | [Codex Security](https://openfree.tools/zh/codex-security) | 发现、验证并修复代码中的安全漏洞 | 11.4K | Apache-2.0 | [官网](https://github.com/openai/codex-security) · [GitHub](https://github.com/openai/codex-security) |
 | [ARTEX](https://openfree.tools/zh/artex) | 自主渗透测试，每项发现都有据可查 | 10.3K | AGPL-3.0 | [官网](https://osp.fyi/artex) · [GitHub](https://github.com/BaaRai/ARTEX) |
+| [Pentest Swarm AI](https://openfree.tools/zh/pentest-swarm-ai) | 不止扫描，更会利用并验证。 | 3.7K | AGPL-3.0 | [官网](https://armur.ai/open-source) · [GitHub](https://github.com/Armur-Ai/Pentest-Swarm-AI) |
 | [ADR](https://openfree.tools/zh/adr) | 企业 AI 代理安全防护 | 2.1K | Apache-2.0 | [官网](https://arxiv.org/abs/2605.17380) · [GitHub](https://github.com/uber/ADR) |
 | [Anneal](https://openfree.tools/zh/anneal) | 基于 Lean 4 的 Rust 程序形式化验证框架 | 1.6K | Apache-2.0 | [官网](https://anneal.rs/) · [GitHub](https://github.com/google/anneal) |
+| [OpenHack](https://openfree.tools/zh/openhack) | 全天候 AI 安全工程师 | 1.5K | AGPL-3.0 | [官网](https://openhack.com/) · [GitHub](https://github.com/openhackai/OpenHack) |
 | [ArtexPot](https://openfree.tools/zh/artexpot) | 反向攻陷攻击型 AI 代理的蜜罐 | 1.0K | Other | [官网](https://osp.fyi/artexpot) · [GitHub](https://github.com/NebuSec/ArtexPot) |
 | [ZeroLeaks](https://openfree.tools/zh/zeroleaks) | 面向 AI 智能体的持续红队测试 | 0.7K | Other | [官网](https://zeroleaks.ai/) · [GitHub](https://github.com/ZeroLeaks/zeroleaks) |
 
@@ -1360,7 +1369,9 @@
 
 ### 负责任 AI 与治理
 
-暂无已发布项目。
+| 项目 | 简介 | Stars | 许可证 | 链接 |
+| --- | --- | ---: | --- | --- |
+| [Unity Catalog](https://openfree.tools/zh/unitycatalog) | 面向数据与 AI 的开放多模态目录 | 4.0K | Apache-2.0 | [官网](https://github.com/unitycatalog/unitycatalog) · [GitHub](https://github.com/unitycatalog/unitycatalog) |
 
 ## 关于数据
 

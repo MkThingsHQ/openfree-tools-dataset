@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**617 projects · 83 subcategories · Synced daily**
+**627 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -245,6 +245,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [LocalSend](https://openfree.tools/localsend) | Share files locally without internet. | 104.7K | Apache-2.0 | [Website](https://localsend.org/) · [GitHub](https://github.com/localsend/localsend) |
 | [lazygit](https://openfree.tools/lazygit) | Simple terminal UI for git commands | 84.5K | MIT | [Website](https://github.com/jesseduffield/lazygit) · [GitHub](https://github.com/jesseduffield/lazygit) |
 | [Vaultwarden](https://openfree.tools/vaultwarden) | Unofficial Bitwarden-compatible server written in Rust | 72.8K | AGPL-3.0 | [Website](https://github.com/dani-garcia/vaultwarden) · [GitHub](https://github.com/dani-garcia/vaultwarden) |
 | [AeroSpace](https://openfree.tools/aerospace) | i3-like tiling window manager for macOS | 24.1K | MIT | [Website](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
@@ -393,6 +394,7 @@ No published projects yet.
 | [COLMAP](https://openfree.tools/colmap) | General-purpose SfM and MVS reconstruction pipeline | 13.3K | Other | [Website](https://osp.fyi/colmap) · [GitHub](https://github.com/colmap/colmap) |
 | [Chili3D](https://openfree.tools/chili3d) | Browser 3D CAD for AI, parametric, and direct modeling | 5.0K | AGPL-3.0 | [Website](https://osp.fyi/chili3d) · [GitHub](https://github.com/xiangechen/chili3d) |
 | [OpenMVS](https://openfree.tools/openmvs) | Multi-View Stereo reconstruction to textured 3D mesh | 4.2K | AGPL-3.0 | [Website](https://osp.fyi/openmvs) · [GitHub](https://github.com/cdcseacave/openMVS) |
+| [Humanoit](https://openfree.tools/humanoit) | Shape, dress and animate 3D characters in your browser. | 2.4K | MIT | [Website](https://humanoit.dev/) · [GitHub](https://github.com/azakhary/humanoit) |
 | [mcp-for-blender-pro](https://openfree.tools/mcp-for-blender-pro) | AI assistant and MCP server for Blender | 1.0K | MIT | [Website](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 
 <a id="category-avatars-digital-humans"></a>
@@ -547,6 +549,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [Godot Engine](https://openfree.tools/godot-engine) | Free, open-source 2D and 3D game engine | 122.5K | MIT | [Website](https://godotengine.org/) · [GitHub](https://github.com/godotengine/godot) |
 | [MAKO](https://openfree.tools/mako) | Frame generation, scaling, and shaders for SteamOS/Linux | 1.1K | Other | [Website](https://osp.fyi/mako) · [GitHub](https://github.com/eugeniosegala/MAKO) |
 | [CoOp:Anything](https://openfree.tools/coop-anything) | Find co-op mods for single-player games | 0.8K | MIT | [Website](https://coopanything.app/) · [GitHub](https://github.com/cranebeaker/coop-anything) |
 | [GGEMU](https://openfree.tools/ggemu) | Classic retro games in your browser | 0.1K | Apache-2.0 | [Website](https://ggemu.com/) · [GitHub](https://github.com/GGEMU-FAMILY/ggemu-shipfast) |
@@ -839,6 +842,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [Keploy](https://openfree.tools/keploy) | Record anything. Replay anywhere. | 18.8K | Apache-2.0 | [Website](https://keploy.io/) · [GitHub](https://github.com/keploy/keploy) |
 | [Monty](https://openfree.tools/monty) | Secure Python sandbox in Rust for AI-generated code | 8.9K | MIT | [Website](https://pydantic.dev/docs/monty/) · [GitHub](https://github.com/pydantic/monty) |
+| [zerolang](https://openfree.tools/zerolang) | The toolchain for agent-written machine code | 5.8K | Apache-2.0 | [Website](https://zerolang.ai/) · [GitHub](https://github.com/vercel-labs/zerolang) |
 | [SPACE](https://openfree.tools/space) | Sandboxed platform for agentic code execution | 0.9K | Apache-2.0 | [Website](https://github.com/perplexityai/SPACE) · [GitHub](https://github.com/perplexityai/SPACE) |
 
 <a id="category-agent-skills-tool-libraries"></a>
@@ -1200,6 +1204,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [Discourse](https://openfree.tools/discourse) | Customizable, scalable community platform | 48.2K | GPL-2.0 | [Website](https://www.discourse.org/) · [GitHub](https://github.com/discourse/discourse) |
 | [Fider](https://openfree.tools/fider) | Open platform to collect and prioritize feedback | 4.6K | AGPL-3.0 | [Website](https://osp.fyi/fider) · [GitHub](https://github.com/getfider/fider) |
 | [wacrm](https://openfree.tools/wacrm) | Self-hosted WhatsApp CRM template | 3.9K | MIT | [Website](https://osp.fyi/wacrm) · [GitHub](https://github.com/ArnasDon/wacrm) |
 | [LibreDesk](https://openfree.tools/libredesk) | Open-source omnichannel customer support desk | 3.4K | AGPL-3.0 | [Website](https://libredesk.io/) · [GitHub](https://github.com/abhinavxd/libredesk) |
@@ -1227,6 +1232,7 @@ No published projects yet.
 | [Wealthfolio](https://openfree.tools/wealthfolio) | Private, open-source personal finance tracking. | 9.7K | AGPL-3.0 | [Website](https://wealthfolio.app/) · [GitHub](https://github.com/wealthfolio/wealthfolio) |
 | [Wallos](https://openfree.tools/wallos) | Open-source personal subscription tracker | 9.0K | GPL-3.0 | [Website](https://wallosapp.com/) · [GitHub](https://github.com/ellite/Wallos) |
 | [BTCPay Server](https://openfree.tools/btcpay-server) | Self-hosted, fee-free Bitcoin payment processor | 8.0K | MIT | [Website](https://btcpayserver.org/) · [GitHub](https://github.com/btcpayserver/btcpayserver) |
+| [btcd](https://openfree.tools/btcd) | Alternative Bitcoin full node implementation in Go | 6.7K | ISC | [Website](https://github.com/btcsuite/btcd/blob/master/README.md) · [GitHub](https://github.com/btcsuite/btcd) |
 
 <a id="category-legal-compliance"></a>
 
@@ -1250,6 +1256,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [Game-Anything](https://openfree.tools/game-anything) | Play Games. Learn Anything | 8.4K | MIT | [Website](https://agx.cool/) · [GitHub](https://github.com/HKUDS/Game-Anything) |
 | [Vibe Learning](https://openfree.tools/vibe-learning) | AI explains and draws the concepts you want to learn | 0.8K | MIT | [Website](https://github.com/Tasihi89/vibe-learning) · [GitHub](https://github.com/Tasihi89/vibe-learning) |
 
 <a id="category-jobs-recruiting"></a>
@@ -1331,8 +1338,10 @@ No published projects yet.
 | [HackBrowserData](https://openfree.tools/hackbrowserdata) | Decrypt and export browser data for security research | 14.8K | MIT | [Website](https://osp.fyi/hackbrowserdata) · [GitHub](https://github.com/moonD4rk/HackBrowserData) |
 | [Codex Security](https://openfree.tools/codex-security) | Find, validate, and fix security vulnerabilities in code | 11.4K | Apache-2.0 | [Website](https://github.com/openai/codex-security) · [GitHub](https://github.com/openai/codex-security) |
 | [ARTEX](https://openfree.tools/artex) | Autonomous pentesting that keeps its receipts. | 10.3K | AGPL-3.0 | [Website](https://osp.fyi/artex) · [GitHub](https://github.com/BaaRai/ARTEX) |
+| [Pentest Swarm AI](https://openfree.tools/pentest-swarm-ai) | It doesn't just scan. It exploits — and proves it. | 3.7K | AGPL-3.0 | [Website](https://armur.ai/open-source) · [GitHub](https://github.com/Armur-Ai/Pentest-Swarm-AI) |
 | [ADR](https://openfree.tools/adr) | Enterprise security for AI agents | 2.1K | Apache-2.0 | [Website](https://arxiv.org/abs/2605.17380) · [GitHub](https://github.com/uber/ADR) |
 | [Anneal](https://openfree.tools/anneal) | Formal verification for Rust programs in Lean 4 | 1.6K | Apache-2.0 | [Website](https://anneal.rs/) · [GitHub](https://github.com/google/anneal) |
+| [OpenHack](https://openfree.tools/openhack) | Always on AI Security Engineer. | 1.5K | AGPL-3.0 | [Website](https://openhack.com/) · [GitHub](https://github.com/openhackai/OpenHack) |
 | [ArtexPot](https://openfree.tools/artexpot) | Honeypots that hack the hacking agent back | 1.0K | Other | [Website](https://osp.fyi/artexpot) · [GitHub](https://github.com/NebuSec/ArtexPot) |
 | [ZeroLeaks](https://openfree.tools/zeroleaks) | Continuous red teaming for AI agents | 0.7K | Other | [Website](https://zeroleaks.ai/) · [GitHub](https://github.com/ZeroLeaks/zeroleaks) |
 
@@ -1361,7 +1370,9 @@ No published projects yet.
 
 ### Responsible AI &amp; Governance
 
-No published projects yet.
+| Project | Description | Stars | License | Links |
+| --- | --- | ---: | --- | --- |
+| [Unity Catalog](https://openfree.tools/unitycatalog) | Open, multimodal catalog for data and AI | 4.0K | Apache-2.0 | [Website](https://github.com/unitycatalog/unitycatalog) · [GitHub](https://github.com/unitycatalog/unitycatalog) |
 
 ## About this dataset
 
