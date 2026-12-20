@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**627 个项目 · 83 个二级分类 · 每日同步**
+**633 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -314,6 +314,7 @@
 | [gflow-cli](https://openfree.tools/zh/gflow-cli) | 面向 Google Flow 的智能体驱动 MCP 服务器与 CLI | 1.8K | MIT | [官网](https://ffroliva.github.io/gflow-cli/) · [GitHub](https://github.com/ffroliva/gflow-cli) |
 | [Top-Conf Figure Gallery](https://openfree.tools/zh/top-conf-figure-gallery) | 精选 Figure 1 画廊与 FigureForge 制图 | 1.6K | Other | [官网](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) |
 | [anidoodle](https://openfree.tools/zh/anidoodle) | 以代码创作手绘插画与动画。 | 1.5K | Apache-2.0 | [官网](https://alexgreenshpun.com/) · [GitHub](https://github.com/alexgreensh/anidoodle) |
+| [Imagination Studio by keys+Wasserman](https://openfree.tools/zh/imagination-studio-by-keys-wasserman) | 面向 Windows、Mac 与 DGX Spark 的本地 AI 电影工作室 | 1.4K | Apache-2.0 | [官网](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman) · [GitHub](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman) |
 
 <a id="category-image-editing-enhancement"></a>
 
@@ -393,6 +394,7 @@
 | [COLMAP](https://openfree.tools/zh/colmap) | 通用 SfM 与 MVS 三维重建流水线 | 13.3K | Other | [官网](https://osp.fyi/colmap) · [GitHub](https://github.com/colmap/colmap) |
 | [Chili3D](https://openfree.tools/zh/chili3d) | 面向 AI、参数化与直接建模的浏览器 3D CAD | 5.0K | AGPL-3.0 | [官网](https://osp.fyi/chili3d) · [GitHub](https://github.com/xiangechen/chili3d) |
 | [OpenMVS](https://openfree.tools/zh/openmvs) | 从相机位姿与稀疏点云生成带纹理三维网格 | 4.2K | AGPL-3.0 | [官网](https://osp.fyi/openmvs) · [GitHub](https://github.com/cdcseacave/openMVS) |
+| [GNM](https://openfree.tools/zh/gnm) | 数字人的蓝图 | 3.0K | Apache-2.0 | [官网](https://github.com/google/GNM) · [GitHub](https://github.com/google/GNM) |
 | [Humanoit](https://openfree.tools/zh/humanoit) | 在浏览器中塑造、装扮并动画化 3D 角色。 | 2.4K | MIT | [官网](https://humanoit.dev/) · [GitHub](https://github.com/azakhary/humanoit) |
 | [mcp-for-blender-pro](https://openfree.tools/zh/mcp-for-blender-pro) | Blender 的 AI 助手与 MCP 服务器 | 1.0K | MIT | [官网](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 
@@ -481,6 +483,7 @@
 | [agent-purge](https://openfree.tools/zh/agent-purge) | 一份人设，驱动多个 coding agent | 0.8K | MIT | [官网](https://github.com/ZiChuanLan/agent-purge) · [GitHub](https://github.com/ZiChuanLan/agent-purge) |
 | [LoopForge](https://openfree.tools/zh/loopforge) | 自托管编码智能体交付工作流 | 0.7K | Other | [官网](https://github.com/Tencent/LoopForge) · [GitHub](https://github.com/Tencent/LoopForge) |
 | [Octomind](https://openfree.tools/zh/octomind) | 可移植的开源智能体，真正完成任务。 | 0.6K | Apache-2.0 | [官网](https://octomind.run/) · [GitHub](https://github.com/Muvon/octomind) |
+| [Eta](https://openfree.tools/zh/eta) | 把多个 coding agent 拉进群协作的开源工作台 | 0.6K | MIT | [官网](https://github.com/0xfe-project/eta) · [GitHub](https://github.com/0xfe-project/eta) |
 | [MCode Stack](https://openfree.tools/zh/mcode-stack) | MiniMax Code 团队开源的日常工作流与技能 | 0.2K | MIT | [官网](https://github.com/MiniMax-AI/mcode-stack) · [GitHub](https://github.com/MiniMax-AI/mcode-stack) |
 
 <a id="category-app-ui-generation"></a>
@@ -579,6 +582,7 @@
 | [CowAgent](https://openfree.tools/zh/cowagent) | 开源超级 AI 助手与 Agent Harness | 47.6K | MIT | [官网](https://cowagent.ai/) · [GitHub](https://github.com/zhayujie/CowAgent) |
 | [DeepTutor](https://openfree.tools/zh/deeptutor) | 终身个性化辅导 | 45.9K | Apache-2.0 | [官网](http://arxiv.org/abs/2604.26962) · [GitHub](https://github.com/HKUDS/DeepTutor) |
 | [AstrBot](https://openfree.tools/zh/astrbot) | 开源智能体 AI 助手与开发框架 | 41.1K | AGPL-3.0 | [官网](https://astrbot.app/) · [GitHub](https://github.com/AstrBotDevs/AstrBot) |
+| [Vibe-Trading](https://openfree.tools/zh/vibe-trading) | 开源金融研究智能体 | 40.7K | MIT | [官网](https://github.com/HKUDS/Vibe-Trading) · [GitHub](https://github.com/HKUDS/Vibe-Trading) |
 | [OpenHuman](https://openfree.tools/zh/openhuman) | 运行在笔记本电脑上的开源个人 AI | 40.1K | GPL-3.0 | [官网](https://tinyhumans.ai/openhuman) · [GitHub](https://github.com/tinyhumansai/openhuman) |
 | [WeKnora](https://openfree.tools/zh/weknora) | 帮你找到答案，并将知识付诸实践 | 36.1K | Other | [官网](https://weknora.weixin.qq.com/) · [GitHub](https://github.com/Tencent/WeKnora) |
 | [Onyx](https://openfree.tools/zh/onyx) | 为您的员工和AI代理提供完整上下文 | 32.3K | Other | [官网](https://onyx.app/) · [GitHub](https://github.com/onyx-dot-app/onyx) |
@@ -1031,6 +1035,7 @@
 | [Manifest LLM Gateway](https://openfree.tools/zh/manifest-llm-gateway) | 用一个 OpenAI 兼容端点统一路由 LLM 查询 | 7.7K | MIT | [官网](https://osp.fyi/llm-gateway) · [GitHub](https://github.com/mnfst/llm-gateway) |
 | [Helicone](https://openfree.tools/zh/helicone) | AI 网关与 LLM 可观测性平台 | 6.2K | Apache-2.0 | [官网](https://www.helicone.ai/) · [GitHub](https://github.com/Helicone/helicone) |
 | [llm-d](https://openfree.tools/zh/llm-d) | Kubernetes 原生分布式 LLM 推理栈 | 4.9K | Apache-2.0 | [官网](https://www.llm-d.ai/) · [GitHub](https://github.com/llm-d/llm-d) |
+| [Octelium](https://openfree.tools/zh/octelium) | 自托管统一零信任安全访问平台 | 4.3K | AGPL-3.0 | [官网](https://github.com/octelium/octelium) · [GitHub](https://github.com/octelium/octelium) |
 
 <a id="category-prompting-structured-generation"></a>
 
@@ -1061,6 +1066,7 @@
 | --- | --- | ---: | --- | --- |
 | [Nogon](https://openfree.tools/zh/nogon) | 你自己的搜索引擎 | 6.4K | AGPL-3.0 | [官网](https://osp.fyi/nogon) · [GitHub](https://github.com/asciimoo/nogon) |
 | [WaterCrawl](https://openfree.tools/zh/watercrawl) | 开源自托管网页抓取与搜索引擎 | 2.2K | Other | [官网](https://osp.fyi/watercrawl) · [GitHub](https://github.com/watercrawl/WaterCrawl) |
+| [Swarmholler](https://openfree.tools/zh/swarmholler) | 离线图书与论文搜索，BitTorrent 取回文件 | 1.2K | — | [官网](https://github.com/emberian/swarmholler) · [GitHub](https://github.com/emberian/swarmholler) |
 
 <a id="category-document-parsing-ocr"></a>
 

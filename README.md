@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**627 projects · 83 subcategories · Synced daily**
+**633 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -315,6 +315,7 @@ No published projects yet.
 | [gflow-cli](https://openfree.tools/gflow-cli) | Agent-driven MCP server and CLI for Google Flow | 1.8K | MIT | [Website](https://ffroliva.github.io/gflow-cli/) · [GitHub](https://github.com/ffroliva/gflow-cli) |
 | [Top-Conf Figure Gallery](https://openfree.tools/top-conf-figure-gallery) | Curated Figure 1 gallery with FigureForge drafting | 1.6K | Other | [Website](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) |
 | [anidoodle](https://openfree.tools/anidoodle) | Hand-drawn art and animation, written as code. | 1.5K | Apache-2.0 | [Website](https://alexgreenshpun.com/) · [GitHub](https://github.com/alexgreensh/anidoodle) |
+| [Imagination Studio by keys+Wasserman](https://openfree.tools/imagination-studio-by-keys-wasserman) | A local AI film studio for Windows, Mac and DGX Spark | 1.4K | Apache-2.0 | [Website](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman) · [GitHub](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman) |
 
 <a id="category-image-editing-enhancement"></a>
 
@@ -394,6 +395,7 @@ No published projects yet.
 | [COLMAP](https://openfree.tools/colmap) | General-purpose SfM and MVS reconstruction pipeline | 13.3K | Other | [Website](https://osp.fyi/colmap) · [GitHub](https://github.com/colmap/colmap) |
 | [Chili3D](https://openfree.tools/chili3d) | Browser 3D CAD for AI, parametric, and direct modeling | 5.0K | AGPL-3.0 | [Website](https://osp.fyi/chili3d) · [GitHub](https://github.com/xiangechen/chili3d) |
 | [OpenMVS](https://openfree.tools/openmvs) | Multi-View Stereo reconstruction to textured 3D mesh | 4.2K | AGPL-3.0 | [Website](https://osp.fyi/openmvs) · [GitHub](https://github.com/cdcseacave/openMVS) |
+| [GNM](https://openfree.tools/gnm) | The blueprint of digital humans | 3.0K | Apache-2.0 | [Website](https://github.com/google/GNM) · [GitHub](https://github.com/google/GNM) |
 | [Humanoit](https://openfree.tools/humanoit) | Shape, dress and animate 3D characters in your browser. | 2.4K | MIT | [Website](https://humanoit.dev/) · [GitHub](https://github.com/azakhary/humanoit) |
 | [mcp-for-blender-pro](https://openfree.tools/mcp-for-blender-pro) | AI assistant and MCP server for Blender | 1.0K | MIT | [Website](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 
@@ -482,6 +484,7 @@ No published projects yet.
 | [agent-purge](https://openfree.tools/agent-purge) | One persona, many coding agents | 0.8K | MIT | [Website](https://github.com/ZiChuanLan/agent-purge) · [GitHub](https://github.com/ZiChuanLan/agent-purge) |
 | [LoopForge](https://openfree.tools/loopforge) | Self-hosted workflows for coding-agent delivery | 0.7K | Other | [Website](https://github.com/Tencent/LoopForge) · [GitHub](https://github.com/Tencent/LoopForge) |
 | [Octomind](https://openfree.tools/octomind) | Portable open-source agents that finish the job. | 0.6K | Apache-2.0 | [Website](https://octomind.run/) · [GitHub](https://github.com/Muvon/octomind) |
+| [Eta](https://openfree.tools/eta) | Open-source workbench for multi-agent coding collaboration | 0.6K | MIT | [Website](https://github.com/0xfe-project/eta) · [GitHub](https://github.com/0xfe-project/eta) |
 | [MCode Stack](https://openfree.tools/mcode-stack) | Open-source workflows and skills from the MiniMax Code team | 0.2K | MIT | [Website](https://github.com/MiniMax-AI/mcode-stack) · [GitHub](https://github.com/MiniMax-AI/mcode-stack) |
 
 <a id="category-app-ui-generation"></a>
@@ -580,6 +583,7 @@ No published projects yet.
 | [CowAgent](https://openfree.tools/cowagent) | Open-source super AI assistant and Agent Harness | 47.6K | MIT | [Website](https://cowagent.ai/) · [GitHub](https://github.com/zhayujie/CowAgent) |
 | [DeepTutor](https://openfree.tools/deeptutor) | Lifelong Personalized Tutoring | 45.9K | Apache-2.0 | [Website](http://arxiv.org/abs/2604.26962) · [GitHub](https://github.com/HKUDS/DeepTutor) |
 | [AstrBot](https://openfree.tools/astrbot) | Open-source agentic AI assistant and development framework | 41.1K | AGPL-3.0 | [Website](https://astrbot.app/) · [GitHub](https://github.com/AstrBotDevs/AstrBot) |
+| [Vibe-Trading](https://openfree.tools/vibe-trading) | Open-source finance research agent | 40.7K | MIT | [Website](https://github.com/HKUDS/Vibe-Trading) · [GitHub](https://github.com/HKUDS/Vibe-Trading) |
 | [OpenHuman](https://openfree.tools/openhuman) | Open-source personal AI that runs on your laptop | 40.1K | GPL-3.0 | [Website](https://tinyhumans.ai/openhuman) · [GitHub](https://github.com/tinyhumansai/openhuman) |
 | [WeKnora](https://openfree.tools/weknora) | Find the answers, and put knowledge to work | 36.1K | Other | [Website](https://weknora.weixin.qq.com/) · [GitHub](https://github.com/Tencent/WeKnora) |
 | [Onyx](https://openfree.tools/onyx) | Complete Context for Your Humans and Agents | 32.3K | Other | [Website](https://onyx.app/) · [GitHub](https://github.com/onyx-dot-app/onyx) |
@@ -1032,6 +1036,7 @@ No published projects yet.
 | [Manifest LLM Gateway](https://openfree.tools/manifest-llm-gateway) | One OpenAI-compatible endpoint for routing LLM queries | 7.7K | MIT | [Website](https://osp.fyi/llm-gateway) · [GitHub](https://github.com/mnfst/llm-gateway) |
 | [Helicone](https://openfree.tools/helicone) | AI Gateway and LLM observability platform | 6.2K | Apache-2.0 | [Website](https://www.helicone.ai/) · [GitHub](https://github.com/Helicone/helicone) |
 | [llm-d](https://openfree.tools/llm-d) | Kubernetes-native distributed LLM inference | 4.9K | Apache-2.0 | [Website](https://www.llm-d.ai/) · [GitHub](https://github.com/llm-d/llm-d) |
+| [Octelium](https://openfree.tools/octelium) | Self-hosted unified zero trust secure access | 4.3K | AGPL-3.0 | [Website](https://github.com/octelium/octelium) · [GitHub](https://github.com/octelium/octelium) |
 
 <a id="category-prompting-structured-generation"></a>
 
@@ -1062,6 +1067,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [Nogon](https://openfree.tools/nogon) | Your own search engine | 6.4K | AGPL-3.0 | [Website](https://osp.fyi/nogon) · [GitHub](https://github.com/asciimoo/nogon) |
 | [WaterCrawl](https://openfree.tools/watercrawl) | Self-hosted web crawler, scraper, and search engine | 2.2K | Other | [Website](https://osp.fyi/watercrawl) · [GitHub](https://github.com/watercrawl/WaterCrawl) |
+| [Swarmholler](https://openfree.tools/swarmholler) | Offline book and paper search with BitTorrent retrieval | 1.2K | — | [Website](https://github.com/emberian/swarmholler) · [GitHub](https://github.com/emberian/swarmholler) |
 
 <a id="category-document-parsing-ocr"></a>
 
