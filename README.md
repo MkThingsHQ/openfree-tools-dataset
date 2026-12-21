@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**633 projects · 83 subcategories · Synced daily**
+**641 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -197,6 +197,7 @@ No sponsors yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [VoiceStudio](https://openfree.tools/voicestudio) | Clone, design, dub, and transcribe voices locally | 131.5K | AGPL-3.0 | [Website](https://voicestudio.sh/) · [GitHub](https://github.com/debpalash/VoiceStudio) |
 | [Whisper](https://openfree.tools/whisper) | General-purpose speech recognition model | 109.6K | MIT | [Website](https://github.com/openai/whisper) · [GitHub](https://github.com/openai/whisper) |
 | [whisper.cpp](https://openfree.tools/whisper-cpp) | High-performance C/C++ inference for OpenAI Whisper | 53.9K | MIT | [Website](https://github.com/ggml-org/whisper.cpp) · [GitHub](https://github.com/ggml-org/whisper.cpp) |
 | [Handy](https://openfree.tools/handy) | Free, open source, offline speech-to-text for your desktop | 34.7K | MIT | [Website](https://handy.computer/) · [GitHub](https://github.com/cjpais/Handy) |
@@ -288,9 +289,11 @@ No published projects yet.
 | [OpenUU](https://openfree.tools/openuu) | Pull individual remote app windows onto your desktop | 1.0K | MIT | [Website](https://openuu.1kb.ren/) · [GitHub](https://github.com/onekb/OpenUU) |
 | [Rowel](https://openfree.tools/rowel) | Free, open-source, local-first secrets manager | 1.0K | GPL-3.0 | [Website](https://rowel.app/) · [GitHub](https://github.com/fwdai/rowel) |
 | [TubeHaus](https://openfree.tools/tubehaus) | YouTube without Google looking over your shoulder. | 1.0K | AGPL-3.0 | [Website](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
+| [iap2loc](https://openfree.tools/iap2loc) | Cross-platform iOS virtual location and route simulator | 0.9K | GPL-3.0 | [Website](https://github.com/D1ngtalk/iap2loc) · [GitHub](https://github.com/D1ngtalk/iap2loc) |
 | [TeleDrive](https://openfree.tools/teledrive) | A cloud drive in your own Telegram | 0.8K | Apache-2.0 | [Website](https://mahmud0808.github.io/TeleDrive/) · [GitHub](https://github.com/Mahmud0808/TeleDrive) |
 | [rustyfiles](https://openfree.tools/rustyfiles) | A fast file manager that never freezes | 0.6K | MIT | [Website](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | [Fresher](https://openfree.tools/fresher) | See what fills your developer Mac and reclaim space safely. | 0.5K | Apache-2.0 | [Website](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
+| [Walkthrough](https://openfree.tools/walkthrough) | Diagnose VR tracker drops from openhouse recordings | 0.0K | MIT | [Website](https://github.com/NexRushVr/walkthrough) · [GitHub](https://github.com/NexRushVr/walkthrough) |
 
 <a id="category-generative-media-design"></a>
 
@@ -460,6 +463,7 @@ No published projects yet.
 | [Grok Build](https://openfree.tools/grok-build) | SpaceXAI's coding agent harness and TUI | 27.1K | Apache-2.0 | [Website](https://github.com/xai-org/grok-build) · [GitHub](https://github.com/xai-org/grok-build) |
 | [Happy](https://openfree.tools/happy) | Remote control for Claude Code and Codex | 23.9K | MIT | [Website](https://happy.engineering/) · [GitHub](https://github.com/slopus/happy) |
 | [T3 Code](https://openfree.tools/t3-code) | The open-source control plane for coding agents. | 23.6K | MIT | [Website](https://t3.codes/) · [GitHub](https://github.com/pingdotgg/t3code) |
+| [jcode](https://openfree.tools/jcode) | High-performance Rust coding agents for parallel workflows | 23.1K | MIT | [Website](https://github.com/1jehuang/jcode) · [GitHub](https://github.com/1jehuang/jcode) |
 | [Elephant-Goldfish Model](https://openfree.tools/elephant-goldfish-model) | Design with context, review with fresh eyes | 18.6K | Apache-2.0 | [Website](https://egm.dev/) · [GitHub](https://github.com/google/elephant-goldfish-model) |
 | [Paseo](https://openfree.tools/paseo) | The control plane for coding agents | 18.6K | Other | [Website](https://paseo.sh/) · [GitHub](https://github.com/getpaseo/paseo) |
 | [OpenSRE](https://openfree.tools/opensre) | The open-source agent for CI/CD reliability. | 12.9K | Apache-2.0 | [Website](https://github.com/Tracer-Cloud/opensre) · [GitHub](https://github.com/Tracer-Cloud/opensre) |
@@ -544,6 +548,7 @@ No published projects yet.
 | [tuios](https://openfree.tools/tuios) | A terminal window manager for coding agents. | 5.9K | MIT | [Website](https://tuios.dev/) · [GitHub](https://github.com/Gaurav-Gosain/tuios) |
 | [rust-anything](https://openfree.tools/rust-anything) | Rewrite your app in Rust, one verified piece at a time. | 4.1K | MIT | [Website](https://www.npmjs.com/package/rust-anything) · [GitHub](https://github.com/erkamyaman/rust-anything) |
 | [Pebrel](https://openfree.tools/pebrel) | GPU-accelerated terminal and SSH workspace for AI CLI work | 3.5K | GPL-3.0 | [Website](https://github.com/Kuddev/pebrel) · [GitHub](https://github.com/Kuddev/pebrel) |
+| [Tern](https://openfree.tools/tern) | A Rust native workspace that goes anywhere you do. | 1.8K | MIT | [Website](https://stencil.so/tern) · [GitHub](https://github.com/stencil-hq/tern) |
 | [cf](https://openfree.tools/cf) | The agentic CLI for the entire Cloudflare API | 0.6K | Apache-2.0 | [Website](https://github.com/cloudflare/cf) · [GitHub](https://github.com/cloudflare/cf) |
 
 <a id="category-gaming-tools-modding"></a>
@@ -942,7 +947,6 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [vLLM](https://openfree.tools/vllm) | Easy, fast, and cost-efficient LLM serving for everyone. | 94.2K | Apache-2.0 | [Website](https://vllm.ai/) · [GitHub](https://github.com/vllm-project/vllm) |
-| [DwarfStar](https://openfree.tools/dwarfstar) | Local inference engine for DeepSeek, GLM, and Qwen | 24.0K | MIT | [Website](https://github.com/antirez/ds4) · [GitHub](https://github.com/antirez/ds4) |
 | [DeepInfer](https://openfree.tools/deepinfer) | High-performance inference framework for DeepSeek models | 7.9K | Apache-2.0 | [Website](https://github.com/deepseek-ai/DeepInfer) · [GitHub](https://github.com/deepseek-ai/DeepInfer) |
 | [vLLM Ascend Plugin](https://openfree.tools/vllm-ascend) | Community hardware plugin for vLLM on Ascend NPU | 3.3K | Apache-2.0 | [Website](https://github.com/vllm-project/vllm-ascend) · [GitHub](https://github.com/vllm-project/vllm-ascend) |
 | [TrnRT](https://openfree.tools/trnrt) | Open LLM inference engine for AWS Trainium | 1.6K | Apache-2.0 | [Website](https://osp.fyi/trnrt) · [GitHub](https://github.com/RunanywhereAI/trnrt) |
@@ -1263,6 +1267,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [Game-Anything](https://openfree.tools/game-anything) | Play Games. Learn Anything | 8.4K | MIT | [Website](https://agx.cool/) · [GitHub](https://github.com/HKUDS/Game-Anything) |
+| [Magic English Buddy](https://openfree.tools/magic-english-buddy) | Offline-first English reading companion for children | 0.9K | Other | [Website](https://xckevin.github.io/magic-english-buddy/) · [GitHub](https://github.com/xckevin/magic-english-buddy) |
 | [Vibe Learning](https://openfree.tools/vibe-learning) | AI explains and draws the concepts you want to learn | 0.8K | MIT | [Website](https://github.com/Tasihi89/vibe-learning) · [GitHub](https://github.com/Tasihi89/vibe-learning) |
 
 <a id="category-jobs-recruiting"></a>
@@ -1284,6 +1289,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [CosmoEdge](https://openfree.tools/cosmoedge) | Turn video into actionable events at the edge. | 2.3K | Apache-2.0 | [Website](https://www.cosmowander.ai/) · [GitHub](https://github.com/cosmo-wander-ai/cosmo-edge) |
+| [openhouse](https://openfree.tools/openhouse) | Open source SteamVR Lighthouse driver replacement | 0.5K | MIT | [Website](https://github.com/YusufOzmen01/openhouse) · [GitHub](https://github.com/YusufOzmen01/openhouse) |
 
 <a id="category-segmentation-image-understanding"></a>
 
@@ -1318,6 +1324,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [RuView](https://openfree.tools/ruview) | WiFi sensing for pose, vitals, and presence | 100.6K | MIT | [Website](https://github.com/ruvnet/RuView) · [GitHub](https://github.com/ruvnet/RuView) |
+| [DwarfStar](https://openfree.tools/dwarfstar) | Local inference engine for Metal, CUDA, and ROCm | 25.0K | MIT | [Website](https://github.com/antirez/ds4) · [GitHub](https://github.com/antirez/ds4) |
 | [WebLLM](https://openfree.tools/webllm) | High-performance in-browser LLM inference engine | 19.3K | Apache-2.0 | [Website](https://webllm.mlc.ai/) · [GitHub](https://github.com/mlc-ai/web-llm) |
 | [FreeToken](https://openfree.tools/freetoken) | Datacenter-scale MoE model serving on your desktop | 15.1K | Apache-2.0 | [Website](https://github.com/FlashML-org/FreeToken) · [GitHub](https://github.com/FlashML-org/FreeToken) |
 | [Magnitude](https://openfree.tools/magnitude) | Run open models on the hardware you already own | 11.2K | Apache-2.0 | [Website](https://github.com/magnitudedev/magnitude) · [GitHub](https://github.com/magnitudedev/magnitude) |
@@ -1348,6 +1355,7 @@ No published projects yet.
 | [ADR](https://openfree.tools/adr) | Enterprise security for AI agents | 2.1K | Apache-2.0 | [Website](https://arxiv.org/abs/2605.17380) · [GitHub](https://github.com/uber/ADR) |
 | [Anneal](https://openfree.tools/anneal) | Formal verification for Rust programs in Lean 4 | 1.6K | Apache-2.0 | [Website](https://anneal.rs/) · [GitHub](https://github.com/google/anneal) |
 | [OpenHack](https://openfree.tools/openhack) | Always on AI Security Engineer. | 1.5K | AGPL-3.0 | [Website](https://openhack.com/) · [GitHub](https://github.com/openhackai/OpenHack) |
+| [Kuna](https://openfree.tools/kuna) | An agent-first decompiler built for and refined by agents. | 1.3K | Apache-2.0 | [Website](http://kuna.noelo.org/) · [GitHub](https://github.com/Noelo-Lab/kuna) |
 | [ArtexPot](https://openfree.tools/artexpot) | Honeypots that hack the hacking agent back | 1.0K | Other | [Website](https://osp.fyi/artexpot) · [GitHub](https://github.com/NebuSec/ArtexPot) |
 | [ZeroLeaks](https://openfree.tools/zeroleaks) | Continuous red teaming for AI agents | 0.7K | Other | [Website](https://zeroleaks.ai/) · [GitHub](https://github.com/ZeroLeaks/zeroleaks) |
 

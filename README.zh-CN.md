@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**633 个项目 · 83 个二级分类 · 每日同步**
+**641 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -196,6 +196,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [VoiceStudio](https://openfree.tools/zh/voicestudio) | 本地完成语音克隆、设计、配音与转录 | 131.5K | AGPL-3.0 | [官网](https://voicestudio.sh/) · [GitHub](https://github.com/debpalash/VoiceStudio) |
 | [Whisper](https://openfree.tools/zh/whisper) | 通用语音识别模型 | 109.6K | MIT | [官网](https://github.com/openai/whisper) · [GitHub](https://github.com/openai/whisper) |
 | [whisper.cpp](https://openfree.tools/zh/whisper-cpp) | OpenAI Whisper 模型的高性能 C/C++ 推理实现 | 53.9K | MIT | [官网](https://github.com/ggml-org/whisper.cpp) · [GitHub](https://github.com/ggml-org/whisper.cpp) |
 | [Handy](https://openfree.tools/zh/handy) | 免费开源的离线桌面语音转文字工具 | 34.7K | MIT | [官网](https://handy.computer/) · [GitHub](https://github.com/cjpais/Handy) |
@@ -287,9 +288,11 @@
 | [OpenUU](https://openfree.tools/zh/openuu) | 把远端单个应用窗口直接拉到本地桌面 | 1.0K | MIT | [官网](https://openuu.1kb.ren/) · [GitHub](https://github.com/onekb/OpenUU) |
 | [Rowel](https://openfree.tools/zh/rowel) | 免费开源的本地优先密码与机密管理器 | 1.0K | GPL-3.0 | [官网](https://rowel.app/) · [GitHub](https://github.com/fwdai/rowel) |
 | [TubeHaus](https://openfree.tools/zh/tubehaus) | 自托管 YouTube 客户端，无需 Google 账户 | 1.0K | AGPL-3.0 | [官网](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
+| [iap2loc](https://openfree.tools/zh/iap2loc) | 跨平台 iOS 虚拟定位与路径模拟工具 | 0.9K | GPL-3.0 | [官网](https://github.com/D1ngtalk/iap2loc) · [GitHub](https://github.com/D1ngtalk/iap2loc) |
 | [TeleDrive](https://openfree.tools/zh/teledrive) | 把私有 Telegram 频道变成个人云盘 | 0.8K | Apache-2.0 | [官网](https://mahmud0808.github.io/TeleDrive/) · [GitHub](https://github.com/Mahmud0808/TeleDrive) |
 | [rustyfiles](https://openfree.tools/zh/rustyfiles) | 永不卡顿的快速文件管理器 | 0.6K | MIT | [官网](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | [Fresher](https://openfree.tools/zh/fresher) | 看清开发者 Mac 的空间去向，安全回收 | 0.5K | Apache-2.0 | [官网](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
+| [Walkthrough](https://openfree.tools/zh/walkthrough) | 分析 openhouse 录制，定位 VR 追踪器掉追踪原因 | 0.0K | MIT | [官网](https://github.com/NexRushVr/walkthrough) · [GitHub](https://github.com/NexRushVr/walkthrough) |
 
 <a id="category-generative-media-design"></a>
 
@@ -459,6 +462,7 @@
 | [Grok Build](https://openfree.tools/zh/grok-build) | SpaceXAI 的编码代理框架与 TUI | 27.1K | Apache-2.0 | [官网](https://github.com/xai-org/grok-build) · [GitHub](https://github.com/xai-org/grok-build) |
 | [Happy](https://openfree.tools/zh/happy) | Claude Code 与 Codex 的远程控制 | 23.9K | MIT | [官网](https://happy.engineering/) · [GitHub](https://github.com/slopus/happy) |
 | [T3 Code](https://openfree.tools/zh/t3-code) | 面向编码代理的开源控制平面 | 23.6K | MIT | [官网](https://t3.codes/) · [GitHub](https://github.com/pingdotgg/t3code) |
+| [jcode](https://openfree.tools/zh/jcode) | 面向并行工作流的高性能 Rust 编码智能体 | 23.1K | MIT | [官网](https://github.com/1jehuang/jcode) · [GitHub](https://github.com/1jehuang/jcode) |
 | [Elephant-Goldfish Model](https://openfree.tools/zh/elephant-goldfish-model) | 用上下文设计，用全新视角评审 | 18.6K | Apache-2.0 | [官网](https://egm.dev/) · [GitHub](https://github.com/google/elephant-goldfish-model) |
 | [Paseo](https://openfree.tools/zh/paseo) | 编码代理的控制平面 | 18.6K | Other | [官网](https://paseo.sh/) · [GitHub](https://github.com/getpaseo/paseo) |
 | [OpenSRE](https://openfree.tools/zh/opensre) | 面向 CI/CD 可靠性的开源智能体 | 12.9K | Apache-2.0 | [官网](https://github.com/Tracer-Cloud/opensre) · [GitHub](https://github.com/Tracer-Cloud/opensre) |
@@ -543,6 +547,7 @@
 | [tuios](https://openfree.tools/zh/tuios) | 面向编码代理的终端窗口管理器。 | 5.9K | MIT | [官网](https://tuios.dev/) · [GitHub](https://github.com/Gaurav-Gosain/tuios) |
 | [rust-anything](https://openfree.tools/zh/rust-anything) | 用 Rust 逐步重写应用，每一块都经过验证。 | 4.1K | MIT | [官网](https://www.npmjs.com/package/rust-anything) · [GitHub](https://github.com/erkamyaman/rust-anything) |
 | [Pebrel](https://openfree.tools/zh/pebrel) | 面向 AI CLI 的 GPU 加速终端与 SSH 工作台 | 3.5K | GPL-3.0 | [官网](https://github.com/Kuddev/pebrel) · [GitHub](https://github.com/Kuddev/pebrel) |
+| [Tern](https://openfree.tools/zh/tern) | 随你而行的 Rust 原生工作区 | 1.8K | MIT | [官网](https://stencil.so/tern) · [GitHub](https://github.com/stencil-hq/tern) |
 | [cf](https://openfree.tools/zh/cf) | 面向整个 Cloudflare API 的智能体 CLI | 0.6K | Apache-2.0 | [官网](https://github.com/cloudflare/cf) · [GitHub](https://github.com/cloudflare/cf) |
 
 <a id="category-gaming-tools-modding"></a>
@@ -941,7 +946,6 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [vLLM](https://openfree.tools/zh/vllm) | 面向所有人，简单、快速且经济高效的 LLM 服务。 | 94.2K | Apache-2.0 | [官网](https://vllm.ai/) · [GitHub](https://github.com/vllm-project/vllm) |
-| [DwarfStar](https://openfree.tools/zh/dwarfstar) | 面向消费级硬件的精选大模型本地推理引擎 | 24.0K | MIT | [官网](https://github.com/antirez/ds4) · [GitHub](https://github.com/antirez/ds4) |
 | [DeepInfer](https://openfree.tools/zh/deepinfer) | 面向 DeepSeek 模型的高性能大规模推理框架 | 7.9K | Apache-2.0 | [官网](https://github.com/deepseek-ai/DeepInfer) · [GitHub](https://github.com/deepseek-ai/DeepInfer) |
 | [vLLM Ascend Plugin](https://openfree.tools/zh/vllm-ascend) | 适用于华为昇腾 NPU 的 vLLM 社区硬件插件 | 3.3K | Apache-2.0 | [官网](https://github.com/vllm-project/vllm-ascend) · [GitHub](https://github.com/vllm-project/vllm-ascend) |
 | [TrnRT](https://openfree.tools/zh/trnrt) | AWS Trainium 上的开放 LLM 推理引擎 | 1.6K | Apache-2.0 | [官网](https://osp.fyi/trnrt) · [GitHub](https://github.com/RunanywhereAI/trnrt) |
@@ -1262,6 +1266,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [Game-Anything](https://openfree.tools/zh/game-anything) | 玩游戏，学万物 | 8.4K | MIT | [官网](https://agx.cool/) · [GitHub](https://github.com/HKUDS/Game-Anything) |
+| [Magic English Buddy](https://openfree.tools/zh/magic-english-buddy) | 离线优先的儿童英语阅读学习伙伴 | 0.9K | Other | [官网](https://xckevin.github.io/magic-english-buddy/) · [GitHub](https://github.com/xckevin/magic-english-buddy) |
 | [Vibe Learning](https://openfree.tools/zh/vibe-learning) | 让 AI 边讲边画，把想学的概念画成图 | 0.8K | MIT | [官网](https://github.com/Tasihi89/vibe-learning) · [GitHub](https://github.com/Tasihi89/vibe-learning) |
 
 <a id="category-jobs-recruiting"></a>
@@ -1283,6 +1288,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [CosmoEdge](https://openfree.tools/zh/cosmoedge) | 将视频转化为边缘侧可执行事件 | 2.3K | Apache-2.0 | [官网](https://www.cosmowander.ai/) · [GitHub](https://github.com/cosmo-wander-ai/cosmo-edge) |
+| [openhouse](https://openfree.tools/zh/openhouse) | 开源 SteamVR Lighthouse 驱动替代方案 | 0.5K | MIT | [官网](https://github.com/YusufOzmen01/openhouse) · [GitHub](https://github.com/YusufOzmen01/openhouse) |
 
 <a id="category-segmentation-image-understanding"></a>
 
@@ -1317,6 +1323,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [RuView](https://openfree.tools/zh/ruview) | 用 WiFi 感知姿态、生命体征与在场状态 | 100.6K | MIT | [官网](https://github.com/ruvnet/RuView) · [GitHub](https://github.com/ruvnet/RuView) |
+| [DwarfStar](https://openfree.tools/zh/dwarfstar) | 面向 Metal、CUDA 和 ROCm 的本地推理引擎 | 25.0K | MIT | [官网](https://github.com/antirez/ds4) · [GitHub](https://github.com/antirez/ds4) |
 | [WebLLM](https://openfree.tools/zh/webllm) | 高性能浏览器内大语言模型推理引擎 | 19.3K | Apache-2.0 | [官网](https://webllm.mlc.ai/) · [GitHub](https://github.com/mlc-ai/web-llm) |
 | [FreeToken](https://openfree.tools/zh/freetoken) | 在桌面端提供数据中心级 MoE 模型服务 | 15.1K | Apache-2.0 | [官网](https://github.com/FlashML-org/FreeToken) · [GitHub](https://github.com/FlashML-org/FreeToken) |
 | [Magnitude](https://openfree.tools/zh/magnitude) | 在现有硬件上运行强大的开放模型 | 11.2K | Apache-2.0 | [官网](https://github.com/magnitudedev/magnitude) · [GitHub](https://github.com/magnitudedev/magnitude) |
@@ -1347,6 +1354,7 @@
 | [ADR](https://openfree.tools/zh/adr) | 企业 AI 代理安全防护 | 2.1K | Apache-2.0 | [官网](https://arxiv.org/abs/2605.17380) · [GitHub](https://github.com/uber/ADR) |
 | [Anneal](https://openfree.tools/zh/anneal) | 基于 Lean 4 的 Rust 程序形式化验证框架 | 1.6K | Apache-2.0 | [官网](https://anneal.rs/) · [GitHub](https://github.com/google/anneal) |
 | [OpenHack](https://openfree.tools/zh/openhack) | 全天候 AI 安全工程师 | 1.5K | AGPL-3.0 | [官网](https://openhack.com/) · [GitHub](https://github.com/openhackai/OpenHack) |
+| [Kuna](https://openfree.tools/zh/kuna) | 面向智能体、可由智能体持续改进的反编译器。 | 1.3K | Apache-2.0 | [官网](http://kuna.noelo.org/) · [GitHub](https://github.com/Noelo-Lab/kuna) |
 | [ArtexPot](https://openfree.tools/zh/artexpot) | 反向攻陷攻击型 AI 代理的蜜罐 | 1.0K | Other | [官网](https://osp.fyi/artexpot) · [GitHub](https://github.com/NebuSec/ArtexPot) |
 | [ZeroLeaks](https://openfree.tools/zh/zeroleaks) | 面向 AI 智能体的持续红队测试 | 0.7K | Other | [官网](https://zeroleaks.ai/) · [GitHub](https://github.com/ZeroLeaks/zeroleaks) |
 
