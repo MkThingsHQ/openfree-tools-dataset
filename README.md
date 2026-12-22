@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**641 projects · 83 subcategories · Synced daily**
+**649 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -283,6 +283,7 @@ No published projects yet.
 | [MacPacker](https://openfree.tools/macpacker) | Browse archives like folders on macOS | 1.7K | GPL-3.0 | [Website](https://macpacker.app/) · [GitHub](https://github.com/MacPacker/MacPacker) |
 | [Prism](https://openfree.tools/prism) | Fast, free, open-source download manager | 1.7K | MIT | [Website](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
 | [FlowVision](https://openfree.tools/flowvision) | Open-source media browser for macOS | 1.5K | GPL-3.0 | [Website](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
+| [Maglev](https://openfree.tools/maglev) | Download videos, files and torrents on Android | 1.4K | GPL-3.0 | [Website](https://harshdayal.dev/maglev) · [GitHub](https://github.com/Kaos599/Maglev) |
 | [wasmdroid](https://openfree.tools/wasmdroid) | Android 17 running entirely in a browser tab | 1.2K | MIT | [Website](https://wasmdroid.dev/) · [GitHub](https://github.com/Aditya1404Sal/wasmdroid) |
 | [Raven](https://openfree.tools/raven-2) | A Windows your apps recognize. | 1.1K | Other | [Website](https://osp.fyi/raven) · [GitHub](https://github.com/mirkobrombin/raven) |
 | [Reims-Go](https://openfree.tools/reims-go) | GPU-accelerated macOS virtual machines for Windows | 1.0K | Apache-2.0 | [Website](https://github.com/Nwflower/Reims-Go) · [GitHub](https://github.com/Nwflower/Reims-Go) |
@@ -340,6 +341,7 @@ No published projects yet.
 | [HyperFrames](https://openfree.tools/hyperframes) | Write HTML. Render video. Built for agents. | 59.2K | Apache-2.0 | [Website](https://hyperframes.dev/) · [GitHub](https://github.com/heygen-com/hyperframes) |
 | [brag](https://openfree.tools/brag) | Turn your project into a 20-second launch video | 18.5K | MIT | [Website](https://latent-spaces.github.io/brag/) · [GitHub](https://github.com/latent-spaces/brag) |
 | [OpenMotion](https://openfree.tools/openmotion) | Recreate reference videos with your own agent and brand kit | 15.6K | Apache-2.0 | [Website](https://osp.fyi/openmotion) · [GitHub](https://github.com/nexu-io/openmotion) |
+| [Cinetic](https://openfree.tools/cinetic) | Motion design from code, directed by your coding agent. | 8.9K | MIT | [Website](https://github.com/Leonxlnx/cinetic) · [GitHub](https://github.com/Leonxlnx/cinetic) |
 | [OpenFilm](https://openfree.tools/openfilm) | The open source AI video agent. | 6.1K | MIT | [Website](https://openfilm.dev/) · [GitHub](https://github.com/openfilm/openfilm) |
 | [AI Short Video Factory](https://openfree.tools/ai-short-video-factory) | Create more. Edit less. | 5.8K | AGPL-3.0 | [Website](https://short-video-factory.yils.blog/) · [GitHub](https://github.com/YILS-LIN/short-video-factory) |
 | [fframes](https://openfree.tools/fframes) | Render videos from Rust code, one SVG frame at a time | 5.2K | MIT | [Website](https://osp.fyi/fframes) · [GitHub](https://github.com/dmtrKovalenko/fframes) |
@@ -386,6 +388,7 @@ No published projects yet.
 | [Spotube](https://openfree.tools/spotube) | Open-source cross-platform music streaming app | 51.2K | AGPL-3.0 | [Website](https://spotube.org/) · [GitHub](https://github.com/team-spotube/spotube) |
 | [Coda](https://openfree.tools/coda) | Good music, no walls. | 1.4K | AGPL-3.0 | [Website](https://wow-caicai.github.io/Coda/) · [GitHub](https://github.com/Wow-CaiCai/Coda) |
 | [Walzer](https://openfree.tools/walzer) | The three.js of audio for AI-first songwriting | 0.7K | MIT | [Website](https://dominikscholz.github.io/walzer/) · [GitHub](https://github.com/DominikScholz/walzer) |
+| [DeFormer](https://openfree.tools/deformer) | Latent-based music source separation into 12 stems | 0.6K | Other | [Website](https://github.com/facebookresearch/DeFormer) · [GitHub](https://github.com/facebookresearch/DeFormer) |
 
 <a id="category-3d-generation-design"></a>
 
@@ -400,6 +403,7 @@ No published projects yet.
 | [OpenMVS](https://openfree.tools/openmvs) | Multi-View Stereo reconstruction to textured 3D mesh | 4.2K | AGPL-3.0 | [Website](https://osp.fyi/openmvs) · [GitHub](https://github.com/cdcseacave/openMVS) |
 | [GNM](https://openfree.tools/gnm) | The blueprint of digital humans | 3.0K | Apache-2.0 | [Website](https://github.com/google/GNM) · [GitHub](https://github.com/google/GNM) |
 | [Humanoit](https://openfree.tools/humanoit) | Shape, dress and animate 3D characters in your browser. | 2.4K | MIT | [Website](https://humanoit.dev/) · [GitHub](https://github.com/azakhary/humanoit) |
+| [Gaussian Splat Lite](https://openfree.tools/gaussian-splat-lite) | Three.js 3D Gaussian Splatting with WebGPU and streaming | 1.0K | Apache-2.0 | [Website](https://gaussian-splat-lite.vercel.app/) · [GitHub](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite) |
 | [mcp-for-blender-pro](https://openfree.tools/mcp-for-blender-pro) | AI assistant and MCP server for Blender | 1.0K | MIT | [Website](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 
 <a id="category-avatars-digital-humans"></a>
@@ -608,6 +612,7 @@ No published projects yet.
 | [Omnigent](https://openfree.tools/omnigent) | The open-source meta-harness for all your AI agents. | 10.2K | Apache-2.0 | [Website](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
 | [Decepticon](https://openfree.tools/decepticon) | Autonomous red team agent for security research | 7.3K | Apache-2.0 | [Website](https://github.com/BitterSecurity/Decepticon) · [GitHub](https://github.com/BitterSecurity/Decepticon) |
 | [Oh My Hermes](https://openfree.tools/oh-my-hermes) | The ultrawork agent with AI coworkers wired into you. | 6.6K | MIT | [Website](https://omher.app/) · [GitHub](https://github.com/rlaope/oh-my-hermes) |
+| [NVIDIA-Labs Open Computer Agent (NOCA)](https://openfree.tools/nvidia-labs-open-computer-agent-noca) | Computer-use automation for desktop, browser, and terminal | 6.5K | Apache-2.0 | [Website](https://docs.nvidia.com/noca/docs/overview) · [GitHub](https://github.com/NVIDIA/NOCA) |
 | [TrueForge](https://openfree.tools/trueforge) | Open-source runtime for turning LLMs into agents | 6.3K | MIT | [Website](https://trueforge.dev/) · [GitHub](https://github.com/truefoundry/trueforge) |
 | [Rivet](https://openfree.tools/rivet) | The orchestrator for agentic workloads. | 6.2K | Apache-2.0 | [Website](https://www.rivet.dev/) · [GitHub](https://github.com/rivet-dev/rivet) |
 | [Raven](https://openfree.tools/raven) | A self-evolving multi-agent orchestration ecosystem | 5.9K | Apache-2.0 | [Website](https://raven.evermind.ai/) · [GitHub](https://github.com/EverMind-AI/Raven) |
@@ -779,11 +784,13 @@ No published projects yet.
 | [boss-agent-cli](https://openfree.tools/boss-agent-cli) | BOSS Zhipin CLI for humans and AI agents | 2.2K | MIT | [Website](https://can4hou6joeng4.github.io/boss-agent-cli/) · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) |
 | [GitLab MCP Server](https://openfree.tools/gitlab-mcp-server) | MCP server for GitLab projects, MRs, issues, and pipelines | 2.1K | MIT | [Website](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |
 | [earshot](https://openfree.tools/earshot) | Ears for coding agents: hear, review and make sound | 1.9K | MIT | [Website](https://github.com/Leonxlnx/earshot) · [GitHub](https://github.com/Leonxlnx/earshot) |
+| [Open Artifacts](https://openfree.tools/open-artifacts) | Live, editable, commentable artifacts for any coding agent. | 1.9K | Apache-2.0 | [Website](https://open-artifacts.ai/) · [GitHub](https://github.com/openartifactsai/open-artifacts) |
 | [Open Ontologies](https://openfree.tools/open-ontologies) | Plan ontology changes and prove every consequence. | 1.8K | MIT | [Website](https://tesseractsemantics.com/) · [GitHub](https://github.com/fabio-rovai/open-ontologies) |
 | [WebBrain](https://openfree.tools/webbrain) | Open-source AI browser agent with your choice of LLM | 1.8K | Other | [Website](https://osp.fyi/webbrain) · [GitHub](https://github.com/webbrain-one/webbrain) |
 | [Pinky](https://openfree.tools/pinky) | Let AI agents use your phone, with you in the loop. | 1.6K | Apache-2.0 | [Website](https://github.com/DIYgod/pinky) · [GitHub](https://github.com/DIYgod/pinky) |
 | [Captae](https://openfree.tools/captae) | Local media downloader and library with MCP access | 1.4K | AGPL-3.0 | [Website](https://github.com/sol1560/Captae) · [GitHub](https://github.com/sol1560/Captae) |
 | [矩媒 MatrixMedia](https://openfree.tools/matrixmedia) | Multi-platform video publishing for account matrices | 1.3K | GPL-2.0 | [Website](https://hanliang97.github.io/MatrixMedia/) · [GitHub](https://github.com/hanliang97/MatrixMedia) |
+| [Knolo](https://openfree.tools/knolo-core) | Portable, verifiable knowledge infrastructure for AI | 1.2K | Apache-2.0 | [Website](https://github.com/HiveForensics-AI/knolo-core) · [GitHub](https://github.com/HiveForensics-AI/knolo-core) |
 | [Pomerado](https://openfree.tools/pomerado) | Turn any website into an API or MCP in minutes | 1.1K | MIT | [Website](https://github.com/Pomerado/pomerado) · [GitHub](https://github.com/Pomerado/pomerado) |
 | [rust-blender-mcp](https://openfree.tools/rust-blender-mcp) | Blender MCP in Rust with faster tool calls | 1.1K | Apache-2.0 | [Website](https://github.com/EL4CTEO/rust-blender-mcp) · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) |
 | [mcp-for-blender-pro](https://openfree.tools/mcp-for-blender-pro) | AI assistant and MCP server for Blender | 1.0K | MIT | [Website](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
@@ -1349,6 +1356,7 @@ No published projects yet.
 | [promptfoo](https://openfree.tools/promptfoo) | Automated testing and red teaming for LLM apps | 26.1K | MIT | [Website](https://github.com/promptfoo/promptfoo) · [GitHub](https://github.com/promptfoo/promptfoo) |
 | [SkillSpector](https://openfree.tools/skillspector) | Scan AI agent skills for security risks before installation | 21.8K | Apache-2.0 | [Website](https://github.com/NVIDIA/SkillSpector) · [GitHub](https://github.com/NVIDIA/SkillSpector) |
 | [HackBrowserData](https://openfree.tools/hackbrowserdata) | Decrypt and export browser data for security research | 14.8K | MIT | [Website](https://osp.fyi/hackbrowserdata) · [GitHub](https://github.com/moonD4rk/HackBrowserData) |
+| [garak](https://openfree.tools/garak) | LLM vulnerability scanner for generative AI red-teaming | 11.9K | Apache-2.0 | [Website](https://discord.gg/uVch4puUCs) · [GitHub](https://github.com/NVIDIA/garak) |
 | [Codex Security](https://openfree.tools/codex-security) | Find, validate, and fix security vulnerabilities in code | 11.4K | Apache-2.0 | [Website](https://github.com/openai/codex-security) · [GitHub](https://github.com/openai/codex-security) |
 | [ARTEX](https://openfree.tools/artex) | Autonomous pentesting that keeps its receipts. | 10.3K | AGPL-3.0 | [Website](https://osp.fyi/artex) · [GitHub](https://github.com/BaaRai/ARTEX) |
 | [Pentest Swarm AI](https://openfree.tools/pentest-swarm-ai) | It doesn't just scan. It exploits — and proves it. | 3.7K | AGPL-3.0 | [Website](https://armur.ai/open-source) · [GitHub](https://github.com/Armur-Ai/Pentest-Swarm-AI) |
