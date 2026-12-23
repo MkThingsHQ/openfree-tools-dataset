@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**649 个项目 · 83 个二级分类 · 每日同步**
+**651 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -476,6 +476,7 @@
 | [OpenRig](https://openfree.tools/zh/openrig) | 在你自己的机器上运行持久的编程智能体团队 | 8.2K | Apache-2.0 | [官网](https://openrig.dev/) · [GitHub](https://github.com/mvschwarz/openrig) |
 | [ZCode](https://openfree.tools/zh/zcode) | 面向复杂目标的多智能体 AI 编程工作台 | 8.1K | Apache-2.0 | [官网](https://zcode.z.ai/) · [GitHub](https://github.com/zai-org/ZCode) |
 | [PI-Desktop](https://openfree.tools/zh/pi-desktop) | 面向 AI 智能体的模块化桌面工作区 | 7.9K | LGPL-3.0 | [官网](https://pi-docs.aiuo.net/) · [GitHub](https://github.com/vastsa/PI-Desktop) |
+| [Reverse API Engineer](https://openfree.tools/zh/reverse-api-engineer) | 将网站转化为类型化 API 客户端。 | 7.8K | MIT | [官网](https://github.com/kalil0321/reverse-api-engineer) · [GitHub](https://github.com/kalil0321/reverse-api-engineer) |
 | [Coucou](https://openfree.tools/zh/coucou) | 住在刘海或屏幕顶部的迷你伙伴 | 6.8K | MIT | [官网](https://louis-cfm.github.io/coucou/) · [GitHub](https://github.com/Louis-CFM/coucou) |
 | [TokenEconomizer](https://openfree.tools/zh/tokeneconomizer) | 面向编码代理的经验驱动黑盒成本控制 | 5.9K | Apache-2.0 | [官网](https://github.com/microsoft/TokenEconomizer) · [GitHub](https://github.com/microsoft/TokenEconomizer) |
 | [magpie](https://openfree.tools/zh/magpie) | 所有 agent 的模型，集中一处 | 3.9K | MIT | [官网](https://usemagpie.ai/) · [GitHub](https://github.com/yetone/magpie) |
@@ -1185,6 +1186,7 @@
 | [Postal](https://openfree.tools/zh/postal) | 用于安装和运行 Postal 的工具集 | 17.0K | MIT | [官网](https://postalserver.io/) · [GitHub](https://github.com/postalserver/postal) |
 | [Kiri](https://openfree.tools/zh/kiri) | 轻量快速的 Docker 兼容容器运行时 | 14.5K | Apache-2.0 | [官网](https://runkiri.com/) · [GitHub](https://github.com/libracoder/kiri) |
 | [FlashMLA](https://openfree.tools/zh/flashmla) | 面向 DeepSeek 推理的优化注意力算子 | 13.1K | MIT | [官网](https://github.com/deepseek-ai/FlashMLA) · [GitHub](https://github.com/deepseek-ai/FlashMLA) |
+| [3FS](https://openfree.tools/zh/3fs) | 面向 AI 训练与推理的高性能分布式文件系统 | 12.1K | MIT | [官网](https://github.com/deepseek-ai/3FS) · [GitHub](https://github.com/deepseek-ai/3FS) |
 | [CUDA Rust](https://openfree.tools/zh/cuda-rust) | NVIDIA 面向 Rust 的 CUDA 平台 | 3.9K | Apache-2.0 | [官网](https://nvidia.github.io/cuda-rust/) · [GitHub](https://github.com/NVIDIA/cuda-rust) |
 | [NVIDIA Kubernetes Engine](https://openfree.tools/zh/nvke) | 面向 NVIDIA GPU 基础设施的托管 Kubernetes | 0.6K | Apache-2.0 | [官网](https://github.com/dsx-ai-factory/nvke) · [GitHub](https://github.com/dsx-ai-factory/nvke) |
 | [OpenOrange](https://openfree.tools/zh/open-orange) | 随处运行 Cloudflare Workers。 | 0.3K | Apache-2.0 | [官网](https://github.com/rivet-dev/open-orange) · [GitHub](https://github.com/rivet-dev/open-orange) |

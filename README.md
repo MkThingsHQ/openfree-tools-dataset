@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**649 projects · 83 subcategories · Synced daily**
+**651 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -477,6 +477,7 @@ No published projects yet.
 | [OpenRig](https://openfree.tools/openrig) | Persistent teams of coding agents on your own machine | 8.2K | Apache-2.0 | [Website](https://openrig.dev/) · [GitHub](https://github.com/mvschwarz/openrig) |
 | [ZCode](https://openfree.tools/zcode) | AI coding harness for complex goals with multiple agents | 8.1K | Apache-2.0 | [Website](https://zcode.z.ai/) · [GitHub](https://github.com/zai-org/ZCode) |
 | [PI-Desktop](https://openfree.tools/pi-desktop) | A modular desktop workspace for AI agents | 7.9K | LGPL-3.0 | [Website](https://pi-docs.aiuo.net/) · [GitHub](https://github.com/vastsa/PI-Desktop) |
+| [Reverse API Engineer](https://openfree.tools/reverse-api-engineer) | Turn websites into typed API clients. | 7.8K | MIT | [Website](https://github.com/kalil0321/reverse-api-engineer) · [GitHub](https://github.com/kalil0321/reverse-api-engineer) |
 | [Coucou](https://openfree.tools/coucou) | A tiny friend that lives in your notch | 6.8K | MIT | [Website](https://louis-cfm.github.io/coucou/) · [GitHub](https://github.com/Louis-CFM/coucou) |
 | [TokenEconomizer](https://openfree.tools/tokeneconomizer) | Experience-driven cost control for coding agents | 5.9K | Apache-2.0 | [Website](https://github.com/microsoft/TokenEconomizer) · [GitHub](https://github.com/microsoft/TokenEconomizer) |
 | [magpie](https://openfree.tools/magpie) | Every agent's model. One place. | 3.9K | MIT | [Website](https://usemagpie.ai/) · [GitHub](https://github.com/yetone/magpie) |
@@ -1186,6 +1187,7 @@ No published projects yet.
 | [Postal](https://openfree.tools/postal) | Tools for installing and running Postal | 17.0K | MIT | [Website](https://postalserver.io/) · [GitHub](https://github.com/postalserver/postal) |
 | [Kiri](https://openfree.tools/kiri) | A small, fast Docker-compatible container runtime | 14.5K | Apache-2.0 | [Website](https://runkiri.com/) · [GitHub](https://github.com/libracoder/kiri) |
 | [FlashMLA](https://openfree.tools/flashmla) | Optimized attention kernels for DeepSeek inference | 13.1K | MIT | [Website](https://github.com/deepseek-ai/FlashMLA) · [GitHub](https://github.com/deepseek-ai/FlashMLA) |
+| [3FS](https://openfree.tools/3fs) | High-performance distributed file system for AI workloads | 12.1K | MIT | [Website](https://github.com/deepseek-ai/3FS) · [GitHub](https://github.com/deepseek-ai/3FS) |
 | [CUDA Rust](https://openfree.tools/cuda-rust) | NVIDIA's CUDA platform for Rust | 3.9K | Apache-2.0 | [Website](https://nvidia.github.io/cuda-rust/) · [GitHub](https://github.com/NVIDIA/cuda-rust) |
 | [NVIDIA Kubernetes Engine](https://openfree.tools/nvke) | Managed Kubernetes for NVIDIA GPU infrastructure | 0.6K | Apache-2.0 | [Website](https://github.com/dsx-ai-factory/nvke) · [GitHub](https://github.com/dsx-ai-factory/nvke) |
 | [OpenOrange](https://openfree.tools/open-orange) | Run Cloudflare Workers anywhere. | 0.3K | Apache-2.0 | [Website](https://github.com/rivet-dev/open-orange) · [GitHub](https://github.com/rivet-dev/open-orange) |
