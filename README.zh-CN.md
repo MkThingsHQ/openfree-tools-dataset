@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**651 个项目 · 83 个二级分类 · 每日同步**
+**658 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -248,6 +248,7 @@
 | [LocalSend](https://openfree.tools/zh/localsend) | 无需联网，安全快速分享本地文件 | 104.7K | Apache-2.0 | [官网](https://localsend.org/) · [GitHub](https://github.com/localsend/localsend) |
 | [lazygit](https://openfree.tools/zh/lazygit) | 简洁的 Git 命令终端界面 | 84.5K | MIT | [官网](https://github.com/jesseduffield/lazygit) · [GitHub](https://github.com/jesseduffield/lazygit) |
 | [Vaultwarden](https://openfree.tools/zh/vaultwarden) | 用 Rust 编写的非官方 Bitwarden 兼容服务器 | 72.8K | AGPL-3.0 | [官网](https://github.com/dani-garcia/vaultwarden) · [GitHub](https://github.com/dani-garcia/vaultwarden) |
+| [Pake](https://openfree.tools/zh/pake) | 将任意网站变成轻量跨平台桌面应用 | 64.7K | GPL-3.0 | [官网](https://pake.run/) · [GitHub](https://github.com/tw93/Pake) |
 | [AeroSpace](https://openfree.tools/zh/aerospace) | 面向 macOS 的 i3 风格平铺窗口管理器 | 24.1K | MIT | [官网](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
 | [Cosmopolitan](https://openfree.tools/zh/cosmopolitan) | 一次构建，跨平台运行的 C 库 | 21.6K | ISC | [官网](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
 | [Magika](https://openfree.tools/zh/magika) | 毫秒级 AI 文件类型检测 | 18.9K | Apache-2.0 | [官网](https://securityresearch.google/magika/) · [GitHub](https://github.com/google/magika) |
@@ -281,6 +282,8 @@
 | [atvloadly](https://openfree.tools/zh/atvloadly) | 将 IPA 应用侧载到 Apple TV 并自动刷新签名 | 1.9K | AGPL-3.0 | [官网](https://github.com/bitxeno/atvloadly) · [GitHub](https://github.com/bitxeno/atvloadly) |
 | [MacPacker](https://openfree.tools/zh/macpacker) | 在 macOS 上像文件夹一样浏览压缩包 | 1.7K | GPL-3.0 | [官网](https://macpacker.app/) · [GitHub](https://github.com/MacPacker/MacPacker) |
 | [Prism](https://openfree.tools/zh/prism) | 快速、免费、开源的下载管理器 | 1.7K | MIT | [官网](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
+| [OnAir SDR](https://openfree.tools/zh/onair-sdr) | 收听并查看空中的信号。 | 1.6K | GPL-3.0 | [官网](https://on-air.dev/) · [GitHub](https://github.com/adswill/OnAir-SDR) |
+| [Mac解锁助手（MacOverseas）](https://openfree.tools/zh/macoverseas) | 聚焦下一步的 macOS 跨区体检与解锁启动台 | 1.5K | GPL-3.0 | [官网](https://yushu-ing.github.io/MacOverseas/) · [GitHub](https://github.com/yushu-ing/MacOverseas) |
 | [FlowVision](https://openfree.tools/zh/flowvision) | macOS 开源媒体浏览器 | 1.5K | GPL-3.0 | [官网](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
 | [Maglev](https://openfree.tools/zh/maglev) | 在 Android 上下载视频、文件和种子 | 1.4K | GPL-3.0 | [官网](https://harshdayal.dev/maglev) · [GitHub](https://github.com/Kaos599/Maglev) |
 | [wasmdroid](https://openfree.tools/zh/wasmdroid) | 在浏览器标签页中运行 Android 17 | 1.2K | MIT | [官网](https://wasmdroid.dev/) · [GitHub](https://github.com/Aditya1404Sal/wasmdroid) |
@@ -399,6 +402,7 @@
 | [腾讯混元3D](https://openfree.tools/zh/hunyuan3d) | 一站式3D内容AI创作平台 | 15.0K | Other | [官网](https://3d.hunyuan.tencent.com/) · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) |
 | [COLMAP](https://openfree.tools/zh/colmap) | 通用 SfM 与 MVS 三维重建流水线 | 13.3K | Other | [官网](https://osp.fyi/colmap) · [GitHub](https://github.com/colmap/colmap) |
 | [Chili3D](https://openfree.tools/zh/chili3d) | 面向 AI、参数化与直接建模的浏览器 3D CAD | 5.0K | AGPL-3.0 | [官网](https://osp.fyi/chili3d) · [GitHub](https://github.com/xiangechen/chili3d) |
+| [Open CAD Studio](https://openfree.tools/zh/open-cad-studio) | 用 Rust 构建的开源 2D 绘图与 3D 建模工具 | 4.7K | GPL-3.0 | [官网](https://github.com/HakanSeven12/OpenCADStudio) · [GitHub](https://github.com/HakanSeven12/OpenCADStudio) |
 | [OpenMVS](https://openfree.tools/zh/openmvs) | 从相机位姿与稀疏点云生成带纹理三维网格 | 4.2K | AGPL-3.0 | [官网](https://osp.fyi/openmvs) · [GitHub](https://github.com/cdcseacave/openMVS) |
 | [GNM](https://openfree.tools/zh/gnm) | 数字人的蓝图 | 3.0K | Apache-2.0 | [官网](https://github.com/google/GNM) · [GitHub](https://github.com/google/GNM) |
 | [Humanoit](https://openfree.tools/zh/humanoit) | 在浏览器中塑造、装扮并动画化 3D 角色。 | 2.4K | MIT | [官网](https://humanoit.dev/) · [GitHub](https://github.com/azakhary/humanoit) |
@@ -582,7 +586,7 @@
 | [Dify](https://openfree.tools/zh/dify) | 开源LLM应用开发平台 | 157.2K | Other | [官网](https://dify.ai/) · [GitHub](https://github.com/langgenius/dify) |
 | [LangChain](https://openfree.tools/zh/langchain) | 智能体工程平台。 | 147.1K | MIT | [官网](https://docs.langchain.com/langchain/) · [GitHub](https://github.com/langchain-ai/langchain) |
 | [Spec Kit](https://openfree.tools/zh/spec-kit) | 为编程代理提供结构化规范流程 | 142.9K | MIT | [官网](https://github.github.com/spec-kit/) · [GitHub](https://github.com/github/spec-kit) |
-| [pi](https://openfree.tools/zh/pi) | AI 智能体工具包 | 109.4K | MIT | [官网](https://github.com/earendil-works/pi) · [GitHub](https://github.com/earendil-works/pi) |
+| [Pi](https://openfree.tools/zh/pi) | 轻量、可扩展的 AI 智能体工具包与编码 CLI | 129.0K | MIT | [官网](https://github.com/earendil-works/pi) · [GitHub](https://github.com/earendil-works/pi) |
 | [OpenHands](https://openfree.tools/zh/openhands) | 面向智能体软件开发的开放平台 | 89.2K | MIT | [官网](https://openhands.dev/) · [GitHub](https://github.com/OpenHands/OpenHands) |
 | [Paperclip](https://openfree.tools/zh/paperclip) | 管理AI代理团队，运营你的业务。 | 85.4K | MIT | [官网](https://paperclip.ing/) · [GitHub](https://github.com/paperclipai/paperclip) |
 | [Ruflo](https://openfree.tools/zh/ruflo) | 面向 Claude Code 和 Codex 的智能体元框架。 | 75.6K | MIT | [官网](https://github.com/ruvnet/ruflo) · [GitHub](https://github.com/ruvnet/ruflo) |
@@ -752,6 +756,7 @@
 | [Sculta](https://openfree.tools/zh/sculta) | 面向 AI 智能体的纯 Rust 3D 建模引擎 | 17.9K | GPL-3.0 | [官网](https://github.com/wrong-nebula/sculta) · [GitHub](https://github.com/wrong-nebula/sculta) |
 | [MCP Toolbox for Databases](https://openfree.tools/zh/mcp-toolbox-for-databases) | 开源的企业数据库 MCP 服务器 | 17.2K | Apache-2.0 | [官网](https://mcp-toolbox.dev/documentation/introduction/) · [GitHub](https://github.com/googleapis/mcp-toolbox) |
 | [Bytebase](https://openfree.tools/zh/bytebase) | 统一数据库治理，覆盖团队与 AI 代理 | 14.6K | Other | [官网](https://github.com/bytebase/bytebase) · [GitHub](https://github.com/bytebase/bytebase) |
+| [EverOS](https://openfree.tools/zh/everos) | 面向 AI 智能体的本地优先 Markdown 记忆 | 14.2K | Apache-2.0 | [官网](https://evermind.ai/everos) · [GitHub](https://github.com/EverMind-AI/EverOS) |
 | [BrowserOS neo](https://openfree.tools/zh/browseros-neo) | 为AI智能体打造的开源本地浏览器 | 13.8K | AGPL-3.0 | [官网](https://browseros.com/) · [GitHub](https://github.com/browseros-ai/BrowserOS) |
 | [ARTEMIS](https://openfree.tools/zh/artemis) | 以自然语言驱动可靠的 Android 自动化 | 13.7K | Apache-2.0 | [官网](https://github.com/google/artemis) · [GitHub](https://github.com/google/artemis) |
 | [GhidraMCP](https://openfree.tools/zh/ghidramcp) | 面向 Ghidra 的 MCP 服务器 | 11.7K | Apache-2.0 | [官网](https://github.com/LaurieWired/GhidraMCP) · [GitHub](https://github.com/LaurieWired/GhidraMCP) |
@@ -1133,6 +1138,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [Unsloth](https://openfree.tools/zh/unsloth) | 开源框架，用于在本地运行和训练LLM | 76.8K | Apache-2.0 | [官网](https://unsloth.ai/docs) · [GitHub](https://github.com/unslothai/unsloth) |
+| [XGBoost](https://openfree.tools/zh/xgboost) | 优化的分布式梯度提升库 | 29.2K | Apache-2.0 | [官网](https://github.com/dmlc/xgboost) · [GitHub](https://github.com/dmlc/xgboost) |
 | [Agent Lightning](https://openfree.tools/zh/agent-lightning) | 用真实代理框架通过强化学习训练 AI 代理 | 19.1K | MIT | [官网](https://osp.fyi/agent-lightning) · [GitHub](https://github.com/microsoft/agent-lightning) |
 | [NVIDIA PhysicsNeMo](https://openfree.tools/zh/physicsnemo) | 面向规模化物理 AI 的开源 Python 框架 | 3.7K | Apache-2.0 | [官网](https://github.com/NVIDIA/physicsnemo) · [GitHub](https://github.com/NVIDIA/physicsnemo) |
 | [SuperMimic](https://openfree.tools/zh/supermimic) | 用单一可微世界模型训练人形全身控制 | 2.0K | Apache-2.0 | [官网](https://supermimic.github.io/) · [GitHub](https://github.com/HybridRobotics/supermimic) |
@@ -1158,6 +1164,7 @@
 | --- | --- | ---: | --- | --- |
 | [llmfit](https://openfree.tools/zh/llmfit) | 一条命令找出适合你硬件的模型。 | 38.5K | MIT | [官网](https://github.com/AlexsJones/llmfit) · [GitHub](https://github.com/AlexsJones/llmfit) |
 | [Langfuse](https://openfree.tools/zh/langfuse) | 开源智能体评估与可观测性 | 35.1K | Other | [官网](https://langfuse.com/) · [GitHub](https://github.com/langfuse/langfuse) |
+| [MLflow](https://openfree.tools/zh/mlflow) | 面向智能体、LLM 与 ML 模型的开源 AI 工程平台 | 29.5K | Apache-2.0 | [官网](https://mlflow.org/) · [GitHub](https://github.com/mlflow/mlflow) |
 | [Arize Phoenix](https://openfree.tools/zh/arize-phoenix) | AI 可观测性与评估 | 11.6K | Other | [官网](https://arize.com/docs/phoenix) · [GitHub](https://github.com/Arize-ai/phoenix) |
 | [Folkbench](https://openfree.tools/zh/folkbench) | AI 中转站测评与排行榜 | 2.0K | Other | [官网](https://folkbench.com/) · [GitHub](https://github.com/Folkbench/folkbench) |
 

@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**651 projects · 83 subcategories · Synced daily**
+**658 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -249,6 +249,7 @@ No published projects yet.
 | [LocalSend](https://openfree.tools/localsend) | Share files locally without internet. | 104.7K | Apache-2.0 | [Website](https://localsend.org/) · [GitHub](https://github.com/localsend/localsend) |
 | [lazygit](https://openfree.tools/lazygit) | Simple terminal UI for git commands | 84.5K | MIT | [Website](https://github.com/jesseduffield/lazygit) · [GitHub](https://github.com/jesseduffield/lazygit) |
 | [Vaultwarden](https://openfree.tools/vaultwarden) | Unofficial Bitwarden-compatible server written in Rust | 72.8K | AGPL-3.0 | [Website](https://github.com/dani-garcia/vaultwarden) · [GitHub](https://github.com/dani-garcia/vaultwarden) |
+| [Pake](https://openfree.tools/pake) | Turn any website into a lightweight desktop app | 64.7K | GPL-3.0 | [Website](https://pake.run/) · [GitHub](https://github.com/tw93/Pake) |
 | [AeroSpace](https://openfree.tools/aerospace) | i3-like tiling window manager for macOS | 24.1K | MIT | [Website](https://nikitabobko.github.io/AeroSpace/guide) · [GitHub](https://github.com/nikitabobko/AeroSpace) |
 | [Cosmopolitan](https://openfree.tools/cosmopolitan) | Build-once run-anywhere C library | 21.6K | ISC | [Website](https://github.com/jart/cosmopolitan) · [GitHub](https://github.com/jart/cosmopolitan) |
 | [Magika](https://openfree.tools/magika) | AI-powered file type detection in milliseconds | 18.9K | Apache-2.0 | [Website](https://securityresearch.google/magika/) · [GitHub](https://github.com/google/magika) |
@@ -282,6 +283,8 @@ No published projects yet.
 | [atvloadly](https://openfree.tools/atvloadly) | Sideload IPA apps to Apple TV with automatic refresh | 1.9K | AGPL-3.0 | [Website](https://github.com/bitxeno/atvloadly) · [GitHub](https://github.com/bitxeno/atvloadly) |
 | [MacPacker](https://openfree.tools/macpacker) | Browse archives like folders on macOS | 1.7K | GPL-3.0 | [Website](https://macpacker.app/) · [GitHub](https://github.com/MacPacker/MacPacker) |
 | [Prism](https://openfree.tools/prism) | Fast, free, open-source download manager | 1.7K | MIT | [Website](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
+| [OnAir SDR](https://openfree.tools/onair-sdr) | Hear and see what is in the air. | 1.6K | GPL-3.0 | [Website](https://on-air.dev/) · [GitHub](https://github.com/adswill/OnAir-SDR) |
+| [MacOverseas](https://openfree.tools/macoverseas) | macOS cross-region checkup and unlock launchpad | 1.5K | GPL-3.0 | [Website](https://yushu-ing.github.io/MacOverseas/) · [GitHub](https://github.com/yushu-ing/MacOverseas) |
 | [FlowVision](https://openfree.tools/flowvision) | Open-source media browser for macOS | 1.5K | GPL-3.0 | [Website](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
 | [Maglev](https://openfree.tools/maglev) | Download videos, files and torrents on Android | 1.4K | GPL-3.0 | [Website](https://harshdayal.dev/maglev) · [GitHub](https://github.com/Kaos599/Maglev) |
 | [wasmdroid](https://openfree.tools/wasmdroid) | Android 17 running entirely in a browser tab | 1.2K | MIT | [Website](https://wasmdroid.dev/) · [GitHub](https://github.com/Aditya1404Sal/wasmdroid) |
@@ -400,6 +403,7 @@ No published projects yet.
 | [Hunyuan3D](https://openfree.tools/hunyuan3d) | All-in-one AI creation platform for 3D content | 15.0K | Other | [Website](https://3d.hunyuan.tencent.com/) · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) |
 | [COLMAP](https://openfree.tools/colmap) | General-purpose SfM and MVS reconstruction pipeline | 13.3K | Other | [Website](https://osp.fyi/colmap) · [GitHub](https://github.com/colmap/colmap) |
 | [Chili3D](https://openfree.tools/chili3d) | Browser 3D CAD for AI, parametric, and direct modeling | 5.0K | AGPL-3.0 | [Website](https://osp.fyi/chili3d) · [GitHub](https://github.com/xiangechen/chili3d) |
+| [Open CAD Studio](https://openfree.tools/open-cad-studio) | Open-source 2D drafting and 3D modeling built with Rust | 4.7K | GPL-3.0 | [Website](https://github.com/HakanSeven12/OpenCADStudio) · [GitHub](https://github.com/HakanSeven12/OpenCADStudio) |
 | [OpenMVS](https://openfree.tools/openmvs) | Multi-View Stereo reconstruction to textured 3D mesh | 4.2K | AGPL-3.0 | [Website](https://osp.fyi/openmvs) · [GitHub](https://github.com/cdcseacave/openMVS) |
 | [GNM](https://openfree.tools/gnm) | The blueprint of digital humans | 3.0K | Apache-2.0 | [Website](https://github.com/google/GNM) · [GitHub](https://github.com/google/GNM) |
 | [Humanoit](https://openfree.tools/humanoit) | Shape, dress and animate 3D characters in your browser. | 2.4K | MIT | [Website](https://humanoit.dev/) · [GitHub](https://github.com/azakhary/humanoit) |
@@ -583,7 +587,7 @@ No published projects yet.
 | [Dify](https://openfree.tools/dify) | Open-source LLM app development platform | 157.2K | Other | [Website](https://dify.ai/) · [GitHub](https://github.com/langgenius/dify) |
 | [LangChain](https://openfree.tools/langchain) | The agent engineering platform. | 147.1K | MIT | [Website](https://docs.langchain.com/langchain/) · [GitHub](https://github.com/langchain-ai/langchain) |
 | [Spec Kit](https://openfree.tools/spec-kit) | Spec-driven processes for your coding agent | 142.9K | MIT | [Website](https://github.github.com/spec-kit/) · [GitHub](https://github.com/github/spec-kit) |
-| [pi](https://openfree.tools/pi) | AI agent toolkit | 109.4K | MIT | [Website](https://github.com/earendil-works/pi) · [GitHub](https://github.com/earendil-works/pi) |
+| [Pi](https://openfree.tools/pi) | Minimal, extensible AI agent toolkit and coding CLI | 129.0K | MIT | [Website](https://github.com/earendil-works/pi) · [GitHub](https://github.com/earendil-works/pi) |
 | [OpenHands](https://openfree.tools/openhands) | The open platform for agentic software development | 89.2K | MIT | [Website](https://openhands.dev/) · [GitHub](https://github.com/OpenHands/OpenHands) |
 | [Paperclip](https://openfree.tools/paperclip) | Manage a team of AI agents to run your business. | 85.4K | MIT | [Website](https://paperclip.ing/) · [GitHub](https://github.com/paperclipai/paperclip) |
 | [Ruflo](https://openfree.tools/ruflo) | An agent meta-harness for Claude Code and Codex. | 75.6K | MIT | [Website](https://github.com/ruvnet/ruflo) · [GitHub](https://github.com/ruvnet/ruflo) |
@@ -753,6 +757,7 @@ No published projects yet.
 | [Sculta](https://openfree.tools/sculta) | Pure-Rust 3D modeling engine for AI agents | 17.9K | GPL-3.0 | [Website](https://github.com/wrong-nebula/sculta) · [GitHub](https://github.com/wrong-nebula/sculta) |
 | [MCP Toolbox for Databases](https://openfree.tools/mcp-toolbox-for-databases) | Open source MCP server for enterprise databases | 17.2K | Apache-2.0 | [Website](https://mcp-toolbox.dev/documentation/introduction/) · [GitHub](https://github.com/googleapis/mcp-toolbox) |
 | [Bytebase](https://openfree.tools/bytebase) | Unified database governance for teams and AI agents | 14.6K | Other | [Website](https://github.com/bytebase/bytebase) · [GitHub](https://github.com/bytebase/bytebase) |
+| [EverOS](https://openfree.tools/everos) | Local-first Markdown memory for AI agents | 14.2K | Apache-2.0 | [Website](https://evermind.ai/everos) · [GitHub](https://github.com/EverMind-AI/EverOS) |
 | [BrowserOS neo](https://openfree.tools/browseros-neo) | A local, open-source browser your AI agents drive | 13.8K | AGPL-3.0 | [Website](https://browseros.com/) · [GitHub](https://github.com/browseros-ai/BrowserOS) |
 | [ARTEMIS](https://openfree.tools/artemis) | Reliable Android automation from natural language | 13.7K | Apache-2.0 | [Website](https://github.com/google/artemis) · [GitHub](https://github.com/google/artemis) |
 | [GhidraMCP](https://openfree.tools/ghidramcp) | MCP server for Ghidra reverse engineering | 11.7K | Apache-2.0 | [Website](https://github.com/LaurieWired/GhidraMCP) · [GitHub](https://github.com/LaurieWired/GhidraMCP) |
@@ -1134,6 +1139,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [Unsloth](https://openfree.tools/unsloth) | Open-source framework to run and train LLMs locally | 76.8K | Apache-2.0 | [Website](https://unsloth.ai/docs) · [GitHub](https://github.com/unslothai/unsloth) |
+| [XGBoost](https://openfree.tools/xgboost) | Optimized distributed gradient boosting library | 29.2K | Apache-2.0 | [Website](https://github.com/dmlc/xgboost) · [GitHub](https://github.com/dmlc/xgboost) |
 | [Agent Lightning](https://openfree.tools/agent-lightning) | Train AI agents with RL using real harnesses | 19.1K | MIT | [Website](https://osp.fyi/agent-lightning) · [GitHub](https://github.com/microsoft/agent-lightning) |
 | [NVIDIA PhysicsNeMo](https://openfree.tools/physicsnemo) | Open-source Python framework for physics AI at scale | 3.7K | Apache-2.0 | [Website](https://github.com/NVIDIA/physicsnemo) · [GitHub](https://github.com/NVIDIA/physicsnemo) |
 | [SuperMimic](https://openfree.tools/supermimic) | Humanoid whole-body control via differentiable world model | 2.0K | Apache-2.0 | [Website](https://supermimic.github.io/) · [GitHub](https://github.com/HybridRobotics/supermimic) |
@@ -1159,6 +1165,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [llmfit](https://openfree.tools/llmfit) | Find LLMs that run on your hardware. | 38.5K | MIT | [Website](https://github.com/AlexsJones/llmfit) · [GitHub](https://github.com/AlexsJones/llmfit) |
 | [Langfuse](https://openfree.tools/langfuse) | Open Source Agent Evals &amp; Observability | 35.1K | Other | [Website](https://langfuse.com/) · [GitHub](https://github.com/langfuse/langfuse) |
+| [MLflow](https://openfree.tools/mlflow) | Open source AI engineering platform for LLMs and ML models | 29.5K | Apache-2.0 | [Website](https://mlflow.org/) · [GitHub](https://github.com/mlflow/mlflow) |
 | [Arize Phoenix](https://openfree.tools/arize-phoenix) | AI Observability and Evaluation | 11.6K | Other | [Website](https://arize.com/docs/phoenix) · [GitHub](https://github.com/Arize-ai/phoenix) |
 | [Folkbench](https://openfree.tools/folkbench) | AI relay station benchmarks and rankings | 2.0K | Other | [Website](https://folkbench.com/) · [GitHub](https://github.com/Folkbench/folkbench) |
 
