@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**658 个项目 · 83 个二级分类 · 每日同步**
+**663 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -235,6 +235,7 @@
 | [文译（Wenyi）](https://openfree.tools/zh/wenyi) | 以整本书的上下文，把文学作品带到你的语言中。 | 2.8K | MIT | [官网](https://github.com/BigDawnGhost/wenyi) · [GitHub](https://github.com/BigDawnGhost/wenyi) |
 | [Dossier](https://openfree.tools/zh/dossier) | 求职全程，运行在你自己的服务器上 | 2.0K | AGPL-3.0 | [官网](https://dossier.aien.me/) · [GitHub](https://github.com/AienTech/dossier) |
 | [VibeOffice](https://openfree.tools/zh/vibeoffice) | 免费的浏览器办公套件，支持 .docx、.xlsx 和 .pptx 文件 | 1.4K | Apache-2.0 | [官网](https://vibeoffice.work/) · [GitHub](https://github.com/tcchen2026/VibeOffice) |
+| [ElixirOffice](https://openfree.tools/zh/elixiroffice) | 面向 Microsoft Office 用户的开源办公套件 | 1.0K | AGPL-3.0 | [官网](https://github.com/leag1234/elixiroffice) · [GitHub](https://github.com/leag1234/elixiroffice) |
 | [EdenText](https://openfree.tools/zh/edentext) | 在浏览器中打开和保存 .odt 与 .docx 的文字处理器 | 0.7K | AGPL-3.0 | [官网](https://osp.fyi/edentext) · [GitHub](https://github.com/stffnb/edentext) |
 | [Kept](https://openfree.tools/zh/kept) | 面向网页与移动端，快速、彩色、离线优先的笔记 | 0.6K | AGPL-3.0 | [官网](https://keepitkept.xyz/) · [GitHub](https://github.com/ericerkz/kept) |
 | [quiet.md](https://openfree.tools/zh/quiet-md) | 快速、安静的本地笔记 | 0.2K | MIT | [官网](https://quiet.md/) · [GitHub](https://github.com/s1dashu/quiet-md) |
@@ -357,6 +358,7 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [DeepLiveCam](https://openfree.tools/zh/deep-live-cam) | 面向摄像头与直播的实时换脸和 AI 视频工具 | 101.9K | AGPL-3.0 | [官网](https://github.com/hacksider/Deep-Live-Cam) · [GitHub](https://github.com/hacksider/Deep-Live-Cam) |
 | [Recordly](https://openfree.tools/zh/recordly) | 开源屏幕录制与编辑工具，制作精美演示 | 33.9K | Other | [官网](https://github.com/webadderallorg/Recordly) · [GitHub](https://github.com/webadderallorg/Recordly) |
 | [video-use](https://openfree.tools/zh/video-use) | 用编程智能体剪辑视频 | 31.8K | MIT | [官网](https://video-use.com/) · [GitHub](https://github.com/browser-use/video-use) |
 | [VideoLingo](https://openfree.tools/zh/videolingo) | Netflix 级字幕切割、翻译、对齐与配音，一键全自动视频本地化 AI 字幕组 | 18.7K | Apache-2.0 | [官网](https://docs.videolingo.io/) · [GitHub](https://github.com/Huanshere/VideoLingo) |
@@ -469,7 +471,6 @@
 | [Qwen Code](https://openfree.tools/zh/qwen-code) | 终端中的开源 AI 编码智能体 | 29.6K | Apache-2.0 | [官网](https://github.com/QwenLM/qwen-code) · [GitHub](https://github.com/QwenLM/qwen-code) |
 | [Grok Build](https://openfree.tools/zh/grok-build) | SpaceXAI 的编码代理框架与 TUI | 27.1K | Apache-2.0 | [官网](https://github.com/xai-org/grok-build) · [GitHub](https://github.com/xai-org/grok-build) |
 | [Happy](https://openfree.tools/zh/happy) | Claude Code 与 Codex 的远程控制 | 23.9K | MIT | [官网](https://happy.engineering/) · [GitHub](https://github.com/slopus/happy) |
-| [T3 Code](https://openfree.tools/zh/t3-code) | 面向编码代理的开源控制平面 | 23.6K | MIT | [官网](https://t3.codes/) · [GitHub](https://github.com/pingdotgg/t3code) |
 | [jcode](https://openfree.tools/zh/jcode) | 面向并行工作流的高性能 Rust 编码智能体 | 23.1K | MIT | [官网](https://github.com/1jehuang/jcode) · [GitHub](https://github.com/1jehuang/jcode) |
 | [Elephant-Goldfish Model](https://openfree.tools/zh/elephant-goldfish-model) | 用上下文设计，用全新视角评审 | 18.6K | Apache-2.0 | [官网](https://egm.dev/) · [GitHub](https://github.com/google/elephant-goldfish-model) |
 | [Paseo](https://openfree.tools/zh/paseo) | 编码代理的控制平面 | 18.6K | Other | [官网](https://paseo.sh/) · [GitHub](https://github.com/getpaseo/paseo) |
@@ -568,6 +569,7 @@
 | [Godot Engine](https://openfree.tools/zh/godot-engine) | 免费开源的跨平台 2D 与 3D 游戏引擎 | 122.5K | MIT | [官网](https://godotengine.org/) · [GitHub](https://github.com/godotengine/godot) |
 | [MAKO](https://openfree.tools/zh/mako) | 面向 SteamOS/Linux 的帧生成、缩放与着色器工具 | 1.1K | Other | [官网](https://osp.fyi/mako) · [GitHub](https://github.com/eugeniosegala/MAKO) |
 | [CoOp:Anything](https://openfree.tools/zh/coop-anything) | 查找单人游戏的合作模组 | 0.8K | MIT | [官网](https://coopanything.app/) · [GitHub](https://github.com/cranebeaker/coop-anything) |
+| [ElNino](https://openfree.tools/zh/elnino) | PS5 WebKit 越狱链，支持 14.00–14.42 固件 | 0.8K | GPL-3.0 | [官网](https://github.com/BreadJS/elnino) · [GitHub](https://github.com/BreadJS/elnino) |
 | [GGEMU](https://openfree.tools/zh/ggemu) | 浏览器畅玩经典复古游戏 | 0.1K | Apache-2.0 | [官网](https://ggemu.com/) · [GitHub](https://github.com/GGEMU-FAMILY/ggemu-shipfast) |
 
 <a id="category-agents-automation"></a>
@@ -629,6 +631,7 @@
 | [Scion](https://openfree.tools/zh/scion) | 面向协作式 AI 代理团队的开源编排平台 | 2.2K | Apache-2.0 | [官网](https://github.com/GoogleCloudPlatform/scion) · [GitHub](https://github.com/GoogleCloudPlatform/scion) |
 | [AutoSwarm](https://openfree.tools/zh/autoswarm) | 所有智能体，协同如一 | 2.0K | MIT | [官网](https://github.com/HKUDS/AutoSwarm) · [GitHub](https://github.com/HKUDS/AutoSwarm) |
 | [OpenDuet](https://openfree.tools/zh/openduet) | 开源主动式 AI 智能体模板 | 1.8K | MIT | [官网](https://github.com/CopilotKit/OpenDuet) · [GitHub](https://github.com/CopilotKit/OpenDuet) |
+| [Alma](https://openfree.tools/zh/alma) | AI 智能体运行框架与 herdr 图形客户端 | 1.6K | MIT | [官网](https://alma.now/) · [GitHub](https://github.com/yetone/alma) |
 | [Bernstein](https://openfree.tools/zh/bernstein) | 面向 AI 智能体的开源治理层 | 1.3K | Apache-2.0 | [官网](https://bernstein.run/) · [GitHub](https://github.com/sipyourdrink-ltd/bernstein) |
 | [any-agent](https://openfree.tools/zh/any-agent) | 一个接口，多种智能体框架 | 1.3K | Apache-2.0 | [官网](https://docs.mozilla.ai/any-agent) · [GitHub](https://github.com/mozilla-ai/any-agent) |
 | [sapper-v2](https://openfree.tools/zh/sapper-v2) | 面向自主渗透测试的 AI 指挥官与执行集群 | 0.9K | MIT | [官网](https://github.com/N1nEmAn/sapper-v2) · [GitHub](https://github.com/N1nEmAn/sapper-v2) |
@@ -645,6 +648,7 @@
 | --- | --- | ---: | --- | --- |
 | [n8n](https://openfree.tools/zh/n8n) | 可见可控的 AI 智能体与工作流 | 206.0K | Other | [官网](https://n8n.io/) · [GitHub](https://github.com/n8n-io/n8n) |
 | [TradingAgents](https://openfree.tools/zh/tradingagents) | 多智能体大语言模型金融交易框架 | 111.8K | Apache-2.0 | [官网](https://github.com/TauricResearch/TradingAgents) · [GitHub](https://github.com/TauricResearch/TradingAgents) |
+| [T3 Code](https://openfree.tools/zh/t3-code) | 面向编码智能体的开源控制平面 | 111.0K | MIT | [官网](https://t3.codes/) · [GitHub](https://github.com/pingdotgg/t3code) |
 | [LobeHub](https://openfree.tools/zh/lobehub) | 你的首席智能体运营官，7×24 小时管理 AI 团队 | 82.8K | Other | [官网](https://lobehub.com/) · [GitHub](https://github.com/lobehub/lobehub) |
 | [Herdr](https://openfree.tools/zh/herdr) | 编码 agent 所依托的运行时 | 46.1K | Apache-2.0 | [官网](https://herdr.dev/) · [GitHub](https://github.com/herdrdev/herdr) |
 | [OpenMAIC](https://openfree.tools/zh/openmaic) | 一键开启沉浸式多智能体学习 | 42.0K | MIT | [官网](https://github.com/THU-MAIC/OpenMAIC) · [GitHub](https://github.com/THU-MAIC/OpenMAIC) |
@@ -843,6 +847,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [Browser Use](https://openfree.tools/zh/browser-use) | 使用浏览器的智能体。 | 116.3K | MIT | [官网](https://browser-use.com/) · [GitHub](https://github.com/browser-use/browser-use) |
+| [LiteLLM](https://openfree.tools/zh/litellm) | 统一接口调用 100+ LLM 的开源 AI 网关与 SDK | 65.8K | Other | [官网](https://docs.litellm.ai/docs/) · [GitHub](https://github.com/BerriAI/litellm) |
 | [Jev Ultrafast](https://openfree.tools/zh/jev-ultrafast) | 最快、最便宜的网络智能体 | 23.3K | MIT | [官网](https://browser-use.com/) · [GitHub](https://github.com/browser-use/jev-ultrafast) |
 | [NVIDIA NemoClaw](https://openfree.tools/zh/nvidia-nemoclaw) | 在 NVIDIA OpenShell 沙箱中更安全地运行 AI 代理 | 23.0K | Apache-2.0 | [官网](https://docs.nvidia.com/nemoclaw/latest/) · [GitHub](https://github.com/NVIDIA/NemoClaw) |
 | [notebooklm-py](https://openfree.tools/zh/notebooklm-py) | Google Gemini Notebook 的非官方 Python API 与智能体技能 | 20.6K | MIT | [官网](https://github.com/teng-lin/notebooklm-py) · [GitHub](https://github.com/teng-lin/notebooklm-py) |

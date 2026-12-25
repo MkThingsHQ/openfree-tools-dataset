@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**658 projects · 83 subcategories · Synced daily**
+**663 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -236,6 +236,7 @@ No published projects yet.
 | [Wenyi](https://openfree.tools/wenyi) | Bring literature into your language with whole-book context. | 2.8K | MIT | [Website](https://github.com/BigDawnGhost/wenyi) · [GitHub](https://github.com/BigDawnGhost/wenyi) |
 | [Dossier](https://openfree.tools/dossier) | Your job search, on your own server. | 2.0K | AGPL-3.0 | [Website](https://dossier.aien.me/) · [GitHub](https://github.com/AienTech/dossier) |
 | [VibeOffice](https://openfree.tools/vibeoffice) | Free browser office suite for .docx, .xlsx and .pptx files | 1.4K | Apache-2.0 | [Website](https://vibeoffice.work/) · [GitHub](https://github.com/tcchen2026/VibeOffice) |
+| [ElixirOffice](https://openfree.tools/elixiroffice) | Open-source office suite for Microsoft Office users | 1.0K | AGPL-3.0 | [Website](https://github.com/leag1234/elixiroffice) · [GitHub](https://github.com/leag1234/elixiroffice) |
 | [EdenText](https://openfree.tools/edentext) | Browser-based word processor for .odt and .docx | 0.7K | AGPL-3.0 | [Website](https://osp.fyi/edentext) · [GitHub](https://github.com/stffnb/edentext) |
 | [Kept](https://openfree.tools/kept) | Fast, colorful, offline-first notes for web and mobile | 0.6K | AGPL-3.0 | [Website](https://keepitkept.xyz/) · [GitHub](https://github.com/ericerkz/kept) |
 | [quiet.md](https://openfree.tools/quiet-md) | Fast, quiet local notes | 0.2K | MIT | [Website](https://quiet.md/) · [GitHub](https://github.com/s1dashu/quiet-md) |
@@ -358,6 +359,7 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [DeepLiveCam](https://openfree.tools/deep-live-cam) | Real-time face swapping and AI video tools for webcams | 101.9K | AGPL-3.0 | [Website](https://github.com/hacksider/Deep-Live-Cam) · [GitHub](https://github.com/hacksider/Deep-Live-Cam) |
 | [Recordly](https://openfree.tools/recordly) | Open-source screen recorder for polished demos | 33.9K | Other | [Website](https://github.com/webadderallorg/Recordly) · [GitHub](https://github.com/webadderallorg/Recordly) |
 | [video-use](https://openfree.tools/video-use) | Edit videos with coding agents | 31.8K | MIT | [Website](https://video-use.com/) · [GitHub](https://github.com/browser-use/video-use) |
 | [VideoLingo](https://openfree.tools/videolingo) | AI subtitle cutting, translation, alignment, and dubbing | 18.7K | Apache-2.0 | [Website](https://docs.videolingo.io/) · [GitHub](https://github.com/Huanshere/VideoLingo) |
@@ -470,7 +472,6 @@ No published projects yet.
 | [Qwen Code](https://openfree.tools/qwen-code) | Open-source AI coding agent in your terminal | 29.6K | Apache-2.0 | [Website](https://github.com/QwenLM/qwen-code) · [GitHub](https://github.com/QwenLM/qwen-code) |
 | [Grok Build](https://openfree.tools/grok-build) | SpaceXAI's coding agent harness and TUI | 27.1K | Apache-2.0 | [Website](https://github.com/xai-org/grok-build) · [GitHub](https://github.com/xai-org/grok-build) |
 | [Happy](https://openfree.tools/happy) | Remote control for Claude Code and Codex | 23.9K | MIT | [Website](https://happy.engineering/) · [GitHub](https://github.com/slopus/happy) |
-| [T3 Code](https://openfree.tools/t3-code) | The open-source control plane for coding agents. | 23.6K | MIT | [Website](https://t3.codes/) · [GitHub](https://github.com/pingdotgg/t3code) |
 | [jcode](https://openfree.tools/jcode) | High-performance Rust coding agents for parallel workflows | 23.1K | MIT | [Website](https://github.com/1jehuang/jcode) · [GitHub](https://github.com/1jehuang/jcode) |
 | [Elephant-Goldfish Model](https://openfree.tools/elephant-goldfish-model) | Design with context, review with fresh eyes | 18.6K | Apache-2.0 | [Website](https://egm.dev/) · [GitHub](https://github.com/google/elephant-goldfish-model) |
 | [Paseo](https://openfree.tools/paseo) | The control plane for coding agents | 18.6K | Other | [Website](https://paseo.sh/) · [GitHub](https://github.com/getpaseo/paseo) |
@@ -569,6 +570,7 @@ No published projects yet.
 | [Godot Engine](https://openfree.tools/godot-engine) | Free, open-source 2D and 3D game engine | 122.5K | MIT | [Website](https://godotengine.org/) · [GitHub](https://github.com/godotengine/godot) |
 | [MAKO](https://openfree.tools/mako) | Frame generation, scaling, and shaders for SteamOS/Linux | 1.1K | Other | [Website](https://osp.fyi/mako) · [GitHub](https://github.com/eugeniosegala/MAKO) |
 | [CoOp:Anything](https://openfree.tools/coop-anything) | Find co-op mods for single-player games | 0.8K | MIT | [Website](https://coopanything.app/) · [GitHub](https://github.com/cranebeaker/coop-anything) |
+| [ElNino](https://openfree.tools/elnino) | PS5 WebKit jailbreak chain for firmware 14.00–14.42 | 0.8K | GPL-3.0 | [Website](https://github.com/BreadJS/elnino) · [GitHub](https://github.com/BreadJS/elnino) |
 | [GGEMU](https://openfree.tools/ggemu) | Classic retro games in your browser | 0.1K | Apache-2.0 | [Website](https://ggemu.com/) · [GitHub](https://github.com/GGEMU-FAMILY/ggemu-shipfast) |
 
 <a id="category-agents-automation"></a>
@@ -630,6 +632,7 @@ No published projects yet.
 | [Scion](https://openfree.tools/scion) | Open orchestration for collaborative AI agent teams | 2.2K | Apache-2.0 | [Website](https://github.com/GoogleCloudPlatform/scion) · [GitHub](https://github.com/GoogleCloudPlatform/scion) |
 | [AutoSwarm](https://openfree.tools/autoswarm) | All your agents, working as one | 2.0K | MIT | [Website](https://github.com/HKUDS/AutoSwarm) · [GitHub](https://github.com/HKUDS/AutoSwarm) |
 | [OpenDuet](https://openfree.tools/openduet) | An open-source proactive AI agent template | 1.8K | MIT | [Website](https://github.com/CopilotKit/OpenDuet) · [GitHub](https://github.com/CopilotKit/OpenDuet) |
+| [Alma](https://openfree.tools/alma) | AI agent harness and herdr GUI client | 1.6K | MIT | [Website](https://alma.now/) · [GitHub](https://github.com/yetone/alma) |
 | [Bernstein](https://openfree.tools/bernstein) | Open-source governance layer for AI agents | 1.3K | Apache-2.0 | [Website](https://bernstein.run/) · [GitHub](https://github.com/sipyourdrink-ltd/bernstein) |
 | [any-agent](https://openfree.tools/any-agent) | One interface for multiple agent frameworks | 1.3K | Apache-2.0 | [Website](https://docs.mozilla.ai/any-agent) · [GitHub](https://github.com/mozilla-ai/any-agent) |
 | [sapper-v2](https://openfree.tools/sapper-v2) | AI commander and worker swarm for autonomous pentests | 0.9K | MIT | [Website](https://github.com/N1nEmAn/sapper-v2) · [GitHub](https://github.com/N1nEmAn/sapper-v2) |
@@ -646,6 +649,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [n8n](https://openfree.tools/n8n) | AI agents and workflows you can see and control | 206.0K | Other | [Website](https://n8n.io/) · [GitHub](https://github.com/n8n-io/n8n) |
 | [TradingAgents](https://openfree.tools/tradingagents) | Multi-agent LLM framework for financial trading | 111.8K | Apache-2.0 | [Website](https://github.com/TauricResearch/TradingAgents) · [GitHub](https://github.com/TauricResearch/TradingAgents) |
+| [T3 Code](https://openfree.tools/t3-code) | The open-source control plane for coding agents | 111.0K | MIT | [Website](https://t3.codes/) · [GitHub](https://github.com/pingdotgg/t3code) |
 | [LobeHub](https://openfree.tools/lobehub) | Your Chief Agent Operator for 7×24 AI team operations | 82.8K | Other | [Website](https://lobehub.com/) · [GitHub](https://github.com/lobehub/lobehub) |
 | [Herdr](https://openfree.tools/herdr) | The runtime your coding agents live on. | 46.1K | Apache-2.0 | [Website](https://herdr.dev/) · [GitHub](https://github.com/herdrdev/herdr) |
 | [OpenMAIC](https://openfree.tools/openmaic) | One-click immersive multi-agent learning | 42.0K | MIT | [Website](https://github.com/THU-MAIC/OpenMAIC) · [GitHub](https://github.com/THU-MAIC/OpenMAIC) |
@@ -844,6 +848,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [Browser Use](https://openfree.tools/browser-use) | Agents that use the browser. | 116.3K | MIT | [Website](https://browser-use.com/) · [GitHub](https://github.com/browser-use/browser-use) |
+| [LiteLLM](https://openfree.tools/litellm) | Unified API for 100+ LLMs and self-hosted AI gateway | 65.8K | Other | [Website](https://docs.litellm.ai/docs/) · [GitHub](https://github.com/BerriAI/litellm) |
 | [Jev Ultrafast](https://openfree.tools/jev-ultrafast) | Fastest and cheapest web agent | 23.3K | MIT | [Website](https://browser-use.com/) · [GitHub](https://github.com/browser-use/jev-ultrafast) |
 | [NVIDIA NemoClaw](https://openfree.tools/nvidia-nemoclaw) | Run AI agents safely in NVIDIA OpenShell sandboxes | 23.0K | Apache-2.0 | [Website](https://docs.nvidia.com/nemoclaw/latest/) · [GitHub](https://github.com/NVIDIA/NemoClaw) |
 | [notebooklm-py](https://openfree.tools/notebooklm-py) | Unofficial Python API and agentic skill for Gemini Notebook | 20.6K | MIT | [Website](https://github.com/teng-lin/notebooklm-py) · [GitHub](https://github.com/teng-lin/notebooklm-py) |
