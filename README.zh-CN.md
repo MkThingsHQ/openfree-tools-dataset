@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**663 个项目 · 83 个二级分类 · 每日同步**
+**669 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -295,6 +295,7 @@
 | [TubeHaus](https://openfree.tools/zh/tubehaus) | 自托管 YouTube 客户端，无需 Google 账户 | 1.0K | AGPL-3.0 | [官网](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
 | [iap2loc](https://openfree.tools/zh/iap2loc) | 跨平台 iOS 虚拟定位与路径模拟工具 | 0.9K | GPL-3.0 | [官网](https://github.com/D1ngtalk/iap2loc) · [GitHub](https://github.com/D1ngtalk/iap2loc) |
 | [TeleDrive](https://openfree.tools/zh/teledrive) | 把私有 Telegram 频道变成个人云盘 | 0.8K | Apache-2.0 | [官网](https://mahmud0808.github.io/TeleDrive/) · [GitHub](https://github.com/Mahmud0808/TeleDrive) |
+| [Tequila](https://openfree.tools/zh/tequila) | 面向 NVIDIA RTX 的 Windows D3D12 视觉一致性与稳定性启动器 | 0.7K | GPL-3.0 | [官网](https://github.com/recompdev/tequila) · [GitHub](https://github.com/recompdev/tequila) |
 | [rustyfiles](https://openfree.tools/zh/rustyfiles) | 永不卡顿的快速文件管理器 | 0.6K | MIT | [官网](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | [Fresher](https://openfree.tools/zh/fresher) | 看清开发者 Mac 的空间去向，安全回收 | 0.5K | Apache-2.0 | [官网](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
 | [Walkthrough](https://openfree.tools/zh/walkthrough) | 分析 openhouse 录制，定位 VR 追踪器掉追踪原因 | 0.0K | MIT | [官网](https://github.com/NexRushVr/walkthrough) · [GitHub](https://github.com/NexRushVr/walkthrough) |
@@ -553,6 +554,7 @@
 | --- | --- | ---: | --- | --- |
 | [V](https://openfree.tools/zh/v) | 小型、快速、安全的编译型语言 | 38.2K | MIT | [官网](https://osp.fyi/v) · [GitHub](https://github.com/vlang/v) |
 | [ccstatusline](https://openfree.tools/zh/ccstatusline) | 可定制的 Claude Code CLI 状态行格式化工具 | 13.4K | MIT | [官网](https://github.com/sirmalloc/ccstatusline) · [GitHub](https://github.com/sirmalloc/ccstatusline) |
+| [dsh-TUI](https://openfree.tools/zh/dsh-tui) | DeepSeek Harness 的 Claude Code 风格终端界面插件 | 9.7K | MIT | [官网](https://github.com/ccch1mneyyy/dsh-TUI) · [GitHub](https://github.com/ccch1mneyyy/dsh-TUI) |
 | [Kaku](https://openfree.tools/zh/kaku) | 快速、对 AI 友好的 Mac 终端 | 6.3K | MIT | [官网](https://kaku.fun/) · [GitHub](https://github.com/tw93/Kaku) |
 | [tuios](https://openfree.tools/zh/tuios) | 面向编码代理的终端窗口管理器。 | 5.9K | MIT | [官网](https://tuios.dev/) · [GitHub](https://github.com/Gaurav-Gosain/tuios) |
 | [rust-anything](https://openfree.tools/zh/rust-anything) | 用 Rust 逐步重写应用，每一块都经过验证。 | 4.1K | MIT | [官网](https://www.npmjs.com/package/rust-anything) · [GitHub](https://github.com/erkamyaman/rust-anything) |
@@ -779,6 +781,7 @@
 | [Phone Harness](https://openfree.tools/zh/phone-harness) | 让 AI 智能体使用你的手机。 | 4.6K | MIT | [官网](http://phone-harness.com/) · [GitHub](https://github.com/phone-harness/phone-harness) |
 | [MR Office](https://openfree.tools/zh/mr-office) | 面向真实文件的开源 AI 办公套件 | 4.5K | AGPL-3.0 | [官网](https://osp.fyi/mroffice) · [GitHub](https://github.com/XinaTian/MROffice) |
 | [AiSOC](https://openfree.tools/zh/aisoc) | 开源自托管的 AI 安全运营中心 | 4.4K | MIT | [官网](https://beenuar.github.io/AiSOC/) · [GitHub](https://github.com/beenuar/AiSOC) |
+| [Bob](https://openfree.tools/zh/bob) | 面向 AI 智能体的 3D 建模、灯光与渲染引擎 | 4.1K | MIT | [官网](https://github.com/bndrwe/bob/releases/latest) · [GitHub](https://github.com/Bndrwe/bob) |
 | [PipesHub](https://openfree.tools/zh/pipeshub) | 面向 AI 智能体的开源、权限感知上下文层 | 4.0K | Apache-2.0 | [官网](https://pipeshub.com/) · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) |
 | [fast-anything](https://openfree.tools/zh/fast-anything) | 无需重写整个应用，只把慢的那 5% 换成 Rust。 | 3.6K | MIT | [官网](https://osp.fyi/fast-anything) · [GitHub](https://github.com/EL4CTEO/fast-anything) |
 | [Mailflare](https://openfree.tools/zh/mailflare) | 面向个人与团队的专业邮箱 | 3.6K | AGPL-3.0 | [官网](https://mailflare.co/) · [GitHub](https://github.com/hieunc229/mailflare) |
@@ -789,6 +792,7 @@
 | [Memanto](https://openfree.tools/zh/memanto) | AI 智能体钟爱的记忆层。 | 2.5K | Apache-2.0 | [官网](https://osp.fyi/memanto) · [GitHub](https://github.com/moorcheh-ai/memanto) |
 | [Dulus](https://openfree.tools/zh/dulus) | 面向桌面与终端的 AI 队友。 | 2.4K | GPL-3.0 | [官网](https://osp.fyi/dulus) · [GitHub](https://github.com/KevRojo/Dulus) |
 | [Doop](https://openfree.tools/zh/doop) | 在共享画布上与 AI 智能体实时设计 | 2.2K | AGPL-3.0 | [官网](https://doop.design/) · [GitHub](https://github.com/kgoedecke/doop) |
+| [Lody](https://openfree.tools/zh/lody) | 为所有编码智能体提供统一工作空间。 | 2.2K | Apache-2.0 | [官网](https://lody.ai/) · [GitHub](https://github.com/LodyAI/Lody) |
 | [Zword](https://openfree.tools/zh/zword) | 数秒反编译整个二进制，服务 AI 智能体 | 2.2K | Apache-2.0 | [官网](https://osp.fyi/zword) · [GitHub](https://github.com/sai2fast/zword) |
 | [boss-agent-cli](https://openfree.tools/zh/boss-agent-cli) | 面向真人与 AI Agent 的 BOSS 直聘 CLI | 2.2K | MIT | [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) |
 | [GitLab MCP Server](https://openfree.tools/zh/gitlab-mcp-server) | 连接 AI 客户端与 GitLab 的 MCP 服务器 | 2.1K | MIT | [官网](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |
@@ -810,6 +814,7 @@
 | [Poo](https://openfree.tools/zh/poo) | 安全释放开发构建、缓存与代理工作树占用的磁盘空间 | 0.7K | MIT | [官网](https://poo.morajabi.com/) · [GitHub](https://github.com/morajabi/poo) |
 | [Augur](https://openfree.tools/zh/augur) | 本地优先的投资研究记忆系统 | 0.7K | MIT | [官网](https://github.com/BruceLanLan/augur) · [GitHub](https://github.com/BruceLanLan/augur) |
 | [TemPad Dev](https://openfree.tools/zh/tempad-dev) | 设计与开发，无缝连接。 | 0.6K | MIT | [官网](https://tempad.dev/) · [GitHub](https://github.com/ecomfe/tempad-dev) |
+| [Blood Browser](https://openfree.tools/zh/blood-browser) | 用 Blood 从零编写的无头浏览器 | 0.6K | MIT | [官网](https://bloodbrowser.context.dev/) · [GitHub](https://github.com/context-dot-dev/blood-browser) |
 | [mcp-ssh-manager](https://openfree.tools/zh/mcp-ssh-manager) | 面向 AI 代理的 SSH 访问，支持人工审批 | 0.5K | MIT | [官网](https://www.npmjs.com/package/mcp-ssh-manager) · [GitHub](https://github.com/bvisible/mcp-ssh-manager) |
 | [HQBase](https://openfree.tools/zh/hqbase) | 在您 Cloudflare 账户中运行的 AI 原生团队共享邮箱 | 0.3K | AGPL-3.0 | [官网](https://hqbase.io/) · [GitHub](https://github.com/HQBase/hqbase) |
 | [Octop Browser](https://openfree.tools/zh/octop-browser) | 直连 CDP 的轻量级浏览器自动化工具，精准可靠。 | 0.0K | MIT | [官网](https://octop.cloud/) · [GitHub](https://github.com/TencentCloud/octop-browser) |
@@ -827,6 +832,7 @@
 | [Mercury Agent](https://openfree.tools/zh/mercury-agent) | 先询问再行动的 soul 驱动 AI 智能体 | 3.8K | MIT | [官网](https://mercuryagent.sh/) · [GitHub](https://github.com/cosmicstack-labs/mercury-agent) |
 | [Beacon](https://openfree.tools/zh/beacon) | 面向编程代理的自我改进记忆层 | 2.5K | MIT | [官网](https://beacon.sh/) · [GitHub](https://github.com/Asymptote-Labs/agent-beacon) |
 | [Linger](https://openfree.tools/zh/linger) | 完全运行在个人电脑上的开源个人智能体 | 0.7K | Other | [官网](https://github.com/simplexai-labs/linger) · [GitHub](https://github.com/simplexai-labs/linger) |
+| [Knowledge Compiler](https://openfree.tools/zh/knowledge-compiler) | 为 AI 编程代理提供跨会话的本地持久记忆 | 0.6K | Apache-2.0 | [官网](https://googlecloudplatform.github.io/knowledge-compiler/) · [GitHub](https://github.com/GoogleCloudPlatform/knowledge-compiler) |
 | [Hy-Memory](https://openfree.tools/zh/hy-memory) | 面向自演化 LLM 智能体的双系统认知记忆引擎。 | 0.3K | Other | [官网](https://github.com/Tencent-Hunyuan/Hy-Memory) · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Memory) |
 | [Octop Memory](https://openfree.tools/zh/octop-2) | 懂你、帮你、陪你成长的智能伙伴 | 0.1K | MIT | [官网](https://octop.cloud/) · [GitHub](https://github.com/TencentCloud/octop-memory) |
 

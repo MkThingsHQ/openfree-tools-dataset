@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**663 projects · 83 subcategories · Synced daily**
+**669 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -296,6 +296,7 @@ No published projects yet.
 | [TubeHaus](https://openfree.tools/tubehaus) | YouTube without Google looking over your shoulder. | 1.0K | AGPL-3.0 | [Website](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
 | [iap2loc](https://openfree.tools/iap2loc) | Cross-platform iOS virtual location and route simulator | 0.9K | GPL-3.0 | [Website](https://github.com/D1ngtalk/iap2loc) · [GitHub](https://github.com/D1ngtalk/iap2loc) |
 | [TeleDrive](https://openfree.tools/teledrive) | A cloud drive in your own Telegram | 0.8K | Apache-2.0 | [Website](https://mahmud0808.github.io/TeleDrive/) · [GitHub](https://github.com/Mahmud0808/TeleDrive) |
+| [Tequila](https://openfree.tools/tequila) | D3D12 visual-parity and stability launcher for NVIDIA RTX | 0.7K | GPL-3.0 | [Website](https://github.com/recompdev/tequila) · [GitHub](https://github.com/recompdev/tequila) |
 | [rustyfiles](https://openfree.tools/rustyfiles) | A fast file manager that never freezes | 0.6K | MIT | [Website](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | [Fresher](https://openfree.tools/fresher) | See what fills your developer Mac and reclaim space safely. | 0.5K | Apache-2.0 | [Website](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
 | [Walkthrough](https://openfree.tools/walkthrough) | Diagnose VR tracker drops from openhouse recordings | 0.0K | MIT | [Website](https://github.com/NexRushVr/walkthrough) · [GitHub](https://github.com/NexRushVr/walkthrough) |
@@ -554,6 +555,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [V](https://openfree.tools/v) | A small, fast, safe compiled language | 38.2K | MIT | [Website](https://osp.fyi/v) · [GitHub](https://github.com/vlang/v) |
 | [ccstatusline](https://openfree.tools/ccstatusline) | Customizable status line formatter for Claude Code CLI | 13.4K | MIT | [Website](https://github.com/sirmalloc/ccstatusline) · [GitHub](https://github.com/sirmalloc/ccstatusline) |
+| [dsh-TUI](https://openfree.tools/dsh-tui) | Claude Code-style terminal UI for DeepSeek Harness | 9.7K | MIT | [Website](https://github.com/ccch1mneyyy/dsh-TUI) · [GitHub](https://github.com/ccch1mneyyy/dsh-TUI) |
 | [Kaku](https://openfree.tools/kaku) | A fast, AI-friendly Mac terminal | 6.3K | MIT | [Website](https://kaku.fun/) · [GitHub](https://github.com/tw93/Kaku) |
 | [tuios](https://openfree.tools/tuios) | A terminal window manager for coding agents. | 5.9K | MIT | [Website](https://tuios.dev/) · [GitHub](https://github.com/Gaurav-Gosain/tuios) |
 | [rust-anything](https://openfree.tools/rust-anything) | Rewrite your app in Rust, one verified piece at a time. | 4.1K | MIT | [Website](https://www.npmjs.com/package/rust-anything) · [GitHub](https://github.com/erkamyaman/rust-anything) |
@@ -780,6 +782,7 @@ No published projects yet.
 | [Phone Harness](https://openfree.tools/phone-harness) | Let your AI agent use your phone. | 4.6K | MIT | [Website](http://phone-harness.com/) · [GitHub](https://github.com/phone-harness/phone-harness) |
 | [MR Office](https://openfree.tools/mr-office) | Open-source AI office suite for real files | 4.5K | AGPL-3.0 | [Website](https://osp.fyi/mroffice) · [GitHub](https://github.com/XinaTian/MROffice) |
 | [AiSOC](https://openfree.tools/aisoc) | Open-source, self-hostable AI security operations center | 4.4K | MIT | [Website](https://beenuar.github.io/AiSOC/) · [GitHub](https://github.com/beenuar/AiSOC) |
+| [Bob](https://openfree.tools/bob) | 3D modeling, lighting and rendering engine for AI agents | 4.1K | MIT | [Website](https://github.com/bndrwe/bob/releases/latest) · [GitHub](https://github.com/Bndrwe/bob) |
 | [PipesHub](https://openfree.tools/pipeshub) | Open-source, permission-aware context for AI agents | 4.0K | Apache-2.0 | [Website](https://pipeshub.com/) · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) |
 | [fast-anything](https://openfree.tools/fast-anything) | Don't rewrite it in Rust. Rewrite the 5% that's slow. | 3.6K | MIT | [Website](https://osp.fyi/fast-anything) · [GitHub](https://github.com/EL4CTEO/fast-anything) |
 | [Mailflare](https://openfree.tools/mailflare) | Professional email for individuals and teams | 3.6K | AGPL-3.0 | [Website](https://mailflare.co/) · [GitHub](https://github.com/hieunc229/mailflare) |
@@ -790,6 +793,7 @@ No published projects yet.
 | [Memanto](https://openfree.tools/memanto) | Memory that AI agents love. | 2.5K | Apache-2.0 | [Website](https://osp.fyi/memanto) · [GitHub](https://github.com/moorcheh-ai/memanto) |
 | [Dulus](https://openfree.tools/dulus) | Your AI teammate for the desktop and terminal. | 2.4K | GPL-3.0 | [Website](https://osp.fyi/dulus) · [GitHub](https://github.com/KevRojo/Dulus) |
 | [Doop](https://openfree.tools/doop) | Design with AI agents on a live shared canvas | 2.2K | AGPL-3.0 | [Website](https://doop.design/) · [GitHub](https://github.com/kgoedecke/doop) |
+| [Lody](https://openfree.tools/lody) | One workspace for all your coding agents. | 2.2K | Apache-2.0 | [Website](https://lody.ai/) · [GitHub](https://github.com/LodyAI/Lody) |
 | [Zword](https://openfree.tools/zword) | Decompile whole binaries in seconds for AI agents | 2.2K | Apache-2.0 | [Website](https://osp.fyi/zword) · [GitHub](https://github.com/sai2fast/zword) |
 | [boss-agent-cli](https://openfree.tools/boss-agent-cli) | BOSS Zhipin CLI for humans and AI agents | 2.2K | MIT | [Website](https://can4hou6joeng4.github.io/boss-agent-cli/) · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) |
 | [GitLab MCP Server](https://openfree.tools/gitlab-mcp-server) | MCP server for GitLab projects, MRs, issues, and pipelines | 2.1K | MIT | [Website](https://zereight.github.io/gitlab-mcp/) · [GitHub](https://github.com/zereight/gitlab-mcp) |
@@ -811,6 +815,7 @@ No published projects yet.
 | [Poo](https://openfree.tools/poo) | Safely free disk space from dev builds, caches and worktrees | 0.7K | MIT | [Website](https://poo.morajabi.com/) · [GitHub](https://github.com/morajabi/poo) |
 | [Augur](https://openfree.tools/augur) | Local-first investment research memory system | 0.7K | MIT | [Website](https://github.com/BruceLanLan/augur) · [GitHub](https://github.com/BruceLanLan/augur) |
 | [TemPad Dev](https://openfree.tools/tempad-dev) | Design &amp; dev. Connected. | 0.6K | MIT | [Website](https://tempad.dev/) · [GitHub](https://github.com/ecomfe/tempad-dev) |
+| [Blood Browser](https://openfree.tools/blood-browser) | A headless browser written from scratch in Blood | 0.6K | MIT | [Website](https://bloodbrowser.context.dev/) · [GitHub](https://github.com/context-dot-dev/blood-browser) |
 | [mcp-ssh-manager](https://openfree.tools/mcp-ssh-manager) | SSH access for AI agents, with human approval | 0.5K | MIT | [Website](https://www.npmjs.com/package/mcp-ssh-manager) · [GitHub](https://github.com/bvisible/mcp-ssh-manager) |
 | [HQBase](https://openfree.tools/hqbase) | AI-native shared email workspace on your Cloudflare account | 0.3K | AGPL-3.0 | [Website](https://hqbase.io/) · [GitHub](https://github.com/HQBase/hqbase) |
 | [Octop Browser](https://openfree.tools/octop-browser) | Agent-first browser automation via direct CDP. | 0.0K | MIT | [Website](https://octop.cloud/) · [GitHub](https://github.com/TencentCloud/octop-browser) |
@@ -828,6 +833,7 @@ No published projects yet.
 | [Mercury Agent](https://openfree.tools/mercury-agent) | Soul-driven AI agent that asks before it acts. | 3.8K | MIT | [Website](https://mercuryagent.sh/) · [GitHub](https://github.com/cosmicstack-labs/mercury-agent) |
 | [Beacon](https://openfree.tools/beacon) | Self-improving memory for coding agents | 2.5K | MIT | [Website](https://beacon.sh/) · [GitHub](https://github.com/Asymptote-Labs/agent-beacon) |
 | [Linger](https://openfree.tools/linger) | Open-source personal agent that runs fully on your PC | 0.7K | Other | [Website](https://github.com/simplexai-labs/linger) · [GitHub](https://github.com/simplexai-labs/linger) |
+| [Knowledge Compiler](https://openfree.tools/knowledge-compiler) | Persistent local memory for AI coding agents | 0.6K | Apache-2.0 | [Website](https://googlecloudplatform.github.io/knowledge-compiler/) · [GitHub](https://github.com/GoogleCloudPlatform/knowledge-compiler) |
 | [Hy-Memory](https://openfree.tools/hy-memory) | Dual-system cognitive memory for self-evolving LLM agents. | 0.3K | Other | [Website](https://github.com/Tencent-Hunyuan/Hy-Memory) · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Memory) |
 | [Octop Memory](https://openfree.tools/octop-2) | Your intelligent partner that understands and grows with you | 0.1K | MIT | [Website](https://octop.cloud/) · [GitHub](https://github.com/TencentCloud/octop-memory) |
 
