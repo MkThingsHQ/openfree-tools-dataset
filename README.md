@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**669 projects · 83 subcategories · Synced daily**
+**677 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -137,6 +137,7 @@ No sponsors yet.
 | [Buzz](https://openfree.tools/buzz) | A self-hostable workspace for humans and AI agents | 37.2K | Apache-2.0 | [Website](https://github.com/block/buzz) · [GitHub](https://github.com/block/buzz) |
 | [Strata](https://openfree.tools/strata) | Run Qwen3.8-Flash-Next on your own PC | 31.2K | MIT | [Website](https://github.com/Niko1221/Strata) · [GitHub](https://github.com/Niko1221/Strata) |
 | [LangBot](https://openfree.tools/langbot) | Production-grade platform for building agentic IM bots | 20.4K | Apache-2.0 | [Website](https://github.com/langbot-app/LangBot) · [GitHub](https://github.com/langbot-app/LangBot) |
+| [Pi Web](https://openfree.tools/pi-web) | Browser UI for the pi coding agent | 9.3K | MIT | [Website](https://github.com/agegr/pi-web) · [GitHub](https://github.com/agegr/pi-web) |
 | [Jev Chat Assistant](https://openfree.tools/jev-chat-assistant) | Reads chats, judges intent, drafts replies you send | 8.1K | MIT | [Website](https://chatjevs.com/) · [GitHub](https://github.com/jev-chat/jev-chat-jarvis) |
 | [TurboFieldfare](https://openfree.tools/turbofieldfare) | Gemma 4 26B-A4B inference in about 2 GB of RAM | 7.4K | Apache-2.0 | [Website](https://github.com/drumih/turbo-fieldfare) · [GitHub](https://github.com/drumih/turbo-fieldfare) |
 | [MausBot](https://openfree.tools/openmausbot) | Your own team of AI bots, on your machine | 7.1K | Apache-2.0 | [Website](https://github.com/milind-soni/OpenMausBot) · [GitHub](https://github.com/milind-soni/OpenMausBot) |
@@ -146,6 +147,7 @@ No sponsors yet.
 | [Locally Uncensored](https://openfree.tools/locally-uncensored) | Free, open-source local AI studio for desktop | 3.0K | AGPL-3.0 | [Website](https://locallyuncensored.com/) · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) |
 | [Hermex](https://openfree.tools/hermex) | Native iPhone and iPad client for self-hosted Hermes agents | 2.2K | MIT | [Website](https://hermexapp.com/) · [GitHub](https://github.com/uzairansaruzi/hermex) |
 | [Switch AI](https://openfree.tools/switch-ai) | Manage your agentic workforce in shared chat rooms | 1.8K | Other | [Website](https://www.switchagents.ai/) · [GitHub](https://github.com/sandbox-quantum/switch) |
+| [Agent WeChat](https://openfree.tools/agent-wechat) | Open-source WeChat client for desktop, CLI, API, and agents | 1.5K | MIT | [Website](https://thisnick.github.io/agent-wechat/) · [GitHub](https://github.com/thisnick/agent-wechat) |
 | [agentes.chat](https://openfree.tools/agentes-chat) | AI agents in your team's chat | 1.4K | AGPL-3.0 | [Website](https://agentes.chat/) · [GitHub](https://github.com/agentes-chat/agentes-chat) |
 | [AnyModelBot](https://openfree.tools/anymodelbot) | Open-source, local-first AI assistant on your computer | 1.0K | MIT | [Website](https://anymodel.bot/) · [GitHub](https://github.com/modelflare-ai/AnyModelBot) |
 | [Ember](https://openfree.tools/ember) | Open source team chat on your own Cloudflare account | 0.6K | MIT | [Website](https://github.com/NYLLON-SOFTWARE/ember-cloudflare) · [GitHub](https://github.com/NYLLON-SOFTWARE/ember-cloudflare) |
@@ -271,10 +273,12 @@ No published projects yet.
 | [TelemetryCleaner](https://openfree.tools/telemetrycleaner) | No-root cleanup of carrier telemetry on Chinese Android | 8.6K | MIT | [Website](https://github.com/Eynnzerr/TelemetryCleaner) · [GitHub](https://github.com/Eynnzerr/TelemetryCleaner) |
 | [KeePassDX](https://openfree.tools/keepassdx) | Open source password and passkey manager for Android | 7.9K | GPL-3.0 | [Website](https://www.keepassdx.com/) · [GitHub](https://github.com/Kunzisoft/KeePassDX) |
 | [Mountpoint for Amazon S3](https://openfree.tools/mountpoint-for-amazon-s3) | Mount an Amazon S3 bucket as a local file system | 5.8K | Apache-2.0 | [Website](https://osp.fyi/mountpoint-s3) · [GitHub](https://github.com/awslabs/mountpoint-s3) |
+| [simslim](https://openfree.tools/simslim) | Run more simulators on one Mac | 5.2K | MIT | [Website](https://github.com/MobAI-App/simslim) · [GitHub](https://github.com/MobAI-App/simslim) |
 | [Nginx Ultimate Bad Bot Blocker](https://openfree.tools/nginx-ultimate-bad-bot-blocker) | Block bad bots and spam referrers at the Nginx level | 4.9K | Other | [Website](https://osp.fyi/nginx-ultimate-bad-bot-blocker) · [GitHub](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) |
 | [Mochy Music](https://openfree.tools/mochy-music) | Open-source Android music player that doesn't phone home | 4.7K | GPL-3.0 | [Website](https://osp.fyi/mochy-music) · [GitHub](https://github.com/realidkroo/Mochy-Music) |
 | [Zen](https://openfree.tools/zen) | System-wide ad-blocker and privacy guard | 4.5K | MIT | [Website](https://osp.fyi/zen-desktop) · [GitHub](https://github.com/irbis-sh/zen-desktop) |
 | [Search](https://openfree.tools/search) | A small, quiet WebKit browser for macOS | 4.2K | MIT | [Website](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
+| [esp32-c3-adblock](https://openfree.tools/esp32-c3-adblock) | DNS ad-blocker on a $2 ESP32-C3 using flash-stored hashes | 3.9K | MIT | [Website](https://github.com/M-Abozaid/esp32-c3-adblock) · [GitHub](https://github.com/M-Abozaid/esp32-c3-adblock) |
 | [xnulinux](https://openfree.tools/xnulinux) | Run macOS userspace on Linux without a hypervisor | 3.4K | Other | [Website](https://osp.fyi/xnulinux) · [GitHub](https://github.com/AFK-surf/xnulinux) |
 | [PhoneBox](https://openfree.tools/phonebox) | Turn an old Android phone into a desk panel and control deck | 3.2K | MIT | [Website](https://ersinkoc.github.io/phonebox/) · [GitHub](https://github.com/ersinkoc/phonebox) |
 | [WSM](https://openfree.tools/wsm) | Run macOS apps on Windows, WSL-style | 3.2K | — | [Website](https://osp.fyi/wsm) · [GitHub](https://github.com/mxhm11cr/WSM) |
@@ -621,6 +625,7 @@ No published projects yet.
 | [Omnigent](https://openfree.tools/omnigent) | The open-source meta-harness for all your AI agents. | 10.2K | Apache-2.0 | [Website](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
 | [Decepticon](https://openfree.tools/decepticon) | Autonomous red team agent for security research | 7.3K | Apache-2.0 | [Website](https://github.com/BitterSecurity/Decepticon) · [GitHub](https://github.com/BitterSecurity/Decepticon) |
 | [Oh My Hermes](https://openfree.tools/oh-my-hermes) | The ultrawork agent with AI coworkers wired into you. | 6.6K | MIT | [Website](https://omher.app/) · [GitHub](https://github.com/rlaope/oh-my-hermes) |
+| [Future AGI](https://openfree.tools/future-agi) | Open-source platform for self-improving AI agents | 6.5K | Apache-2.0 | [Website](https://github.com/future-agi/future-agi) · [GitHub](https://github.com/future-agi/future-agi) |
 | [NVIDIA-Labs Open Computer Agent (NOCA)](https://openfree.tools/nvidia-labs-open-computer-agent-noca) | Computer-use automation for desktop, browser, and terminal | 6.5K | Apache-2.0 | [Website](https://docs.nvidia.com/noca/docs/overview) · [GitHub](https://github.com/NVIDIA/NOCA) |
 | [TrueForge](https://openfree.tools/trueforge) | Open-source runtime for turning LLMs into agents | 6.3K | MIT | [Website](https://trueforge.dev/) · [GitHub](https://github.com/truefoundry/trueforge) |
 | [Rivet](https://openfree.tools/rivet) | The orchestrator for agentic workloads. | 6.2K | Apache-2.0 | [Website](https://www.rivet.dev/) · [GitHub](https://github.com/rivet-dev/rivet) |
@@ -1041,7 +1046,9 @@ No published projects yet.
 | [Univer](https://openfree.tools/univer) | Open-source Office SDK for apps and AI agents | 25.0K | Apache-2.0 | [Website](https://github.com/dream-num/univer) · [GitHub](https://github.com/dream-num/univer) |
 | [AG-UI](https://openfree.tools/ag-ui) | Open event-based protocol for agent-user interaction | 17.2K | MIT | [Website](https://github.com/ag-ui-protocol/ag-ui) · [GitHub](https://github.com/ag-ui-protocol/ag-ui) |
 | [Astryx](https://openfree.tools/astryx) | Fully customizable, agent-ready React design system | 13.8K | MIT | [Website](http://astryx.atmeta.com/) · [GitHub](https://github.com/meta/astryx) |
+| [Everything](https://openfree.tools/everything) | Open-source alternatives to the world’s software. | 12.5K | MIT | [Website](https://github.com/HeyPuter/everything) · [GitHub](https://github.com/HeyPuter/everything) |
 | [Ollama Python Library](https://openfree.tools/ollama-python-library) | Official Python client for local and cloud Ollama models | 10.7K | MIT | [Website](https://osp.fyi/ollama-python) · [GitHub](https://github.com/ollama/ollama-python) |
+| [Liquid Glass](https://openfree.tools/liquid-glass) | React components drawn in WebGL2. | 8.2K | MIT | [Website](https://liquidglass.onemorethink.dev/) · [GitHub](https://github.com/bilalgursen/liquid-glass) |
 | [Oat UI](https://openfree.tools/oat-ui) | Semantic, minimal, dependency-free UI library | 5.6K | MIT | [Website](https://osp.fyi/oat) · [GitHub](https://github.com/knadh/oat) |
 | [LNDev UI](https://openfree.tools/lndev-ui) | Open-source shadcn/ui layouts for project management | 4.7K | MIT | [Website](https://circle.lndev.me/) · [GitHub](https://github.com/ln-dev7/circle) |
 | [Ollama JavaScript Library](https://openfree.tools/ollama-javascript-library) | Official JavaScript client for Ollama | 4.4K | MIT | [Website](https://osp.fyi/ollama-js) · [GitHub](https://github.com/ollama/ollama-js) |
@@ -1105,6 +1112,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [MarkItDown](https://openfree.tools/markitdown) | Convert documents and media to Markdown for LLMs | 191.8K | MIT | [Website](https://github.com/microsoft/markitdown) · [GitHub](https://github.com/microsoft/markitdown) |
 | [PaddleOCR](https://openfree.tools/paddleocr) | Global Leading OCR Toolkit &amp; Document AI Engine | 90.2K | Apache-2.0 | [Website](https://www.paddleocr.com/) · [GitHub](https://github.com/PaddlePaddle/PaddleOCR) |
+| [MinerU](https://openfree.tools/mineru) | Turn complex documents into AI-ready Markdown and data | 86.3K | Other | [Website](https://github.com/opendatalab/MinerU) · [GitHub](https://github.com/opendatalab/MinerU) |
 | [Docling](https://openfree.tools/docling) | Get your documents ready for gen AI | 68.0K | MIT | [Website](https://docling-project.github.io/docling) · [GitHub](https://github.com/docling-project/docling) |
 | [PPT Master](https://openfree.tools/ppt-master) | AI generates natively editable PPTX from any document | 56.6K | MIT | [Website](https://hugohe3.github.io/ppt-master-examples/) · [GitHub](https://github.com/hugohe3/ppt-master) |
 | [PDFMathTranslate](https://openfree.tools/pdfmathtranslate) | Scientific PDF translation with preserved layouts | 38.1K | AGPL-3.0 | [Website](https://pdf2zh.com/) · [GitHub](https://github.com/PDFMathTranslate/PDFMathTranslate) |

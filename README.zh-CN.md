@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**669 个项目 · 83 个二级分类 · 每日同步**
+**677 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -136,6 +136,7 @@
 | [Buzz](https://openfree.tools/zh/buzz) | 人类与 AI 代理可共同使用的自托管工作区 | 37.2K | Apache-2.0 | [官网](https://github.com/block/buzz) · [GitHub](https://github.com/block/buzz) |
 | [Strata](https://openfree.tools/zh/strata) | 在自己的 PC 上运行 Qwen3.8-Flash-Next | 31.2K | MIT | [官网](https://github.com/Niko1221/Strata) · [GitHub](https://github.com/Niko1221/Strata) |
 | [LangBot](https://openfree.tools/zh/langbot) | 生产级智能 IM 机器人构建平台 | 20.4K | Apache-2.0 | [官网](https://github.com/langbot-app/LangBot) · [GitHub](https://github.com/langbot-app/LangBot) |
+| [Pi Web](https://openfree.tools/zh/pi-web) | pi 编码代理的浏览器界面 | 9.3K | MIT | [官网](https://github.com/agegr/pi-web) · [GitHub](https://github.com/agegr/pi-web) |
 | [Jev Chat Assistant](https://openfree.tools/zh/jev-chat-assistant) | 先读聊天，判断意图，起草回复，发送由你决定 | 8.1K | MIT | [官网](https://chatjevs.com/) · [GitHub](https://github.com/jev-chat/jev-chat-jarvis) |
 | [TurboFieldfare](https://openfree.tools/zh/turbofieldfare) | 在约 2 GB 内存中运行 Gemma 4 26B-A4B | 7.4K | Apache-2.0 | [官网](https://github.com/drumih/turbo-fieldfare) · [GitHub](https://github.com/drumih/turbo-fieldfare) |
 | [MausBot](https://openfree.tools/zh/openmausbot) | 在你自己的电脑上运行你的 AI 机器人团队 | 7.1K | Apache-2.0 | [官网](https://github.com/milind-soni/OpenMausBot) · [GitHub](https://github.com/milind-soni/OpenMausBot) |
@@ -145,6 +146,7 @@
 | [Locally Uncensored](https://openfree.tools/zh/locally-uncensored) | 免费开源的桌面本地 AI 工作室 | 3.0K | AGPL-3.0 | [官网](https://locallyuncensored.com/) · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) |
 | [Hermex](https://openfree.tools/zh/hermex) | 用于自托管 Hermes 智能体的原生 iPhone 与 iPad 客户端 | 2.2K | MIT | [官网](https://hermexapp.com/) · [GitHub](https://github.com/uzairansaruzi/hermex) |
 | [Switch AI](https://openfree.tools/zh/switch-ai) | 在共享聊天室中管理智能体员工队伍 | 1.8K | Other | [官网](https://www.switchagents.ai/) · [GitHub](https://github.com/sandbox-quantum/switch) |
+| [Agent WeChat](https://openfree.tools/zh/agent-wechat) | 面向桌面端、命令行、API 与智能体的开源微信客户端 | 1.5K | MIT | [官网](https://thisnick.github.io/agent-wechat/) · [GitHub](https://github.com/thisnick/agent-wechat) |
 | [agentes.chat](https://openfree.tools/zh/agentes-chat) | 把 AI Agent 放进团队聊天 | 1.4K | AGPL-3.0 | [官网](https://agentes.chat/) · [GitHub](https://github.com/agentes-chat/agentes-chat) |
 | [AnyModelBot](https://openfree.tools/zh/anymodelbot) | 住在你电脑里的开源 AI 搭子，一个 Key 畅用主流模型 | 1.0K | MIT | [官网](https://anymodel.bot/) · [GitHub](https://github.com/modelflare-ai/AnyModelBot) |
 | [Ember](https://openfree.tools/zh/ember) | 开源团队聊天，部署在自己的 Cloudflare 账户 | 0.6K | MIT | [官网](https://github.com/NYLLON-SOFTWARE/ember-cloudflare) · [GitHub](https://github.com/NYLLON-SOFTWARE/ember-cloudflare) |
@@ -270,10 +272,12 @@
 | [TelemetryCleaner](https://openfree.tools/zh/telemetrycleaner) | 免 Root 清理国产安卓预装运营商遥测组件 | 8.6K | MIT | [官网](https://github.com/Eynnzerr/TelemetryCleaner) · [GitHub](https://github.com/Eynnzerr/TelemetryCleaner) |
 | [KeePassDX](https://openfree.tools/zh/keepassdx) | 安卓开源密码与通行密钥管理器 | 7.9K | GPL-3.0 | [官网](https://www.keepassdx.com/) · [GitHub](https://github.com/Kunzisoft/KeePassDX) |
 | [Mountpoint for Amazon S3](https://openfree.tools/zh/mountpoint-for-amazon-s3) | 将 Amazon S3 存储桶挂载为本地文件系统 | 5.8K | Apache-2.0 | [官网](https://osp.fyi/mountpoint-s3) · [GitHub](https://github.com/awslabs/mountpoint-s3) |
+| [simslim](https://openfree.tools/zh/simslim) | 在一台 Mac 上运行更多模拟器 | 5.2K | MIT | [官网](https://github.com/MobAI-App/simslim) · [GitHub](https://github.com/MobAI-App/simslim) |
 | [Nginx Ultimate Bad Bot Blocker](https://openfree.tools/zh/nginx-ultimate-bad-bot-blocker) | 在 Nginx 层提前拦截恶意爬虫与垃圾流量 | 4.9K | Other | [官网](https://osp.fyi/nginx-ultimate-bad-bot-blocker) · [GitHub](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) |
 | [Mochy Music](https://openfree.tools/zh/mochy-music) | 不收集数据的开源 Android 音乐播放器 | 4.7K | GPL-3.0 | [官网](https://osp.fyi/mochy-music) · [GitHub](https://github.com/realidkroo/Mochy-Music) |
 | [Zen](https://openfree.tools/zh/zen) | 系统级广告拦截与隐私防护 | 4.5K | MIT | [官网](https://osp.fyi/zen-desktop) · [GitHub](https://github.com/irbis-sh/zen-desktop) |
 | [Search](https://openfree.tools/zh/search) | 小巧安静的 macOS WebKit 浏览器 | 4.2K | MIT | [官网](https://osp.fyi/search) · [GitHub](https://github.com/driceroland/Search) |
+| [esp32-c3-adblock](https://openfree.tools/zh/esp32-c3-adblock) | 基于 ESP32-C3 的无 PSRAM DNS 广告拦截器 | 3.9K | MIT | [官网](https://github.com/M-Abozaid/esp32-c3-adblock) · [GitHub](https://github.com/M-Abozaid/esp32-c3-adblock) |
 | [xnulinux](https://openfree.tools/zh/xnulinux) | 在 arm64 Linux 上无需虚拟机管理程序运行 macOS 桌面 | 3.4K | Other | [官网](https://osp.fyi/xnulinux) · [GitHub](https://github.com/AFK-surf/xnulinux) |
 | [PhoneBox](https://openfree.tools/zh/phonebox) | 把旧安卓手机变成电脑桌面面板与触控台 | 3.2K | MIT | [官网](https://ersinkoc.github.io/phonebox/) · [GitHub](https://github.com/ersinkoc/phonebox) |
 | [WSM](https://openfree.tools/zh/wsm) | 在 Windows 上以 WSL 方式运行 macOS 应用 | 3.2K | — | [官网](https://osp.fyi/wsm) · [GitHub](https://github.com/mxhm11cr/WSM) |
@@ -620,6 +624,7 @@
 | [Omnigent](https://openfree.tools/zh/omnigent) | 面向所有 AI 代理的开源元框架 | 10.2K | Apache-2.0 | [官网](https://omnigent.ai/) · [GitHub](https://github.com/omnigent-ai/omnigent) |
 | [Decepticon](https://openfree.tools/zh/decepticon) | 面向安全研究的自主红队智能体 | 7.3K | Apache-2.0 | [官网](https://github.com/BitterSecurity/Decepticon) · [GitHub](https://github.com/BitterSecurity/Decepticon) |
 | [Oh My Hermes](https://openfree.tools/zh/oh-my-hermes) | 内置 AI 协作伙伴的超强工作智能体 | 6.6K | MIT | [官网](https://omher.app/) · [GitHub](https://github.com/rlaope/oh-my-hermes) |
+| [Future AGI](https://openfree.tools/zh/future-agi) | 面向自改进 AI Agent 的开源平台 | 6.5K | Apache-2.0 | [官网](https://github.com/future-agi/future-agi) · [GitHub](https://github.com/future-agi/future-agi) |
 | [NVIDIA-Labs Open Computer Agent (NOCA)](https://openfree.tools/zh/nvidia-labs-open-computer-agent-noca) | 面向桌面、浏览器与终端的计算机使用自动化 | 6.5K | Apache-2.0 | [官网](https://docs.nvidia.com/noca/docs/overview) · [GitHub](https://github.com/NVIDIA/NOCA) |
 | [TrueForge](https://openfree.tools/zh/trueforge) | 将 LLM 转化为可用智能体的开源运行时 | 6.3K | MIT | [官网](https://trueforge.dev/) · [GitHub](https://github.com/truefoundry/trueforge) |
 | [Rivet](https://openfree.tools/zh/rivet) | 面向智能体工作负载的编排器 | 6.2K | Apache-2.0 | [官网](https://www.rivet.dev/) · [GitHub](https://github.com/rivet-dev/rivet) |
@@ -1040,7 +1045,9 @@
 | [Univer](https://openfree.tools/zh/univer) | 面向应用与 AI 代理的开源 Office SDK | 25.0K | Apache-2.0 | [官网](https://github.com/dream-num/univer) · [GitHub](https://github.com/dream-num/univer) |
 | [AG-UI](https://openfree.tools/zh/ag-ui) | 开放、轻量、事件驱动的智能体与用户交互协议 | 17.2K | MIT | [官网](https://github.com/ag-ui-protocol/ag-ui) · [GitHub](https://github.com/ag-ui-protocol/ag-ui) |
 | [Astryx](https://openfree.tools/zh/astryx) | 可完全定制、面向智能体的 React 设计系统 | 13.8K | MIT | [官网](http://astryx.atmeta.com/) · [GitHub](https://github.com/meta/astryx) |
+| [Everything](https://openfree.tools/zh/everything) | 从零重建并开源全球软件的免费替代方案 | 12.5K | MIT | [官网](https://github.com/HeyPuter/everything) · [GitHub](https://github.com/HeyPuter/everything) |
 | [Ollama Python Library](https://openfree.tools/zh/ollama-python-library) | 本地与云端 Ollama 模型的官方 Python 客户端 | 10.7K | MIT | [官网](https://osp.fyi/ollama-python) · [GitHub](https://github.com/ollama/ollama-python) |
+| [Liquid Glass UI](https://openfree.tools/zh/liquid-glass) | 用 WebGL2 绘制的 React 组件。 | 8.2K | MIT | [官网](https://liquidglass.onemorethink.dev/) · [GitHub](https://github.com/bilalgursen/liquid-glass) |
 | [Oat UI](https://openfree.tools/zh/oat-ui) | 轻量、无依赖的语义化 UI 组件库 | 5.6K | MIT | [官网](https://osp.fyi/oat) · [GitHub](https://github.com/knadh/oat) |
 | [LNDev UI](https://openfree.tools/zh/lndev-ui) | 基于 shadcn/ui 的开源项目管理界面布局 | 4.7K | MIT | [官网](https://circle.lndev.me/) · [GitHub](https://github.com/ln-dev7/circle) |
 | [Ollama JavaScript Library](https://openfree.tools/zh/ollama-javascript-library) | Ollama 的官方 JavaScript 客户端 | 4.4K | MIT | [官网](https://osp.fyi/ollama-js) · [GitHub](https://github.com/ollama/ollama-js) |
@@ -1104,6 +1111,7 @@
 | --- | --- | ---: | --- | --- |
 | [MarkItDown](https://openfree.tools/zh/markitdown) | 将文档与媒体转换为 LLM 可用的 Markdown | 191.8K | MIT | [官网](https://github.com/microsoft/markitdown) · [GitHub](https://github.com/microsoft/markitdown) |
 | [PaddleOCR](https://openfree.tools/zh/paddleocr) | 全球领先的OCR工具包与文档AI引擎 | 90.2K | Apache-2.0 | [官网](https://www.paddleocr.com/) · [GitHub](https://github.com/PaddlePaddle/PaddleOCR) |
+| [MinerU](https://openfree.tools/zh/mineru) | 将复杂文档转换为可用于 AI 的 Markdown 和结构化数据 | 86.3K | Other | [官网](https://github.com/opendatalab/MinerU) · [GitHub](https://github.com/opendatalab/MinerU) |
 | [Docling](https://openfree.tools/zh/docling) | 让文档为生成式 AI 做好准备 | 68.0K | MIT | [官网](https://docling-project.github.io/docling) · [GitHub](https://github.com/docling-project/docling) |
 | [PPT Master](https://openfree.tools/zh/ppt-master) | 从任意文档生成原生可编辑的 PPTX | 56.6K | MIT | [官网](https://hugohe3.github.io/ppt-master-examples/) · [GitHub](https://github.com/hugohe3/ppt-master) |
 | [PDFMathTranslate](https://openfree.tools/zh/pdfmathtranslate) | 保留排版的科学 PDF 翻译工具 | 38.1K | AGPL-3.0 | [官网](https://pdf2zh.com/) · [GitHub](https://github.com/PDFMathTranslate/PDFMathTranslate) |
