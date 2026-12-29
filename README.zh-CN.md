@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**685 个项目 · 83 个二级分类 · 每日同步**
+**688 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -142,6 +142,7 @@
 | [MausBot](https://openfree.tools/zh/openmausbot) | 在你自己的电脑上运行你的 AI 机器人团队 | 7.1K | Apache-2.0 | [官网](https://github.com/milind-soni/OpenMausBot) · [GitHub](https://github.com/milind-soni/OpenMausBot) |
 | [OpenBot](https://openfree.tools/zh/openbot) | 企业真正能够拥有的 AI 助手。 | 5.6K | MIT | [官网](https://www.copilotkit.ai/openbot) · [GitHub](https://github.com/CopilotKit/OpenBot) |
 | [Macro](https://openfree.tools/zh/macro) | 面向公司的统一工作空间 | 5.2K | AGPL-3.0 | [官网](https://macro.com/) · [GitHub](https://github.com/macro-inc/macro) |
+| [Atomic Chat](https://openfree.tools/zh/atomic-chat) | 在任意硬件上运行开放模型的私有本地 AI | 4.9K | Other | [官网](https://atomic.chat/) · [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) |
 | [CodexHost](https://openfree.tools/zh/codexhost) | 把 20+ 款编程 Agent 收进一个界面的多 Agent 协作工作台 | 4.0K | LGPL-3.0 | [官网](https://chost.dev/) · [GitHub](https://github.com/BytePioneer-AI/codex-host) |
 | [Locally Uncensored](https://openfree.tools/zh/locally-uncensored) | 免费开源的桌面本地 AI 工作室 | 3.0K | AGPL-3.0 | [官网](https://locallyuncensored.com/) · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) |
 | [Hermex](https://openfree.tools/zh/hermex) | 用于自托管 Hermes 智能体的原生 iPhone 与 iPad 客户端 | 2.2K | MIT | [官网](https://hermexapp.com/) · [GitHub](https://github.com/uzairansaruzi/hermex) |
@@ -181,6 +182,7 @@
 | [Survival LLM](https://openfree.tools/zh/survival-llm) | 离线可用的 AI 助手与应急资料库，答案注明来源 | 1.2K | Other | [官网](https://brangus.io/survival-llm) · [GitHub](https://github.com/anonnerdfrenzy/survival-llm) |
 | [KnowNote](https://openfree.tools/zh/knownote) | 本地优先、答案可追溯的 AI 知识库 | 1.2K | GPL-3.0 | [官网](https://knownote.pages.dev/) · [GitHub](https://github.com/mrsibe/KnowNote) |
 | [yoji](https://openfree.tools/zh/yoji) | 极简桌面工作区，整合任务、日历、收件箱与 AI 代理 | 0.6K | Apache-2.0 | [官网](https://github.com/firecrawl/yoji) · [GitHub](https://github.com/firecrawl/yoji) |
+| [BUA Dive](https://openfree.tools/zh/bua-dive) | 用 Rust 打造的超快电脑操作代理 | 0.6K | — | [官网](https://github.com/AliSharjeell/BUADive) · [GitHub](https://github.com/AliSharjeell/BUADive) |
 
 <a id="category-meeting-assistants-notes"></a>
 
@@ -578,6 +580,7 @@
 | [MAKO](https://openfree.tools/zh/mako) | 面向 SteamOS/Linux 的帧生成、缩放与着色器工具 | 1.1K | Other | [官网](https://osp.fyi/mako) · [GitHub](https://github.com/eugeniosegala/MAKO) |
 | [CoOp:Anything](https://openfree.tools/zh/coop-anything) | 查找单人游戏的合作模组 | 0.8K | MIT | [官网](https://coopanything.app/) · [GitHub](https://github.com/cranebeaker/coop-anything) |
 | [ElNino](https://openfree.tools/zh/elnino) | PS5 WebKit 越狱链，支持 14.00–14.42 固件 | 0.8K | GPL-3.0 | [官网](https://github.com/BreadJS/elnino) · [GitHub](https://github.com/BreadJS/elnino) |
+| [Suspect](https://openfree.tools/zh/suspect) | 免费开源的 Windows 游戏启动器，内置双引擎 | 0.5K | GPL-3.0 | [官网](https://dksus17.github.io/Suspect/) · [GitHub](https://github.com/DKSus17/Suspect) |
 | [GGEMU](https://openfree.tools/zh/ggemu) | 浏览器畅玩经典复古游戏 | 0.1K | Apache-2.0 | [官网](https://ggemu.com/) · [GitHub](https://github.com/GGEMU-FAMILY/ggemu-shipfast) |
 
 <a id="category-agents-automation"></a>

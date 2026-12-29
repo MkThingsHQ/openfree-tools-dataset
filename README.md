@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**685 projects · 83 subcategories · Synced daily**
+**688 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -143,6 +143,7 @@ No sponsors yet.
 | [MausBot](https://openfree.tools/openmausbot) | Your own team of AI bots, on your machine | 7.1K | Apache-2.0 | [Website](https://github.com/milind-soni/OpenMausBot) · [GitHub](https://github.com/milind-soni/OpenMausBot) |
 | [OpenBot](https://openfree.tools/openbot) | The AI assistant your company can actually own. | 5.6K | MIT | [Website](https://www.copilotkit.ai/openbot) · [GitHub](https://github.com/CopilotKit/OpenBot) |
 | [Macro](https://openfree.tools/macro) | The unified workspace for your company | 5.2K | AGPL-3.0 | [Website](https://macro.com/) · [GitHub](https://github.com/macro-inc/macro) |
+| [Atomic Chat](https://openfree.tools/atomic-chat) | Your private, local AI for open models | 4.9K | Other | [Website](https://atomic.chat/) · [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) |
 | [CodexHost](https://openfree.tools/codexhost) | A multi-agent coding workbench for 20+ agents | 4.0K | LGPL-3.0 | [Website](https://chost.dev/) · [GitHub](https://github.com/BytePioneer-AI/codex-host) |
 | [Locally Uncensored](https://openfree.tools/locally-uncensored) | Free, open-source local AI studio for desktop | 3.0K | AGPL-3.0 | [Website](https://locallyuncensored.com/) · [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) |
 | [Hermex](https://openfree.tools/hermex) | Native iPhone and iPad client for self-hosted Hermes agents | 2.2K | MIT | [Website](https://hermexapp.com/) · [GitHub](https://github.com/uzairansaruzi/hermex) |
@@ -182,6 +183,7 @@ No sponsors yet.
 | [Survival LLM](https://openfree.tools/survival-llm) | Offline AI assistant and emergency library with sources | 1.2K | Other | [Website](https://brangus.io/survival-llm) · [GitHub](https://github.com/anonnerdfrenzy/survival-llm) |
 | [KnowNote](https://openfree.tools/knownote) | Local-first AI knowledge base with traceable answers | 1.2K | GPL-3.0 | [Website](https://knownote.pages.dev/) · [GitHub](https://github.com/mrsibe/KnowNote) |
 | [yoji](https://openfree.tools/yoji) | Minimal workspace for tasks, calendar, inbox and agents | 0.6K | Apache-2.0 | [Website](https://github.com/firecrawl/yoji) · [GitHub](https://github.com/firecrawl/yoji) |
+| [BUA Dive](https://openfree.tools/bua-dive) | Ultra-fast computer-use agent built in Rust | 0.6K | — | [Website](https://github.com/AliSharjeell/BUADive) · [GitHub](https://github.com/AliSharjeell/BUADive) |
 
 <a id="category-meeting-assistants-notes"></a>
 
@@ -579,6 +581,7 @@ No published projects yet.
 | [MAKO](https://openfree.tools/mako) | Frame generation, scaling, and shaders for SteamOS/Linux | 1.1K | Other | [Website](https://osp.fyi/mako) · [GitHub](https://github.com/eugeniosegala/MAKO) |
 | [CoOp:Anything](https://openfree.tools/coop-anything) | Find co-op mods for single-player games | 0.8K | MIT | [Website](https://coopanything.app/) · [GitHub](https://github.com/cranebeaker/coop-anything) |
 | [ElNino](https://openfree.tools/elnino) | PS5 WebKit jailbreak chain for firmware 14.00–14.42 | 0.8K | GPL-3.0 | [Website](https://github.com/BreadJS/elnino) · [GitHub](https://github.com/BreadJS/elnino) |
+| [Suspect](https://openfree.tools/suspect) | Free Windows launcher with Classic and Native engines | 0.5K | GPL-3.0 | [Website](https://dksus17.github.io/Suspect/) · [GitHub](https://github.com/DKSus17/Suspect) |
 | [GGEMU](https://openfree.tools/ggemu) | Classic retro games in your browser | 0.1K | Apache-2.0 | [Website](https://ggemu.com/) · [GitHub](https://github.com/GGEMU-FAMILY/ggemu-shipfast) |
 
 <a id="category-agents-automation"></a>
