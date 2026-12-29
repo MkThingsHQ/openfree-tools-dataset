@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**677 projects · 83 subcategories · Synced daily**
+**685 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -166,6 +166,7 @@ No sponsors yet.
 | [Inbox Zero](https://openfree.tools/inbox-zero) | Open-source AI email assistant to reach inbox zero fast | 12.6K | Other | [Website](https://getinboxzero.com/) · [GitHub](https://github.com/elie222/inbox-zero) |
 | [Anarlog](https://openfree.tools/anarlog) | Bot-free, local-first AI notepad for meetings | 10.3K | MIT | [Website](https://anarlog.so/) · [GitHub](https://github.com/fastrepl/anarlog) |
 | [OpenWhispr](https://openfree.tools/openwhispr) | Privacy-first voice-to-text dictation and meeting notes | 9.6K | MIT | [Website](https://openwhispr.com/) · [GitHub](https://github.com/OpenWhispr/openwhispr) |
+| [Smooth](https://openfree.tools/smooth) | A Rust-written shell for Windows 11 | 8.9K | GPL-3.0 | [Website](https://github.com/fursonek/smooth) · [GitHub](https://github.com/fursonek/smooth) |
 | [Open Duet](https://openfree.tools/open-duet) | Self-hosted AI coworkers with memory and approvals | 6.0K | Apache-2.0 | [Website](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
 | [claude-desktop-debian](https://openfree.tools/claude-desktop-debian) | Unofficial Claude Desktop packaging for Linux | 5.5K | Apache-2.0 | [Website](https://github.com/aaddrick/claude-desktop-debian) · [GitHub](https://github.com/aaddrick/claude-desktop-debian) |
 | [OpenBitFun](https://openfree.tools/openbitfun) | Open-source agent workspace with four modes and remote | 4.6K | MIT | [Website](https://osp.fyi/openbitfun) · [GitHub](https://github.com/openBitFun/OpenBitFun) |
@@ -289,6 +290,7 @@ No published projects yet.
 | [MacPacker](https://openfree.tools/macpacker) | Browse archives like folders on macOS | 1.7K | GPL-3.0 | [Website](https://macpacker.app/) · [GitHub](https://github.com/MacPacker/MacPacker) |
 | [Prism](https://openfree.tools/prism) | Fast, free, open-source download manager | 1.7K | MIT | [Website](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
 | [OnAir SDR](https://openfree.tools/onair-sdr) | Hear and see what is in the air. | 1.6K | GPL-3.0 | [Website](https://on-air.dev/) · [GitHub](https://github.com/adswill/OnAir-SDR) |
+| [StradaOS](https://openfree.tools/stradaos) | Give your car's Android screen a new lease on life | 1.5K | GPL-3.0 | [Website](https://lordnordic-debug.github.io/StradaOS/) · [GitHub](https://github.com/lordnordic-debug/StradaOS) |
 | [MacOverseas](https://openfree.tools/macoverseas) | macOS cross-region checkup and unlock launchpad | 1.5K | GPL-3.0 | [Website](https://yushu-ing.github.io/MacOverseas/) · [GitHub](https://github.com/yushu-ing/MacOverseas) |
 | [FlowVision](https://openfree.tools/flowvision) | Open-source media browser for macOS | 1.5K | GPL-3.0 | [Website](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
 | [Maglev](https://openfree.tools/maglev) | Download videos, files and torrents on Android | 1.4K | GPL-3.0 | [Website](https://harshdayal.dev/maglev) · [GitHub](https://github.com/Kaos599/Maglev) |
@@ -806,10 +808,12 @@ No published projects yet.
 | [Open Artifacts](https://openfree.tools/open-artifacts) | Live, editable, commentable artifacts for any coding agent. | 1.9K | Apache-2.0 | [Website](https://open-artifacts.ai/) · [GitHub](https://github.com/openartifactsai/open-artifacts) |
 | [Open Ontologies](https://openfree.tools/open-ontologies) | Plan ontology changes and prove every consequence. | 1.8K | MIT | [Website](https://tesseractsemantics.com/) · [GitHub](https://github.com/fabio-rovai/open-ontologies) |
 | [WebBrain](https://openfree.tools/webbrain) | Open-source AI browser agent with your choice of LLM | 1.8K | Other | [Website](https://osp.fyi/webbrain) · [GitHub](https://github.com/webbrain-one/webbrain) |
+| [Lusor](https://openfree.tools/lusor) | Mobile infrastructure for AI agents | 1.8K | MIT | [Website](https://github.com/lusor-ai/lusor) · [GitHub](https://github.com/lusor-ai/lusor) |
 | [Pinky](https://openfree.tools/pinky) | Let AI agents use your phone, with you in the loop. | 1.6K | Apache-2.0 | [Website](https://github.com/DIYgod/pinky) · [GitHub](https://github.com/DIYgod/pinky) |
 | [Captae](https://openfree.tools/captae) | Local media downloader and library with MCP access | 1.4K | AGPL-3.0 | [Website](https://github.com/sol1560/Captae) · [GitHub](https://github.com/sol1560/Captae) |
 | [矩媒 MatrixMedia](https://openfree.tools/matrixmedia) | Multi-platform video publishing for account matrices | 1.3K | GPL-2.0 | [Website](https://hanliang97.github.io/MatrixMedia/) · [GitHub](https://github.com/hanliang97/MatrixMedia) |
 | [Knolo](https://openfree.tools/knolo-core) | Portable, verifiable knowledge infrastructure for AI | 1.2K | Apache-2.0 | [Website](https://github.com/HiveForensics-AI/knolo-core) · [GitHub](https://github.com/HiveForensics-AI/knolo-core) |
+| [Moltskin Browser](https://openfree.tools/moltskin-browser) | Isolated multi-account environments for AI browser workflows | 1.2K | MIT | [Website](https://github.com/yushui2022/Moltskin-Browser) · [GitHub](https://github.com/yushui2022/Moltskin-Browser) |
 | [Pomerado](https://openfree.tools/pomerado) | Turn any website into an API or MCP in minutes | 1.1K | MIT | [Website](https://github.com/Pomerado/pomerado) · [GitHub](https://github.com/Pomerado/pomerado) |
 | [rust-blender-mcp](https://openfree.tools/rust-blender-mcp) | Blender MCP in Rust with faster tool calls | 1.1K | Apache-2.0 | [Website](https://github.com/EL4CTEO/rust-blender-mcp) · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) |
 | [mcp-for-blender-pro](https://openfree.tools/mcp-for-blender-pro) | AI assistant and MCP server for Blender | 1.0K | MIT | [Website](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
@@ -867,9 +871,11 @@ No published projects yet.
 | [OpenShell](https://openfree.tools/openshell) | Safe, private runtime for autonomous AI agents. | 17.7K | Apache-2.0 | [Website](https://docs.nvidia.com/openshell/latest/) · [GitHub](https://github.com/NVIDIA/OpenShell) |
 | [AX](https://openfree.tools/ax) | Declarative orchestration for agentic workloads at scale | 14.4K | Apache-2.0 | [Website](https://agentexecutor.io/) · [GitHub](https://github.com/google/ax) |
 | [Agent Substrate](https://openfree.tools/agent-substrate) | Zero-trust sandboxing for millions of agents on Kubernetes. | 8.1K | Apache-2.0 | [Website](https://osp.fyi/substrate) · [GitHub](https://github.com/agent-substrate/substrate) |
+| [BoxLite](https://openfree.tools/boxlite) | Open-source microVMs for AI agents | 2.8K | Apache-2.0 | [Website](https://boxlite.ai/) · [GitHub](https://github.com/boxlite-ai/boxlite) |
 | [HarnessRouter](https://openfree.tools/harnessrouter) | The unified interface for agent harnesses. | 2.7K | Apache-2.0 | [Website](https://harnessrouter.ai/) · [GitHub](https://github.com/HarnessRouter/harnessrouter) |
 | [LCU](https://openfree.tools/lcu) | Codex computer use, decoupled from the Codex app. | 1.2K | MIT | [Website](https://github.com/amontlabs/lcu) · [GitHub](https://github.com/amontlabs/lcu) |
 | [vork](https://openfree.tools/vork) | Headless 3D and VFX engine built for agents | 1.0K | Other | [Website](https://voyager.so/vork) · [GitHub](https://github.com/voyager-so/vork) |
+| [Physika](https://openfree.tools/physika) | Open-source physics engine for AI agents in Blender | 0.7K | Other | [Website](https://github.com/voyager-so/physika) · [GitHub](https://github.com/voyager-so/physika) |
 | [Octop Gateway](https://openfree.tools/octop-gateway) | Multi-platform IM channel bridge for AI agents and bots | 0.1K | MIT | [Website](https://octop.cloud/) · [GitHub](https://github.com/TencentCloud/octop-gateway) |
 
 <a id="category-sandboxes-code-execution"></a>
@@ -1004,6 +1010,7 @@ No published projects yet.
 | [GDevelop](https://openfree.tools/gdevelop) | Open-source no-code engine for 2D, 3D and multiplayer games | 27.6K | Other | [Website](https://github.com/4ian/GDevelop) · [GitHub](https://github.com/4ian/GDevelop) |
 | [EmDash](https://openfree.tools/emdash) | Open source Astro CMS for humans and agents | 13.8K | MIT | [Website](https://github.com/emdash-cms/emdash) · [GitHub](https://github.com/emdash-cms/emdash) |
 | [FlowGram.AI](https://openfree.tools/flowgram-ai) | Workflow development framework &amp; toolkit | 8.5K | MIT | [Website](https://flowgram.ai/) · [GitHub](https://github.com/bytedance/flowgram.ai) |
+| [Warp](https://openfree.tools/warp-2) | GPU-accelerated simulation, robotics, and machine learning | 8.1K | Apache-2.0 | [Website](https://github.com/NVIDIA/warp) · [GitHub](https://github.com/NVIDIA/warp) |
 | [MyGo](https://openfree.tools/mygo) | Desktop apps in Go with native UI or web frontend | 7.2K | MIT | [Website](https://osp.fyi/mygo) · [GitHub](https://github.com/egoist/mygo) |
 | [Tenancy for Laravel](https://openfree.tools/tenancy-for-laravel) | Automatic multi-tenancy for Laravel. No code changes needed. | 4.4K | MIT | [Website](https://osp.fyi/tenancy) · [GitHub](https://github.com/archtechx/tenancy) |
 | [Exact](https://openfree.tools/exact) | Write once, run natively, test with AI agents | 4.2K | MIT | [Website](https://github.com/expo/exact) · [GitHub](https://github.com/expo/exact) |
@@ -1057,6 +1064,7 @@ No published projects yet.
 | [Solid Glass](https://openfree.tools/solid-glass) | A tactile, physical design system for AI applications. | 2.1K | MIT | [Website](https://deeplethe.github.io/solid-glass) · [GitHub](https://github.com/deeplethe/solid-glass) |
 | [ExcalidrawZ](https://openfree.tools/excalidrawz) | Local-first Excalidraw client for Apple devices | 2.0K | MIT | [Website](https://excalidrawz.chocoford.com/) · [GitHub](https://github.com/chocoford/ExcalidrawZ) |
 | [Pele](https://openfree.tools/pele) | Render Mermaid diagrams to SVG with CSS-variable theming. | 1.8K | Other | [Website](https://github.com/obsidianmd/pele) · [GitHub](https://github.com/obsidianmd/pele) |
+| [Portal](https://openfree.tools/portal) | Lift live content and animate shared elements in SwiftUI | 1.2K | MIT | [Website](https://github.com/Aeastr/Portal) · [GitHub](https://github.com/Aeastr/Portal) |
 
 <a id="category-model-gateways-routing"></a>
 

@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**677 个项目 · 83 个二级分类 · 每日同步**
+**685 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -165,6 +165,7 @@
 | [Inbox Zero](https://openfree.tools/zh/inbox-zero) | 开源 AI 邮件助手，快速实现收件箱清零 | 12.6K | Other | [官网](https://getinboxzero.com/) · [GitHub](https://github.com/elie222/inbox-zero) |
 | [Anarlog](https://openfree.tools/zh/anarlog) | 无需机器人入会的本地优先 AI 会议记事本 | 10.3K | MIT | [官网](https://anarlog.so/) · [GitHub](https://github.com/fastrepl/anarlog) |
 | [OpenWhispr](https://openfree.tools/zh/openwhispr) | 隐私优先的语音转文字与会议笔记 | 9.6K | MIT | [官网](https://openwhispr.com/) · [GitHub](https://github.com/OpenWhispr/openwhispr) |
+| [Smooth](https://openfree.tools/zh/smooth) | 用 Rust 编写的 Windows 11 桌面外壳 | 8.9K | GPL-3.0 | [官网](https://github.com/fursonek/smooth) · [GitHub](https://github.com/fursonek/smooth) |
 | [Open Duet](https://openfree.tools/zh/open-duet) | 可自托管的 AI 同事，带记忆与审批 | 6.0K | Apache-2.0 | [官网](https://github.com/Anil-matcha/open-duet) · [GitHub](https://github.com/Anil-matcha/open-duet) |
 | [claude-desktop-debian](https://openfree.tools/zh/claude-desktop-debian) | 面向 Linux 的非官方 Claude Desktop 打包 | 5.5K | Apache-2.0 | [官网](https://github.com/aaddrick/claude-desktop-debian) · [GitHub](https://github.com/aaddrick/claude-desktop-debian) |
 | [OpenBitFun](https://openfree.tools/zh/openbitfun) | 四模式智能体工作台，跨设备与手机遥控 | 4.6K | MIT | [官网](https://osp.fyi/openbitfun) · [GitHub](https://github.com/openBitFun/OpenBitFun) |
@@ -288,6 +289,7 @@
 | [MacPacker](https://openfree.tools/zh/macpacker) | 在 macOS 上像文件夹一样浏览压缩包 | 1.7K | GPL-3.0 | [官网](https://macpacker.app/) · [GitHub](https://github.com/MacPacker/MacPacker) |
 | [Prism](https://openfree.tools/zh/prism) | 快速、免费、开源的下载管理器 | 1.7K | MIT | [官网](https://prismdl.site/) · [GitHub](https://github.com/FortoGraphy/prism-download-manager) |
 | [OnAir SDR](https://openfree.tools/zh/onair-sdr) | 收听并查看空中的信号。 | 1.6K | GPL-3.0 | [官网](https://on-air.dev/) · [GitHub](https://github.com/adswill/OnAir-SDR) |
+| [StradaOS](https://openfree.tools/zh/stradaos) | 让车载 Android 屏幕焕发新生 | 1.5K | GPL-3.0 | [官网](https://lordnordic-debug.github.io/StradaOS/) · [GitHub](https://github.com/lordnordic-debug/StradaOS) |
 | [Mac解锁助手（MacOverseas）](https://openfree.tools/zh/macoverseas) | 聚焦下一步的 macOS 跨区体检与解锁启动台 | 1.5K | GPL-3.0 | [官网](https://yushu-ing.github.io/MacOverseas/) · [GitHub](https://github.com/yushu-ing/MacOverseas) |
 | [FlowVision](https://openfree.tools/zh/flowvision) | macOS 开源媒体浏览器 | 1.5K | GPL-3.0 | [官网](https://flowvision.app/) · [GitHub](https://github.com/netdcy/FlowVision) |
 | [Maglev](https://openfree.tools/zh/maglev) | 在 Android 上下载视频、文件和种子 | 1.4K | GPL-3.0 | [官网](https://harshdayal.dev/maglev) · [GitHub](https://github.com/Kaos599/Maglev) |
@@ -805,10 +807,12 @@
 | [Open Artifacts](https://openfree.tools/zh/open-artifacts) | 面向任意编码智能体的可编辑、可评论实时工件 | 1.9K | Apache-2.0 | [官网](https://open-artifacts.ai/) · [GitHub](https://github.com/openartifactsai/open-artifacts) |
 | [Open Ontologies](https://openfree.tools/zh/open-ontologies) | 规划本体变更，并为每项后果提供证明。 | 1.8K | MIT | [官网](https://tesseractsemantics.com/) · [GitHub](https://github.com/fabio-rovai/open-ontologies) |
 | [WebBrain](https://openfree.tools/zh/webbrain) | 可选本地或云端模型的开源 AI 浏览器代理 | 1.8K | Other | [官网](https://osp.fyi/webbrain) · [GitHub](https://github.com/webbrain-one/webbrain) |
+| [Lusor](https://openfree.tools/zh/lusor) | 面向 AI 智能体的移动基础设施 | 1.8K | MIT | [官网](https://github.com/lusor-ai/lusor) · [GitHub](https://github.com/lusor-ai/lusor) |
 | [Pinky](https://openfree.tools/zh/pinky) | 让 AI 智能体使用你的手机，你全程掌控 | 1.6K | Apache-2.0 | [官网](https://github.com/DIYgod/pinky) · [GitHub](https://github.com/DIYgod/pinky) |
 | [Captae](https://openfree.tools/zh/captae) | 本地媒体下载与管理工具，支持浏览器插件和 MCP | 1.4K | AGPL-3.0 | [官网](https://github.com/sol1560/Captae) · [GitHub](https://github.com/sol1560/Captae) |
 | [矩媒 MatrixMedia](https://openfree.tools/zh/matrixmedia) | 多平台视频矩阵发布与批量分发工具 | 1.3K | GPL-2.0 | [官网](https://hanliang97.github.io/MatrixMedia/) · [GitHub](https://github.com/hanliang97/MatrixMedia) |
 | [Knolo](https://openfree.tools/zh/knolo-core) | 面向 AI 的可移植、可验证知识基础设施 | 1.2K | Apache-2.0 | [官网](https://github.com/HiveForensics-AI/knolo-core) · [GitHub](https://github.com/HiveForensics-AI/knolo-core) |
+| [Moltskin Browser](https://openfree.tools/zh/moltskin-browser) | 统一管理多账号环境与 AI 浏览器工作流 | 1.2K | MIT | [官网](https://github.com/yushui2022/Moltskin-Browser) · [GitHub](https://github.com/yushui2022/Moltskin-Browser) |
 | [Pomerado](https://openfree.tools/zh/pomerado) | 几分钟把网站变成 API 或 MCP | 1.1K | MIT | [官网](https://github.com/Pomerado/pomerado) · [GitHub](https://github.com/Pomerado/pomerado) |
 | [rust-blender-mcp](https://openfree.tools/zh/rust-blender-mcp) | 基于 Rust 的 Blender MCP，工具调用更快 | 1.1K | Apache-2.0 | [官网](https://github.com/EL4CTEO/rust-blender-mcp) · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) |
 | [mcp-for-blender-pro](https://openfree.tools/zh/mcp-for-blender-pro) | Blender 的 AI 助手与 MCP 服务器 | 1.0K | MIT | [官网](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
@@ -866,9 +870,11 @@
 | [OpenShell](https://openfree.tools/zh/openshell) | 面向自主 AI 智能体的安全、私密运行时 | 17.7K | Apache-2.0 | [官网](https://docs.nvidia.com/openshell/latest/) · [GitHub](https://github.com/NVIDIA/OpenShell) |
 | [AX](https://openfree.tools/zh/ax) | 面向规模化智能体工作负载的声明式编排 | 14.4K | Apache-2.0 | [官网](https://agentexecutor.io/) · [GitHub](https://github.com/google/ax) |
 | [Agent Substrate](https://openfree.tools/zh/agent-substrate) | 面向 Kubernetes 的大规模智能体零信任沙箱运行时 | 8.1K | Apache-2.0 | [官网](https://osp.fyi/substrate) · [GitHub](https://github.com/agent-substrate/substrate) |
+| [BoxLite](https://openfree.tools/zh/boxlite) | 面向 AI 智能体的开源 microVM 运行时 | 2.8K | Apache-2.0 | [官网](https://boxlite.ai/) · [GitHub](https://github.com/boxlite-ai/boxlite) |
 | [HarnessRouter](https://openfree.tools/zh/harnessrouter) | 智能体运行框架的统一接口 | 2.7K | Apache-2.0 | [官网](https://harnessrouter.ai/) · [GitHub](https://github.com/HarnessRouter/harnessrouter) |
 | [LCU](https://openfree.tools/zh/lcu) | 把 Codex 计算机使用能力从 Codex 应用解耦 | 1.2K | MIT | [官网](https://github.com/amontlabs/lcu) · [GitHub](https://github.com/amontlabs/lcu) |
 | [vork](https://openfree.tools/zh/vork) | 为智能体打造的无头 3D 与 VFX 引擎 | 1.0K | Other | [官网](https://voyager.so/vork) · [GitHub](https://github.com/voyager-so/vork) |
+| [Physika](https://openfree.tools/zh/physika) | 面向 AI 智能体的开源物理引擎 | 0.7K | Other | [官网](https://github.com/voyager-so/physika) · [GitHub](https://github.com/voyager-so/physika) |
 | [Octop Gateway](https://openfree.tools/zh/octop-gateway) | 面向 AI Agent 与机器人的多平台 IM 通道桥接 | 0.1K | MIT | [官网](https://octop.cloud/) · [GitHub](https://github.com/TencentCloud/octop-gateway) |
 
 <a id="category-sandboxes-code-execution"></a>
@@ -1003,6 +1009,7 @@
 | [GDevelop](https://openfree.tools/zh/gdevelop) | 开源无代码游戏引擎，支持2D、3D和多人游戏 | 27.6K | Other | [官网](https://github.com/4ian/GDevelop) · [GitHub](https://github.com/4ian/GDevelop) |
 | [EmDash](https://openfree.tools/zh/emdash) | 面向人类与智能体的开源 Astro CMS | 13.8K | MIT | [官网](https://github.com/emdash-cms/emdash) · [GitHub](https://github.com/emdash-cms/emdash) |
 | [FlowGram.AI](https://openfree.tools/zh/flowgram-ai) | 工作流开发框架 | 8.5K | MIT | [官网](https://flowgram.ai/) · [GitHub](https://github.com/bytedance/flowgram.ai) |
+| [Warp](https://openfree.tools/zh/warp-2) | 面向 GPU 加速仿真、机器人与机器学习的 Python 框架 | 8.1K | Apache-2.0 | [官网](https://github.com/NVIDIA/warp) · [GitHub](https://github.com/NVIDIA/warp) |
 | [MyGo](https://openfree.tools/zh/mygo) | 用 Go 开发原生 UI 或网页前端的桌面应用 | 7.2K | MIT | [官网](https://osp.fyi/mygo) · [GitHub](https://github.com/egoist/mygo) |
 | [Tenancy for Laravel](https://openfree.tools/zh/tenancy-for-laravel) | Laravel 自动多租户，无需改动应用代码。 | 4.4K | MIT | [官网](https://osp.fyi/tenancy) · [GitHub](https://github.com/archtechx/tenancy) |
 | [Exact](https://openfree.tools/zh/exact) | 一次编写，跨平台原生运行，可由 AI 智能体测试 | 4.2K | MIT | [官网](https://github.com/expo/exact) · [GitHub](https://github.com/expo/exact) |
@@ -1056,6 +1063,7 @@
 | [Solid Glass](https://openfree.tools/zh/solid-glass) | 面向 AI 应用的触感化实体设计系统。 | 2.1K | MIT | [官网](https://deeplethe.github.io/solid-glass) · [GitHub](https://github.com/deeplethe/solid-glass) |
 | [ExcalidrawZ](https://openfree.tools/zh/excalidrawz) | 面向 Apple 设备的本地优先 Excalidraw 客户端 | 2.0K | MIT | [官网](https://excalidrawz.chocoford.com/) · [GitHub](https://github.com/chocoford/ExcalidrawZ) |
 | [Pele](https://openfree.tools/zh/pele) | 轻量快速渲染 Mermaid 图表为 SVG，并用 CSS 变量设置主题。 | 1.8K | Other | [官网](https://github.com/obsidianmd/pele) · [GitHub](https://github.com/obsidianmd/pele) |
+| [Portal](https://openfree.tools/zh/portal) | 在 SwiftUI 中提升实时内容并动画化共享元素 | 1.2K | MIT | [官网](https://github.com/Aeastr/Portal) · [GitHub](https://github.com/Aeastr/Portal) |
 
 <a id="category-model-gateways-routing"></a>
 
