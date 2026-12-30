@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**688 projects · 83 subcategories · Synced daily**
+**692 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -303,6 +303,7 @@ No published projects yet.
 | [Rowel](https://openfree.tools/rowel) | Free, open-source, local-first secrets manager | 1.0K | GPL-3.0 | [Website](https://rowel.app/) · [GitHub](https://github.com/fwdai/rowel) |
 | [TubeHaus](https://openfree.tools/tubehaus) | YouTube without Google looking over your shoulder. | 1.0K | AGPL-3.0 | [Website](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
 | [iap2loc](https://openfree.tools/iap2loc) | Cross-platform iOS virtual location and route simulator | 0.9K | GPL-3.0 | [Website](https://github.com/D1ngtalk/iap2loc) · [GitHub](https://github.com/D1ngtalk/iap2loc) |
+| [ShojiWM](https://openfree.tools/shojiwm) | Wayland compositor scripted in TypeScript or Rust | 0.9K | MIT | [Website](https://github.com/bea4dev/ShojiWM) · [GitHub](https://github.com/bea4dev/ShojiWM) |
 | [TeleDrive](https://openfree.tools/teledrive) | A cloud drive in your own Telegram | 0.8K | Apache-2.0 | [Website](https://mahmud0808.github.io/TeleDrive/) · [GitHub](https://github.com/Mahmud0808/TeleDrive) |
 | [Tequila](https://openfree.tools/tequila) | D3D12 visual-parity and stability launcher for NVIDIA RTX | 0.7K | GPL-3.0 | [Website](https://github.com/recompdev/tequila) · [GitHub](https://github.com/recompdev/tequila) |
 | [rustyfiles](https://openfree.tools/rustyfiles) | A fast file manager that never freezes | 0.6K | MIT | [Website](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
@@ -329,6 +330,7 @@ No published projects yet.
 | [Mochi Diffusion](https://openfree.tools/mochi-diffusion) | Run Stable Diffusion and FLUX.2 Klein natively on Mac | 8.0K | GPL-3.0 | [Website](https://github.com/MochiDiffusion/MochiDiffusion) · [GitHub](https://github.com/MochiDiffusion/MochiDiffusion) |
 | [Jellyfish](https://openfree.tools/jellyfish) | Open-source AI short drama studio, script to video | 7.4K | Apache-2.0 | [Website](https://www.jellyfishai.cc/) · [GitHub](https://github.com/Forget-C/Jellyfish) |
 | [Unlimited-SVG](https://openfree.tools/unlimited-svg) | Redraw any image as an editable SVG locally | 4.0K | MIT | [Website](https://osp.fyi/unlimited-svg) · [GitHub](https://github.com/baidu/Unlimited-SVG) |
+| [GFlow4AI](https://openfree.tools/gflow4ai) | A creative studio for your AI agents. | 2.1K | MIT | [Website](https://gflow4ai.andrewbabo.com/) · [GitHub](https://github.com/andrew-babo/gflow4ai) |
 | [gflow-cli](https://openfree.tools/gflow-cli) | Agent-driven MCP server and CLI for Google Flow | 1.8K | MIT | [Website](https://ffroliva.github.io/gflow-cli/) · [GitHub](https://github.com/ffroliva/gflow-cli) |
 | [Top-Conf Figure Gallery](https://openfree.tools/top-conf-figure-gallery) | Curated Figure 1 gallery with FigureForge drafting | 1.6K | Other | [Website](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) |
 | [anidoodle](https://openfree.tools/anidoodle) | Hand-drawn art and animation, written as code. | 1.5K | Apache-2.0 | [Website](https://alexgreenshpun.com/) · [GitHub](https://github.com/alexgreensh/anidoodle) |
@@ -601,6 +603,7 @@ No published projects yet.
 | [LangChain](https://openfree.tools/langchain) | The agent engineering platform. | 147.1K | MIT | [Website](https://docs.langchain.com/langchain/) · [GitHub](https://github.com/langchain-ai/langchain) |
 | [Spec Kit](https://openfree.tools/spec-kit) | Spec-driven processes for your coding agent | 142.9K | MIT | [Website](https://github.github.com/spec-kit/) · [GitHub](https://github.com/github/spec-kit) |
 | [Pi](https://openfree.tools/pi) | Minimal, extensible AI agent toolkit and coding CLI | 129.0K | MIT | [Website](https://github.com/earendil-works/pi) · [GitHub](https://github.com/earendil-works/pi) |
+| [RAGFlow](https://openfree.tools/ragflow) | Open-source RAG engine and agent platform for enterprises | 96.7K | Apache-2.0 | [Website](https://github.com/infiniflow/ragflow) · [GitHub](https://github.com/infiniflow/ragflow) |
 | [OpenHands](https://openfree.tools/openhands) | The open platform for agentic software development | 89.2K | MIT | [Website](https://openhands.dev/) · [GitHub](https://github.com/OpenHands/OpenHands) |
 | [Paperclip](https://openfree.tools/paperclip) | Manage a team of AI agents to run your business. | 85.4K | MIT | [Website](https://paperclip.ing/) · [GitHub](https://github.com/paperclipai/paperclip) |
 | [Ruflo](https://openfree.tools/ruflo) | An agent meta-harness for Claude Code and Codex. | 75.6K | MIT | [Website](https://github.com/ruvnet/ruflo) · [GitHub](https://github.com/ruvnet/ruflo) |
@@ -816,6 +819,7 @@ No published projects yet.
 | [Captae](https://openfree.tools/captae) | Local media downloader and library with MCP access | 1.4K | AGPL-3.0 | [Website](https://github.com/sol1560/Captae) · [GitHub](https://github.com/sol1560/Captae) |
 | [矩媒 MatrixMedia](https://openfree.tools/matrixmedia) | Multi-platform video publishing for account matrices | 1.3K | GPL-2.0 | [Website](https://hanliang97.github.io/MatrixMedia/) · [GitHub](https://github.com/hanliang97/MatrixMedia) |
 | [Knolo](https://openfree.tools/knolo-core) | Portable, verifiable knowledge infrastructure for AI | 1.2K | Apache-2.0 | [Website](https://github.com/HiveForensics-AI/knolo-core) · [GitHub](https://github.com/HiveForensics-AI/knolo-core) |
+| [Maiyulao CAD](https://openfree.tools/maiyulao-cad) | Read, draw and measure DWG drawings with any AI | 1.2K | AGPL-3.0 | [Website](https://maiyulaocad.com/) · [GitHub](https://github.com/daugf2527/maiyulao-cad) |
 | [Moltskin Browser](https://openfree.tools/moltskin-browser) | Isolated multi-account environments for AI browser workflows | 1.2K | MIT | [Website](https://github.com/yushui2022/Moltskin-Browser) · [GitHub](https://github.com/yushui2022/Moltskin-Browser) |
 | [Pomerado](https://openfree.tools/pomerado) | Turn any website into an API or MCP in minutes | 1.1K | MIT | [Website](https://github.com/Pomerado/pomerado) · [GitHub](https://github.com/Pomerado/pomerado) |
 | [rust-blender-mcp](https://openfree.tools/rust-blender-mcp) | Blender MCP in Rust with faster tool calls | 1.1K | Apache-2.0 | [Website](https://github.com/EL4CTEO/rust-blender-mcp) · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) |

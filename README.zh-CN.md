@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**688 个项目 · 83 个二级分类 · 每日同步**
+**692 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -302,6 +302,7 @@
 | [Rowel](https://openfree.tools/zh/rowel) | 免费开源的本地优先密码与机密管理器 | 1.0K | GPL-3.0 | [官网](https://rowel.app/) · [GitHub](https://github.com/fwdai/rowel) |
 | [TubeHaus](https://openfree.tools/zh/tubehaus) | 自托管 YouTube 客户端，无需 Google 账户 | 1.0K | AGPL-3.0 | [官网](https://osp.fyi/tubehaus) · [GitHub](https://github.com/biolend83/tubehaus) |
 | [iap2loc](https://openfree.tools/zh/iap2loc) | 跨平台 iOS 虚拟定位与路径模拟工具 | 0.9K | GPL-3.0 | [官网](https://github.com/D1ngtalk/iap2loc) · [GitHub](https://github.com/D1ngtalk/iap2loc) |
+| [ShojiWM](https://openfree.tools/zh/shojiwm) | 可脚本化的 Wayland 合成器 | 0.9K | MIT | [官网](https://github.com/bea4dev/ShojiWM) · [GitHub](https://github.com/bea4dev/ShojiWM) |
 | [TeleDrive](https://openfree.tools/zh/teledrive) | 把私有 Telegram 频道变成个人云盘 | 0.8K | Apache-2.0 | [官网](https://mahmud0808.github.io/TeleDrive/) · [GitHub](https://github.com/Mahmud0808/TeleDrive) |
 | [Tequila](https://openfree.tools/zh/tequila) | 面向 NVIDIA RTX 的 Windows D3D12 视觉一致性与稳定性启动器 | 0.7K | GPL-3.0 | [官网](https://github.com/recompdev/tequila) · [GitHub](https://github.com/recompdev/tequila) |
 | [rustyfiles](https://openfree.tools/zh/rustyfiles) | 永不卡顿的快速文件管理器 | 0.6K | MIT | [官网](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
@@ -328,6 +329,7 @@
 | [Mochi Diffusion](https://openfree.tools/zh/mochi-diffusion) | 在 Mac 上原生运行 Stable Diffusion 与 FLUX.2 Klein | 8.0K | GPL-3.0 | [官网](https://github.com/MochiDiffusion/MochiDiffusion) · [GitHub](https://github.com/MochiDiffusion/MochiDiffusion) |
 | [Jellyfish](https://openfree.tools/zh/jellyfish) | 开源 AI 短剧制作工作台，从剧本拆解到分镜与视频生成 | 7.4K | Apache-2.0 | [官网](https://www.jellyfishai.cc/) · [GitHub](https://github.com/Forget-C/Jellyfish) |
 | [Unlimited-SVG](https://openfree.tools/zh/unlimited-svg) | 在本地将任意图像重绘为可编辑 SVG | 4.0K | MIT | [官网](https://osp.fyi/unlimited-svg) · [GitHub](https://github.com/baidu/Unlimited-SVG) |
+| [GFlow4AI](https://openfree.tools/zh/gflow4ai) | 为你的 AI 智能体打造的创作工作室。 | 2.1K | MIT | [官网](https://gflow4ai.andrewbabo.com/) · [GitHub](https://github.com/andrew-babo/gflow4ai) |
 | [gflow-cli](https://openfree.tools/zh/gflow-cli) | 面向 Google Flow 的智能体驱动 MCP 服务器与 CLI | 1.8K | MIT | [官网](https://ffroliva.github.io/gflow-cli/) · [GitHub](https://github.com/ffroliva/gflow-cli) |
 | [Top-Conf Figure Gallery](https://openfree.tools/zh/top-conf-figure-gallery) | 精选 Figure 1 画廊与 FigureForge 制图 | 1.6K | Other | [官网](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [GitHub](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) |
 | [anidoodle](https://openfree.tools/zh/anidoodle) | 以代码创作手绘插画与动画。 | 1.5K | Apache-2.0 | [官网](https://alexgreenshpun.com/) · [GitHub](https://github.com/alexgreensh/anidoodle) |
@@ -600,6 +602,7 @@
 | [LangChain](https://openfree.tools/zh/langchain) | 智能体工程平台。 | 147.1K | MIT | [官网](https://docs.langchain.com/langchain/) · [GitHub](https://github.com/langchain-ai/langchain) |
 | [Spec Kit](https://openfree.tools/zh/spec-kit) | 为编程代理提供结构化规范流程 | 142.9K | MIT | [官网](https://github.github.com/spec-kit/) · [GitHub](https://github.com/github/spec-kit) |
 | [Pi](https://openfree.tools/zh/pi) | 轻量、可扩展的 AI 智能体工具包与编码 CLI | 129.0K | MIT | [官网](https://github.com/earendil-works/pi) · [GitHub](https://github.com/earendil-works/pi) |
+| [RAGFlow](https://openfree.tools/zh/ragflow) | 面向企业的开源 RAG 引擎与智能体平台 | 96.7K | Apache-2.0 | [官网](https://github.com/infiniflow/ragflow) · [GitHub](https://github.com/infiniflow/ragflow) |
 | [OpenHands](https://openfree.tools/zh/openhands) | 面向智能体软件开发的开放平台 | 89.2K | MIT | [官网](https://openhands.dev/) · [GitHub](https://github.com/OpenHands/OpenHands) |
 | [Paperclip](https://openfree.tools/zh/paperclip) | 管理AI代理团队，运营你的业务。 | 85.4K | MIT | [官网](https://paperclip.ing/) · [GitHub](https://github.com/paperclipai/paperclip) |
 | [Ruflo](https://openfree.tools/zh/ruflo) | 面向 Claude Code 和 Codex 的智能体元框架。 | 75.6K | MIT | [官网](https://github.com/ruvnet/ruflo) · [GitHub](https://github.com/ruvnet/ruflo) |
@@ -815,6 +818,7 @@
 | [Captae](https://openfree.tools/zh/captae) | 本地媒体下载与管理工具，支持浏览器插件和 MCP | 1.4K | AGPL-3.0 | [官网](https://github.com/sol1560/Captae) · [GitHub](https://github.com/sol1560/Captae) |
 | [矩媒 MatrixMedia](https://openfree.tools/zh/matrixmedia) | 多平台视频矩阵发布与批量分发工具 | 1.3K | GPL-2.0 | [官网](https://hanliang97.github.io/MatrixMedia/) · [GitHub](https://github.com/hanliang97/MatrixMedia) |
 | [Knolo](https://openfree.tools/zh/knolo-core) | 面向 AI 的可移植、可验证知识基础设施 | 1.2K | Apache-2.0 | [官网](https://github.com/HiveForensics-AI/knolo-core) · [GitHub](https://github.com/HiveForensics-AI/knolo-core) |
+| [卖鱼佬 CAD](https://openfree.tools/zh/maiyulao-cad) | 让 AI 直接看、画、算 DWG 图纸 | 1.2K | AGPL-3.0 | [官网](https://maiyulaocad.com/) · [GitHub](https://github.com/daugf2527/maiyulao-cad) |
 | [Moltskin Browser](https://openfree.tools/zh/moltskin-browser) | 统一管理多账号环境与 AI 浏览器工作流 | 1.2K | MIT | [官网](https://github.com/yushui2022/Moltskin-Browser) · [GitHub](https://github.com/yushui2022/Moltskin-Browser) |
 | [Pomerado](https://openfree.tools/zh/pomerado) | 几分钟把网站变成 API 或 MCP | 1.1K | MIT | [官网](https://github.com/Pomerado/pomerado) · [GitHub](https://github.com/Pomerado/pomerado) |
 | [rust-blender-mcp](https://openfree.tools/zh/rust-blender-mcp) | 基于 Rust 的 Blender MCP，工具调用更快 | 1.1K | Apache-2.0 | [官网](https://github.com/EL4CTEO/rust-blender-mcp) · [GitHub](https://github.com/EL4CTEO/rust-blender-mcp) |
