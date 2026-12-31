@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**692 个项目 · 83 个二级分类 · 每日同步**
+**697 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -304,6 +304,7 @@
 | [iap2loc](https://openfree.tools/zh/iap2loc) | 跨平台 iOS 虚拟定位与路径模拟工具 | 0.9K | GPL-3.0 | [官网](https://github.com/D1ngtalk/iap2loc) · [GitHub](https://github.com/D1ngtalk/iap2loc) |
 | [ShojiWM](https://openfree.tools/zh/shojiwm) | 可脚本化的 Wayland 合成器 | 0.9K | MIT | [官网](https://github.com/bea4dev/ShojiWM) · [GitHub](https://github.com/bea4dev/ShojiWM) |
 | [TeleDrive](https://openfree.tools/zh/teledrive) | 把私有 Telegram 频道变成个人云盘 | 0.8K | Apache-2.0 | [官网](https://mahmud0808.github.io/TeleDrive/) · [GitHub](https://github.com/Mahmud0808/TeleDrive) |
+| [win4wine](https://openfree.tools/zh/win4wine) | 在 Wine 上运行 Windows 外壳作为 Linux 桌面 | 0.8K | LGPL-2.1 | [官网](https://github.com/win4wine/win4wine) · [GitHub](https://github.com/win4wine/win4wine) |
 | [Tequila](https://openfree.tools/zh/tequila) | 面向 NVIDIA RTX 的 Windows D3D12 视觉一致性与稳定性启动器 | 0.7K | GPL-3.0 | [官网](https://github.com/recompdev/tequila) · [GitHub](https://github.com/recompdev/tequila) |
 | [rustyfiles](https://openfree.tools/zh/rustyfiles) | 永不卡顿的快速文件管理器 | 0.6K | MIT | [官网](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | [Fresher](https://openfree.tools/zh/fresher) | 看清开发者 Mac 的空间去向，安全回收 | 0.5K | Apache-2.0 | [官网](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
@@ -353,6 +354,7 @@
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
 | [HyperFrames](https://openfree.tools/zh/hyperframes) | 为智能体打造的视频编辑器：编写 HTML、渲染视频 | 59.2K | Apache-2.0 | [官网](https://hyperframes.dev/) · [GitHub](https://github.com/heygen-com/hyperframes) |
+| [火宝短剧](https://openfree.tools/zh/huobao-drama) | 一句话生成完整短剧，从剧本到成片全自动化 | 18.7K | Other | [官网](https://github.com/chatfire-AI/huobao-drama) · [GitHub](https://github.com/chatfire-AI/huobao-drama) |
 | [brag](https://openfree.tools/zh/brag) | 一条命令把项目变成 20 秒发布短片 | 18.5K | MIT | [官网](https://latent-spaces.github.io/brag/) · [GitHub](https://github.com/latent-spaces/brag) |
 | [OpenMotion](https://openfree.tools/zh/openmotion) | 用你的智能体与品牌素材重建参考视频 | 15.6K | Apache-2.0 | [官网](https://osp.fyi/openmotion) · [GitHub](https://github.com/nexu-io/openmotion) |
 | [Cinetic](https://openfree.tools/zh/cinetic) | 由编程代理执导，从代码生成电影感发布影片与动态设计。 | 8.9K | MIT | [官网](https://github.com/Leonxlnx/cinetic) · [GitHub](https://github.com/Leonxlnx/cinetic) |
@@ -402,6 +404,7 @@
 | --- | --- | ---: | --- | --- |
 | [Spotube](https://openfree.tools/zh/spotube) | 开源跨平台音乐流媒体应用 | 51.2K | AGPL-3.0 | [官网](https://spotube.org/) · [GitHub](https://github.com/team-spotube/spotube) |
 | [Coda](https://openfree.tools/zh/coda) | 好的音乐，没有“围墙”。 | 1.4K | AGPL-3.0 | [官网](https://wow-caicai.github.io/Coda/) · [GitHub](https://github.com/Wow-CaiCai/Coda) |
+| [Stem Fission](https://openfree.tools/zh/stem-fission) | 将歌曲分离为人声、贝斯、鼓和其他乐器 | 0.8K | MIT | [官网](https://github.com/facebookresearch/stem-fission) · [GitHub](https://github.com/facebookresearch/stem-fission) |
 | [Walzer](https://openfree.tools/zh/walzer) | 音频版 three.js，AI 优先的写歌工具 | 0.7K | MIT | [官网](https://dominikscholz.github.io/walzer/) · [GitHub](https://github.com/DominikScholz/walzer) |
 | [DeFormer](https://openfree.tools/zh/deformer) | 基于潜变量的音乐源分离，支持12轨拆分 | 0.6K | Other | [官网](https://github.com/facebookresearch/DeFormer) · [GitHub](https://github.com/facebookresearch/DeFormer) |
 
@@ -451,6 +454,7 @@
 | [Paradev](https://openfree.tools/zh/paradev) | 用于并行编码智能体编排的 IDE | 15.7K | Other | [官网](https://paradev.com/) · [GitHub](https://github.com/ParadevAI/Paradev) |
 | [HumanLayer](https://openfree.tools/zh/humanlayer) | 多人在线编码智能体 IDE 与云端 | 12.3K | Apache-2.0 | [官网](https://humanlayer.dev/code) · [GitHub](https://github.com/humanlayer/humanlayer) |
 | [Plannotator](https://openfree.tools/zh/plannotator) | 为智能体提供计划与代码评审 | 10.3K | Apache-2.0 | [官网](https://plannotator.ai/) · [GitHub](https://github.com/backnotprop/plannotator) |
+| [Winc](https://openfree.tools/zh/winc) | 更轻、更快、更舒适的桌面编辑器。 | 9.4K | GPL-3.0 | [官网](https://winc.si/) · [GitHub](https://github.com/DEEIX-AI/Winc) |
 | [Kimi Code](https://openfree.tools/zh/kimi-code) | 面向开发者的智能编程服务，覆盖桌面端、CLI 与 VS Code | 8.0K | MIT | [官网](https://www.kimi.com/code/docs/) · [GitHub](https://github.com/MoonshotAI/kimi-code) |
 | [Pyrefly](https://openfree.tools/zh/pyrefly) | 快速 Python 类型检查器与语言服务器 | 7.2K | MIT | [官网](https://osp.fyi/pyrefly) · [GitHub](https://github.com/pyrefly-org/pyrefly) |
 | [CC Workflow Studio](https://openfree.tools/zh/cc-workflow-studio) | 面向 AI 编程代理的可视化工作流编辑器 | 5.4K | Other | [官网](https://open-vsx.org/extension/breaking-brake/cc-wf-studio) · [GitHub](https://github.com/breaking-brake/cc-wf-studio) |
@@ -786,6 +790,7 @@
 | [universal-modder](https://openfree.tools/zh/universal-modder) | 让 AI 编码代理为你拥有的几乎任何 PC 游戏制作模组。 | 8.6K | MIT | [官网](https://github.com/rehan-remade/universal-modder) · [GitHub](https://github.com/rehan-remade/universal-modder) |
 | [GenOffice](https://openfree.tools/zh/genoffice) | 免费开源的桌面 AI 办公套件 | 7.9K | Apache-2.0 | [官网](https://genoffice.ai/) · [GitHub](https://github.com/genspark-ai/genoffice) |
 | [Forma](https://openfree.tools/zh/forma) | 面向 AI 代理的纯 Rust 无头 3D 建模引擎 | 7.8K | GPL-3.0 | [官网](https://osp.fyi/forma) · [GitHub](https://github.com/wrong-nebula/forma) |
+| [ESP32 iPhone Agent](https://openfree.tools/zh/esp32-iphone-agent) | 让 AI 代理控制真实 iPhone 或 Android 手机 | 6.6K | MIT | [官网](https://manina.ai/llm?ref=github) · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) |
 | [agentgateway](https://openfree.tools/zh/agentgateway) | 统一服务、LLM 与 MCP 流量的高性能网关 | 5.8K | Apache-2.0 | [官网](https://agentgateway.dev/) · [GitHub](https://github.com/agentgateway/agentgateway) |
 | [OpenAgent](https://openfree.tools/zh/openagent) | 单二进制、可自托管的个人 AI 助手 | 5.7K | Apache-2.0 | [官网](https://openagentai.org/) · [GitHub](https://github.com/the-open-agent/openagent) |
 | [HA-MCP](https://openfree.tools/zh/ha-mcp) | 用 Claude、ChatGPT 等 AI 助手配置和自动化 Home Assistant | 5.6K | MIT | [官网](https://github.com/homeassistant-ai/ha-mcp) · [GitHub](https://github.com/homeassistant-ai/ha-mcp) |

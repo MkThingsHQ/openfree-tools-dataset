@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**692 projects · 83 subcategories · Synced daily**
+**697 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -305,6 +305,7 @@ No published projects yet.
 | [iap2loc](https://openfree.tools/iap2loc) | Cross-platform iOS virtual location and route simulator | 0.9K | GPL-3.0 | [Website](https://github.com/D1ngtalk/iap2loc) · [GitHub](https://github.com/D1ngtalk/iap2loc) |
 | [ShojiWM](https://openfree.tools/shojiwm) | Wayland compositor scripted in TypeScript or Rust | 0.9K | MIT | [Website](https://github.com/bea4dev/ShojiWM) · [GitHub](https://github.com/bea4dev/ShojiWM) |
 | [TeleDrive](https://openfree.tools/teledrive) | A cloud drive in your own Telegram | 0.8K | Apache-2.0 | [Website](https://mahmud0808.github.io/TeleDrive/) · [GitHub](https://github.com/Mahmud0808/TeleDrive) |
+| [win4wine](https://openfree.tools/win4wine) | Windows shells for the Linux desktop on Wine | 0.8K | LGPL-2.1 | [Website](https://github.com/win4wine/win4wine) · [GitHub](https://github.com/win4wine/win4wine) |
 | [Tequila](https://openfree.tools/tequila) | D3D12 visual-parity and stability launcher for NVIDIA RTX | 0.7K | GPL-3.0 | [Website](https://github.com/recompdev/tequila) · [GitHub](https://github.com/recompdev/tequila) |
 | [rustyfiles](https://openfree.tools/rustyfiles) | A fast file manager that never freezes | 0.6K | MIT | [Website](https://rustyfiles.com/) · [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | [Fresher](https://openfree.tools/fresher) | See what fills your developer Mac and reclaim space safely. | 0.5K | Apache-2.0 | [Website](https://getfresher.app/) · [GitHub](https://github.com/AlexSergey/fresher) |
@@ -354,6 +355,7 @@ No published projects yet.
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
 | [HyperFrames](https://openfree.tools/hyperframes) | Write HTML. Render video. Built for agents. | 59.2K | Apache-2.0 | [Website](https://hyperframes.dev/) · [GitHub](https://github.com/heygen-com/hyperframes) |
+| [Huobao Drama](https://openfree.tools/huobao-drama) | One sentence to a complete short drama, fully automated | 18.7K | Other | [Website](https://github.com/chatfire-AI/huobao-drama) · [GitHub](https://github.com/chatfire-AI/huobao-drama) |
 | [brag](https://openfree.tools/brag) | Turn your project into a 20-second launch video | 18.5K | MIT | [Website](https://latent-spaces.github.io/brag/) · [GitHub](https://github.com/latent-spaces/brag) |
 | [OpenMotion](https://openfree.tools/openmotion) | Recreate reference videos with your own agent and brand kit | 15.6K | Apache-2.0 | [Website](https://osp.fyi/openmotion) · [GitHub](https://github.com/nexu-io/openmotion) |
 | [Cinetic](https://openfree.tools/cinetic) | Motion design from code, directed by your coding agent. | 8.9K | MIT | [Website](https://github.com/Leonxlnx/cinetic) · [GitHub](https://github.com/Leonxlnx/cinetic) |
@@ -403,6 +405,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [Spotube](https://openfree.tools/spotube) | Open-source cross-platform music streaming app | 51.2K | AGPL-3.0 | [Website](https://spotube.org/) · [GitHub](https://github.com/team-spotube/spotube) |
 | [Coda](https://openfree.tools/coda) | Good music, no walls. | 1.4K | AGPL-3.0 | [Website](https://wow-caicai.github.io/Coda/) · [GitHub](https://github.com/Wow-CaiCai/Coda) |
+| [Stem Fission](https://openfree.tools/stem-fission) | Separate songs into vocals, bass, drums, and other stems | 0.8K | MIT | [Website](https://github.com/facebookresearch/stem-fission) · [GitHub](https://github.com/facebookresearch/stem-fission) |
 | [Walzer](https://openfree.tools/walzer) | The three.js of audio for AI-first songwriting | 0.7K | MIT | [Website](https://dominikscholz.github.io/walzer/) · [GitHub](https://github.com/DominikScholz/walzer) |
 | [DeFormer](https://openfree.tools/deformer) | Latent-based music source separation into 12 stems | 0.6K | Other | [Website](https://github.com/facebookresearch/DeFormer) · [GitHub](https://github.com/facebookresearch/DeFormer) |
 
@@ -452,6 +455,7 @@ No published projects yet.
 | [Paradev](https://openfree.tools/paradev) | IDE for running and orchestrating parallel coding agents | 15.7K | Other | [Website](https://paradev.com/) · [GitHub](https://github.com/ParadevAI/Paradev) |
 | [HumanLayer](https://openfree.tools/humanlayer) | Multiplayer coding agent IDE and cloud | 12.3K | Apache-2.0 | [Website](https://humanlayer.dev/code) · [GitHub](https://github.com/humanlayer/humanlayer) |
 | [Plannotator](https://openfree.tools/plannotator) | Plan and code review for your agents. | 10.3K | Apache-2.0 | [Website](https://plannotator.ai/) · [GitHub](https://github.com/backnotprop/plannotator) |
+| [Winc](https://openfree.tools/winc) | A lighter, faster, more comfortable desktop editor. | 9.4K | GPL-3.0 | [Website](https://winc.si/) · [GitHub](https://github.com/DEEIX-AI/Winc) |
 | [Kimi Code](https://openfree.tools/kimi-code) | Developer AI coding across desktop, CLI, and VS Code | 8.0K | MIT | [Website](https://www.kimi.com/code/docs/) · [GitHub](https://github.com/MoonshotAI/kimi-code) |
 | [Pyrefly](https://openfree.tools/pyrefly) | A fast Python type checker and language server | 7.2K | MIT | [Website](https://osp.fyi/pyrefly) · [GitHub](https://github.com/pyrefly-org/pyrefly) |
 | [CC Workflow Studio](https://openfree.tools/cc-workflow-studio) | Visual workflow editor for AI coding agents | 5.4K | Other | [Website](https://open-vsx.org/extension/breaking-brake/cc-wf-studio) · [GitHub](https://github.com/breaking-brake/cc-wf-studio) |
@@ -787,6 +791,7 @@ No published projects yet.
 | [universal-modder](https://openfree.tools/universal-modder) | Let AI coding agents mod almost any PC game you own. | 8.6K | MIT | [Website](https://github.com/rehan-remade/universal-modder) · [GitHub](https://github.com/rehan-remade/universal-modder) |
 | [GenOffice](https://openfree.tools/genoffice) | Free, open-source AI office suite for desktop | 7.9K | Apache-2.0 | [Website](https://genoffice.ai/) · [GitHub](https://github.com/genspark-ai/genoffice) |
 | [Forma](https://openfree.tools/forma) | Pure-Rust headless 3D modeling engine for AI agents | 7.8K | GPL-3.0 | [Website](https://osp.fyi/forma) · [GitHub](https://github.com/wrong-nebula/forma) |
+| [ESP32 iPhone Agent](https://openfree.tools/esp32-iphone-agent) | AI agents control real iPhone or Android phones | 6.6K | MIT | [Website](https://manina.ai/llm?ref=github) · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) |
 | [agentgateway](https://openfree.tools/agentgateway) | High-performance gateway for service, LLM, and MCP traffic. | 5.8K | Apache-2.0 | [Website](https://agentgateway.dev/) · [GitHub](https://github.com/agentgateway/agentgateway) |
 | [OpenAgent](https://openfree.tools/openagent) | Single-binary, self-hosted personal AI assistant | 5.7K | Apache-2.0 | [Website](https://openagentai.org/) · [GitHub](https://github.com/the-open-agent/openagent) |
 | [HA-MCP](https://openfree.tools/ha-mcp) | Configure and automate Home Assistant with AI | 5.6K | MIT | [Website](https://github.com/homeassistant-ai/ha-mcp) · [GitHub](https://github.com/homeassistant-ai/ha-mcp) |
