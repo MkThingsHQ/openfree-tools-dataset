@@ -8,7 +8,7 @@ This repository is the daily
 public catalog snapshot of **[OpenFree](https://openfree.tools)**, with English
 and Chinese project information maintained together.
 
-**697 projects · 83 subcategories · Synced daily**
+**706 projects · 83 subcategories · Synced daily**
 
 Browse the categories below, visit a project page for the full review, or use the
 [machine-readable dataset](data/dataset.json) in your own tools. Projects may
@@ -325,6 +325,7 @@ No published projects yet.
 | [OpenDesign](https://openfree.tools/opendesign) | The open-source, local-first Claude Design alternative | 98.3K | Apache-2.0 | [Website](https://open-design.ai/) · [GitHub](https://github.com/nexu-io/open-design) |
 | [ArtCraft](https://openfree.tools/artcraft) | Open-source studio for controllable AI image and video. | 28.9K | Apache-2.0 | [Website](https://github.com/storytold/artcraft) · [GitHub](https://github.com/storytold/artcraft) |
 | [Toonflow](https://openfree.tools/toonflow-app) | Open-source AI short drama, motion comic, and video platform | 19.0K | MIT | [Website](https://github.com/HBAI-Ltd/Toonflow-app) · [GitHub](https://github.com/HBAI-Ltd/Toonflow-app) |
+| [Agent Sprite Forge](https://openfree.tools/agent-sprite-forge) | Turn requests into 2D game art and playable browser games | 16.1K | MIT | [Website](https://github.com/0x0funky/agent-sprite-forge) · [GitHub](https://github.com/0x0funky/agent-sprite-forge) |
 | [DiffSynth-Studio](https://openfree.tools/diffsynth-studio) | Diffusion model engine for low-VRAM inference and training | 13.4K | Apache-2.0 | [Website](https://osp.fyi/diffsynth-studio) · [GitHub](https://github.com/modelscope/DiffSynth-Studio) |
 | [Ian Xiaohei Illustrations](https://openfree.tools/ian-xiaohei-illustrations) | Generate 16:9 Xiaohei illustrations for Chinese articles | 12.4K | MIT | [Website](https://www.ianneo.xyz/) · [GitHub](https://github.com/helloianneo/ian-xiaohei-illustrations) |
 | [Infinite Canvas](https://openfree.tools/infinite-canvas) | One canvas for AI images, video, and visual iteration | 9.2K | MIT | [Website](https://canvas.best/) · [GitHub](https://github.com/basketikun/infinite-canvas) |
@@ -423,6 +424,7 @@ No published projects yet.
 | [OpenMVS](https://openfree.tools/openmvs) | Multi-View Stereo reconstruction to textured 3D mesh | 4.2K | AGPL-3.0 | [Website](https://osp.fyi/openmvs) · [GitHub](https://github.com/cdcseacave/openMVS) |
 | [GNM](https://openfree.tools/gnm) | The blueprint of digital humans | 3.0K | Apache-2.0 | [Website](https://github.com/google/GNM) · [GitHub](https://github.com/google/GNM) |
 | [Humanoit](https://openfree.tools/humanoit) | Shape, dress and animate 3D characters in your browser. | 2.4K | MIT | [Website](https://humanoit.dev/) · [GitHub](https://github.com/azakhary/humanoit) |
+| [SPlisHSPlasH](https://openfree.tools/splishsplash) | Open-source SPH fluid simulation library | 2.0K | MIT | [Website](https://splishsplash.physics-simulation.org/) · [GitHub](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH) |
 | [Gaussian Splat Lite](https://openfree.tools/gaussian-splat-lite) | Three.js 3D Gaussian Splatting with WebGPU and streaming | 1.0K | Apache-2.0 | [Website](https://gaussian-splat-lite.vercel.app/) · [GitHub](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite) |
 | [mcp-for-blender-pro](https://openfree.tools/mcp-for-blender-pro) | AI assistant and MCP server for Blender | 1.0K | MIT | [Website](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 
@@ -442,11 +444,13 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
+| [skills](https://openfree.tools/skills-2) | Small, composable skills for real engineering | 363.8K | MIT | [Website](https://aihero.dev/skills) · [GitHub](https://github.com/mattpocock/skills) |
 | [Agency Agents](https://openfree.tools/agency-agents) | Specialized AI agent personalities for developer tools | 161.0K | MIT | [Website](https://github.com/msitarzewski/agency-agents) · [GitHub](https://github.com/msitarzewski/agency-agents) |
 | [Claude Code](https://openfree.tools/claude-code) | Agentic coding tool for terminal, IDE, desktop, and browser. | 148.3K | — | [Website](https://code.claude.com/docs/en/overview) · [GitHub](https://github.com/anthropics/claude-code) |
 | [Zed](https://openfree.tools/zed) | Your last next editor | 90.9K | Other | [Website](https://zed.dev/) · [GitHub](https://github.com/zed-industries/zed) |
 | [Screenshot to Code](https://openfree.tools/screenshot-to-code) | Convert screenshots and designs into clean code | 79.8K | MIT | [Website](https://screenshottocode.com/) · [GitHub](https://github.com/abi/screenshot-to-code) |
 | [Cline](https://openfree.tools/cline) | The open coding agent | 69.3K | Apache-2.0 | [Website](https://cline.bot/) · [GitHub](https://github.com/cline/cline) |
+| [Context7](https://openfree.tools/context7) | Up-to-date docs for AI agents | 67.2K | MIT | [Website](https://github.com/upstash/context7) · [GitHub](https://github.com/upstash/context7) |
 | [Claude Code Plugins](https://openfree.tools/claude-plugins-official) | Official Anthropic-managed Claude Code plugin directory | 41.0K | Apache-2.0 | [Website](https://github.com/anthropics/claude-plugins-official) · [GitHub](https://github.com/anthropics/claude-plugins-official) |
 | [omp](https://openfree.tools/omp) | A coding agent with the IDE wired in. | 33.5K | MIT | [Website](https://omp.sh/) · [GitHub](https://github.com/can1357/oh-my-pi) |
 | [Serena](https://openfree.tools/serena) | Semantic IDE tools for coding agents via MCP | 31.0K | Other | [Website](https://oraios.github.io/serena) · [GitHub](https://github.com/oraios/serena) |
@@ -459,6 +463,7 @@ No published projects yet.
 | [Kimi Code](https://openfree.tools/kimi-code) | Developer AI coding across desktop, CLI, and VS Code | 8.0K | MIT | [Website](https://www.kimi.com/code/docs/) · [GitHub](https://github.com/MoonshotAI/kimi-code) |
 | [Pyrefly](https://openfree.tools/pyrefly) | A fast Python type checker and language server | 7.2K | MIT | [Website](https://osp.fyi/pyrefly) · [GitHub](https://github.com/pyrefly-org/pyrefly) |
 | [CC Workflow Studio](https://openfree.tools/cc-workflow-studio) | Visual workflow editor for AI coding agents | 5.4K | Other | [Website](https://open-vsx.org/extension/breaking-brake/cc-wf-studio) · [GitHub](https://github.com/breaking-brake/cc-wf-studio) |
+| [Unity-MCP](https://openfree.tools/unity-mcp) | AI Skills, MCP tools, and CLI for Unity | 4.9K | Apache-2.0 | [Website](https://github.com/IvanMurzak/Unity-MCP) · [GitHub](https://github.com/IvanMurzak/Unity-MCP) |
 | [Spotify Portal AI Plugins](https://openfree.tools/portal-ai-plugins) | Portal workflows for AI coding agents | 2.9K | Apache-2.0 | [Website](https://github.com/spotify/portal-ai-plugins) · [GitHub](https://github.com/spotify/portal-ai-plugins) |
 | [Floorplan](https://openfree.tools/floorplan) | See how your app actually fits together. | 2.9K | MIT | [Website](https://github.com/haydenschmitty/floorplan) · [GitHub](https://github.com/haydenschmitty/floorplan) |
 | [Deep Code](https://openfree.tools/deep-code) | Terminal AI coding assistant optimized for DeepSeek | 2.2K | MIT | [Website](https://deepcode.vegamo.cn/) · [GitHub](https://github.com/lessweb/deepcode-cli) |
@@ -485,6 +490,7 @@ No published projects yet.
 | [AI Website Cloner Template](https://openfree.tools/ai-website-cloner-template) | Clone any website with one command using AI coding agents | 37.3K | MIT | [Website](https://dsc.gg/jcodesmore) · [GitHub](https://github.com/JCodesMore/ai-website-cloner-template) |
 | [DSH Go](https://openfree.tools/dsh-go) | DeepSeek Harness mobile companion for coding agents | 30.5K | AGPL-3.0 | [Website](https://osp.fyi/dsh-go) · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) |
 | [Qwen Code](https://openfree.tools/qwen-code) | Open-source AI coding agent in your terminal | 29.6K | Apache-2.0 | [Website](https://github.com/QwenLM/qwen-code) · [GitHub](https://github.com/QwenLM/qwen-code) |
+| [Vibe Kanban](https://openfree.tools/vibe-kanban) | Plan, run, and review coding agents in workspaces | 29.1K | Apache-2.0 | [Website](https://www.vibekanban.com/) · [GitHub](https://github.com/BloopAI/vibe-kanban) |
 | [Grok Build](https://openfree.tools/grok-build) | SpaceXAI's coding agent harness and TUI | 27.1K | Apache-2.0 | [Website](https://github.com/xai-org/grok-build) · [GitHub](https://github.com/xai-org/grok-build) |
 | [Happy](https://openfree.tools/happy) | Remote control for Claude Code and Codex | 23.9K | MIT | [Website](https://happy.engineering/) · [GitHub](https://github.com/slopus/happy) |
 | [jcode](https://openfree.tools/jcode) | High-performance Rust coding agents for parallel workflows | 23.1K | MIT | [Website](https://github.com/1jehuang/jcode) · [GitHub](https://github.com/1jehuang/jcode) |
@@ -609,6 +615,7 @@ No published projects yet.
 | [Pi](https://openfree.tools/pi) | Minimal, extensible AI agent toolkit and coding CLI | 129.0K | MIT | [Website](https://github.com/earendil-works/pi) · [GitHub](https://github.com/earendil-works/pi) |
 | [RAGFlow](https://openfree.tools/ragflow) | Open-source RAG engine and agent platform for enterprises | 96.7K | Apache-2.0 | [Website](https://github.com/infiniflow/ragflow) · [GitHub](https://github.com/infiniflow/ragflow) |
 | [OpenHands](https://openfree.tools/openhands) | The open platform for agentic software development | 89.2K | MIT | [Website](https://openhands.dev/) · [GitHub](https://github.com/OpenHands/OpenHands) |
+| [DeerFlow](https://openfree.tools/deer-flow) | Open-source long-horizon SuperAgent harness | 88.3K | MIT | [Website](https://github.com/bytedance/deer-flow) · [GitHub](https://github.com/bytedance/deer-flow) |
 | [Paperclip](https://openfree.tools/paperclip) | Manage a team of AI agents to run your business. | 85.4K | MIT | [Website](https://paperclip.ing/) · [GitHub](https://github.com/paperclipai/paperclip) |
 | [Ruflo](https://openfree.tools/ruflo) | An agent meta-harness for Claude Code and Codex. | 75.6K | MIT | [Website](https://github.com/ruvnet/ruflo) · [GitHub](https://github.com/ruvnet/ruflo) |
 | [Multica](https://openfree.tools/multica) | Agents that show up on the board. | 51.4K | Other | [Website](https://multica.ai/) · [GitHub](https://github.com/multica-ai/multica) |
@@ -850,6 +857,7 @@ No published projects yet.
 | [Mem0](https://openfree.tools/mem0) | AI memory that persists across sessions and agents | 66.0K | Apache-2.0 | [Website](https://mem0.ai/) · [GitHub](https://github.com/mem0ai/mem0) |
 | [Hindsight](https://openfree.tools/hindsight) | Agent memory that learns | 53.2K | MIT | [Website](https://hindsight.vectorize.io/) · [GitHub](https://github.com/vectorize-io/hindsight) |
 | [Context Mode](https://openfree.tools/context-mode) | The control plane between coding agents and models. | 30.2K | Other | [Website](https://github.com/mksglu/context-mode) · [GitHub](https://github.com/mksglu/context-mode) |
+| [Beads](https://openfree.tools/beads) | Dependency-aware, Dolt-backed issue tracker for AI agents | 27.5K | MIT | [Website](https://beads.gascity.com/) · [GitHub](https://github.com/gastownhall/beads) |
 | [ai-memory](https://openfree.tools/ai-memory) | Long-term memory for AI coding agents | 9.7K | MIT | [Website](https://github.com/akitaonrails/ai-memory) · [GitHub](https://github.com/akitaonrails/ai-memory) |
 | [Mercury Agent](https://openfree.tools/mercury-agent) | Soul-driven AI agent that asks before it acts. | 3.8K | MIT | [Website](https://mercuryagent.sh/) · [GitHub](https://github.com/cosmicstack-labs/mercury-agent) |
 | [Beacon](https://openfree.tools/beacon) | Self-improving memory for coding agents | 2.5K | MIT | [Website](https://beacon.sh/) · [GitHub](https://github.com/Asymptote-Labs/agent-beacon) |
@@ -907,7 +915,6 @@ No published projects yet.
 
 | Project | Description | Stars | License | Links |
 | --- | --- | ---: | --- | --- |
-| [Skills](https://openfree.tools/skills-2) | Practical agent skills for real engineers | 295.7K | MIT | [Website](https://aihero.dev/skills) · [GitHub](https://github.com/mattpocock/skills) |
 | [Archify](https://openfree.tools/archify) | Turn any system, process, or plan into an interactive | 81.9K | MIT | [Website](https://archify.si/) · [GitHub](https://github.com/tt-a1i/archify) |
 | [career-ops](https://openfree.tools/career-ops) | Local AI job search agent for your coding CLI | 75.7K | MIT | [Website](https://githubrepo.cloud/repo/career-ops-hq/career-ops?utm_source=x#badge) · [GitHub](https://github.com/career-ops-hq/career-ops) |
 | [HyperFrames](https://openfree.tools/hyperframes) | Write HTML. Render video. Built for agents. | 59.2K | Apache-2.0 | [Website](https://hyperframes.dev/) · [GitHub](https://github.com/heygen-com/hyperframes) |
@@ -947,6 +954,7 @@ No published projects yet.
 | [nanochat](https://openfree.tools/nanochat) | Minimal experimental harness for training LLMs | 60.1K | MIT | [Website](https://github.com/karpathy/nanochat) · [GitHub](https://github.com/karpathy/nanochat) |
 | [Heretic](https://openfree.tools/heretic) | Training-free language model modification | 38.2K | AGPL-3.0 | [Website](https://github.com/p-e-w/heretic) · [GitHub](https://github.com/p-e-w/heretic) |
 | [Laya](https://openfree.tools/laya) | Typed decisions with calibrated probabilities in one pass | 34.0K | Apache-2.0 | [Website](https://huggingface.co/convaiinnovations/laya) · [GitHub](https://github.com/NandhaKishorM/laya) |
+| [MiniCPM-o](https://openfree.tools/minicpm-o) | See, listen, and speak while thinking and acting. | 28.0K | Apache-2.0 | [Website](https://github.com/OpenBMB/MiniCPM-o) · [GitHub](https://github.com/OpenBMB/MiniCPM-o) |
 | [Qwen3](https://openfree.tools/qwen3) | Large language model series by the Qwen team, Alibaba Cloud | 27.7K | — | [Website](https://github.com/QwenLM/Qwen3) · [GitHub](https://github.com/QwenLM/Qwen3) |
 | [Qwen3-VL](https://openfree.tools/qwen3-vl) | Multimodal large language model series by Qwen team | 20.0K | Apache-2.0 | [Website](https://github.com/QwenLM/Qwen3-VL) · [GitHub](https://github.com/QwenLM/Qwen3-VL) |
 | [Edge0](https://openfree.tools/edge0) | Device-native foundation models for on-device AI | 11.0K | Apache-2.0 | [Website](https://edge0.ai/) · [GitHub](https://github.com/Edge0-AI/Edge0) |
@@ -1216,6 +1224,7 @@ No published projects yet.
 | --- | --- | ---: | --- | --- |
 | [py-spy](https://openfree.tools/py-spy) | Low-overhead sampling profiler for Python programs | 15.7K | MIT | [Website](https://github.com/benfred/py-spy) · [GitHub](https://github.com/benfred/py-spy) |
 | [Checkmate](https://openfree.tools/checkmate) | Open-source self-hosted uptime monitoring | 11.1K | AGPL-3.0 | [Website](https://osp.fyi/checkmate) · [GitHub](https://github.com/bluewave-labs/Checkmate) |
+| [Hatchet](https://openfree.tools/hatchet) | Orchestration for tasks, AI agents, and durable workflows | 8.8K | MIT | [Website](https://github.com/hatchet-dev/hatchet) · [GitHub](https://github.com/hatchet-dev/hatchet) |
 | [Homelable](https://openfree.tools/homelable) | Self-hosted homelab visualizer with live monitoring | 5.2K | MIT | [Website](https://osp.fyi/homelable) · [GitHub](https://github.com/Pouzor/homelable) |
 
 <a id="category-experiment-tracking-model-registry"></a>

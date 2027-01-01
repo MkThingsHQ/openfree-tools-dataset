@@ -7,7 +7,7 @@
 本仓库保存 **[OpenFree](https://openfree.tools/zh)**
 公开项目目录的每日数据快照，同步维护英文和中文项目信息。
 
-**697 个项目 · 83 个二级分类 · 每日同步**
+**706 个项目 · 83 个二级分类 · 每日同步**
 
 点击下方分类即可跳转到项目表格，点击项目名称可阅读完整介绍。
 也可以下载[结构化 JSON 数据](data/dataset.json)，用于自己的工具。
@@ -324,6 +324,7 @@
 | [OpenDesign](https://openfree.tools/zh/opendesign) | 开源、本地优先的 Claude Design 替代方案 | 98.3K | Apache-2.0 | [官网](https://open-design.ai/) · [GitHub](https://github.com/nexu-io/open-design) |
 | [ArtCraft](https://openfree.tools/zh/artcraft) | 可控 AI 图像与视频的开源工作室 | 28.9K | Apache-2.0 | [官网](https://github.com/storytold/artcraft) · [GitHub](https://github.com/storytold/artcraft) |
 | [Toonflow](https://openfree.tools/zh/toonflow-app) | 开源 AI 短剧、漫剧与视频创作平台 | 19.0K | MIT | [官网](https://github.com/HBAI-Ltd/Toonflow-app) · [GitHub](https://github.com/HBAI-Ltd/Toonflow-app) |
+| [Agent Sprite Forge](https://openfree.tools/zh/agent-sprite-forge) | 将请求转化为 2D 游戏美术与可游玩浏览器游戏 | 16.1K | MIT | [官网](https://github.com/0x0funky/agent-sprite-forge) · [GitHub](https://github.com/0x0funky/agent-sprite-forge) |
 | [DiffSynth-Studio](https://openfree.tools/zh/diffsynth-studio) | 面向低显存推理与训练的 Diffusion 模型引擎 | 13.4K | Apache-2.0 | [官网](https://osp.fyi/diffsynth-studio) · [GitHub](https://github.com/modelscope/DiffSynth-Studio) |
 | [Ian Xiaohei Illustrations](https://openfree.tools/zh/ian-xiaohei-illustrations) | 为中文文章生成 16:9 小黑怪诞正文配图 | 12.4K | MIT | [官网](https://www.ianneo.xyz/) · [GitHub](https://github.com/helloianneo/ian-xiaohei-illustrations) |
 | [无限画布](https://openfree.tools/zh/infinite-canvas) | 在画布上连续推演 AI 图片与视频创作 | 9.2K | MIT | [官网](https://canvas.best/) · [GitHub](https://github.com/basketikun/infinite-canvas) |
@@ -422,6 +423,7 @@
 | [OpenMVS](https://openfree.tools/zh/openmvs) | 从相机位姿与稀疏点云生成带纹理三维网格 | 4.2K | AGPL-3.0 | [官网](https://osp.fyi/openmvs) · [GitHub](https://github.com/cdcseacave/openMVS) |
 | [GNM](https://openfree.tools/zh/gnm) | 数字人的蓝图 | 3.0K | Apache-2.0 | [官网](https://github.com/google/GNM) · [GitHub](https://github.com/google/GNM) |
 | [Humanoit](https://openfree.tools/zh/humanoit) | 在浏览器中塑造、装扮并动画化 3D 角色。 | 2.4K | MIT | [官网](https://humanoit.dev/) · [GitHub](https://github.com/azakhary/humanoit) |
+| [SPlisHSPlasH](https://openfree.tools/zh/splishsplash) | 开源SPH流体模拟库 | 2.0K | MIT | [官网](https://splishsplash.physics-simulation.org/) · [GitHub](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH) |
 | [Gaussian Splat Lite](https://openfree.tools/zh/gaussian-splat-lite) | Three.js 3D 高斯溅射，支持 WebGPU 与流式 LOD | 1.0K | Apache-2.0 | [官网](https://gaussian-splat-lite.vercel.app/) · [GitHub](https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite) |
 | [mcp-for-blender-pro](https://openfree.tools/zh/mcp-for-blender-pro) | Blender 的 AI 助手与 MCP 服务器 | 1.0K | MIT | [官网](https://github.com/LiCinCan/blender-ai-mcp-addon) · [GitHub](https://github.com/LiCinCan/blender-ai-mcp-addon) |
 
@@ -441,11 +443,13 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
+| [skills](https://openfree.tools/zh/skills-2) | 面向真实工程实践的小型可组合智能体技能 | 363.8K | MIT | [官网](https://aihero.dev/skills) · [GitHub](https://github.com/mattpocock/skills) |
 | [Agency Agents](https://openfree.tools/zh/agency-agents) | 可安装到开发工具的专用 AI 代理角色集合 | 161.0K | MIT | [官网](https://github.com/msitarzewski/agency-agents) · [GitHub](https://github.com/msitarzewski/agency-agents) |
 | [Claude Code](https://openfree.tools/zh/claude-code) | 智能体编程工具，支持终端、IDE、桌面应用与浏览器。 | 148.3K | — | [官网](https://code.claude.com/docs/en/overview) · [GitHub](https://github.com/anthropics/claude-code) |
 | [Zed](https://openfree.tools/zh/zed) | 你的最后一款下一代编辑器 | 90.9K | Other | [官网](https://zed.dev/) · [GitHub](https://github.com/zed-industries/zed) |
 | [Screenshot to Code](https://openfree.tools/zh/screenshot-to-code) | 将任意截图或设计转换为整洁代码 | 79.8K | MIT | [官网](https://screenshottocode.com/) · [GitHub](https://github.com/abi/screenshot-to-code) |
 | [Cline](https://openfree.tools/zh/cline) | 开源编码代理 | 69.3K | Apache-2.0 | [官网](https://cline.bot/) · [GitHub](https://github.com/cline/cline) |
+| [Context7](https://openfree.tools/zh/context7) | 为 AI 编码代理提供最新文档 | 67.2K | MIT | [官网](https://github.com/upstash/context7) · [GitHub](https://github.com/upstash/context7) |
 | [Claude Code Plugins](https://openfree.tools/zh/claude-plugins-official) | Anthropic 官方维护的 Claude Code 插件目录 | 41.0K | Apache-2.0 | [官网](https://github.com/anthropics/claude-plugins-official) · [GitHub](https://github.com/anthropics/claude-plugins-official) |
 | [omp](https://openfree.tools/zh/omp) | 内置 IDE 的编码智能体。 | 33.5K | MIT | [官网](https://omp.sh/) · [GitHub](https://github.com/can1357/oh-my-pi) |
 | [Serena](https://openfree.tools/zh/serena) | 通过 MCP 为编码代理提供 IDE 级语义代码工具 | 31.0K | Other | [官网](https://oraios.github.io/serena) · [GitHub](https://github.com/oraios/serena) |
@@ -458,6 +462,7 @@
 | [Kimi Code](https://openfree.tools/zh/kimi-code) | 面向开发者的智能编程服务，覆盖桌面端、CLI 与 VS Code | 8.0K | MIT | [官网](https://www.kimi.com/code/docs/) · [GitHub](https://github.com/MoonshotAI/kimi-code) |
 | [Pyrefly](https://openfree.tools/zh/pyrefly) | 快速 Python 类型检查器与语言服务器 | 7.2K | MIT | [官网](https://osp.fyi/pyrefly) · [GitHub](https://github.com/pyrefly-org/pyrefly) |
 | [CC Workflow Studio](https://openfree.tools/zh/cc-workflow-studio) | 面向 AI 编程代理的可视化工作流编辑器 | 5.4K | Other | [官网](https://open-vsx.org/extension/breaking-brake/cc-wf-studio) · [GitHub](https://github.com/breaking-brake/cc-wf-studio) |
+| [Unity-MCP](https://openfree.tools/zh/unity-mcp) | 面向 Unity 的 AI Skills、MCP 工具与 CLI | 4.9K | Apache-2.0 | [官网](https://github.com/IvanMurzak/Unity-MCP) · [GitHub](https://github.com/IvanMurzak/Unity-MCP) |
 | [Spotify Portal AI Plugins](https://openfree.tools/zh/portal-ai-plugins) | 为 AI 编码代理提供 Portal 工作流 | 2.9K | Apache-2.0 | [官网](https://github.com/spotify/portal-ai-plugins) · [GitHub](https://github.com/spotify/portal-ai-plugins) |
 | [Floorplan](https://openfree.tools/zh/floorplan) | 看清你的应用究竟如何组合在一起。 | 2.9K | MIT | [官网](https://github.com/haydenschmitty/floorplan) · [GitHub](https://github.com/haydenschmitty/floorplan) |
 | [Deep Code](https://openfree.tools/zh/deep-code) | 面向 DeepSeek 优化的终端 AI 编码助手 | 2.2K | MIT | [官网](https://deepcode.vegamo.cn/) · [GitHub](https://github.com/lessweb/deepcode-cli) |
@@ -484,6 +489,7 @@
 | [AI Website Cloner Template](https://openfree.tools/zh/ai-website-cloner-template) | 用一条命令让 AI 编码代理克隆任意网站 | 37.3K | MIT | [官网](https://dsc.gg/jcodesmore) · [GitHub](https://github.com/JCodesMore/ai-website-cloner-template) |
 | [DSH Go](https://openfree.tools/zh/dsh-go) | 把 DeepSeek Harness 装进口袋的手机应用 | 30.5K | AGPL-3.0 | [官网](https://osp.fyi/dsh-go) · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) |
 | [Qwen Code](https://openfree.tools/zh/qwen-code) | 终端中的开源 AI 编码智能体 | 29.6K | Apache-2.0 | [官网](https://github.com/QwenLM/qwen-code) · [GitHub](https://github.com/QwenLM/qwen-code) |
+| [Vibe Kanban](https://openfree.tools/zh/vibe-kanban) | 用看板规划、运行并审查编码代理 | 29.1K | Apache-2.0 | [官网](https://www.vibekanban.com/) · [GitHub](https://github.com/BloopAI/vibe-kanban) |
 | [Grok Build](https://openfree.tools/zh/grok-build) | SpaceXAI 的编码代理框架与 TUI | 27.1K | Apache-2.0 | [官网](https://github.com/xai-org/grok-build) · [GitHub](https://github.com/xai-org/grok-build) |
 | [Happy](https://openfree.tools/zh/happy) | Claude Code 与 Codex 的远程控制 | 23.9K | MIT | [官网](https://happy.engineering/) · [GitHub](https://github.com/slopus/happy) |
 | [jcode](https://openfree.tools/zh/jcode) | 面向并行工作流的高性能 Rust 编码智能体 | 23.1K | MIT | [官网](https://github.com/1jehuang/jcode) · [GitHub](https://github.com/1jehuang/jcode) |
@@ -608,6 +614,7 @@
 | [Pi](https://openfree.tools/zh/pi) | 轻量、可扩展的 AI 智能体工具包与编码 CLI | 129.0K | MIT | [官网](https://github.com/earendil-works/pi) · [GitHub](https://github.com/earendil-works/pi) |
 | [RAGFlow](https://openfree.tools/zh/ragflow) | 面向企业的开源 RAG 引擎与智能体平台 | 96.7K | Apache-2.0 | [官网](https://github.com/infiniflow/ragflow) · [GitHub](https://github.com/infiniflow/ragflow) |
 | [OpenHands](https://openfree.tools/zh/openhands) | 面向智能体软件开发的开放平台 | 89.2K | MIT | [官网](https://openhands.dev/) · [GitHub](https://github.com/OpenHands/OpenHands) |
+| [DeerFlow](https://openfree.tools/zh/deer-flow) | 开源长周期 SuperAgent 智能体运行框架 | 88.3K | MIT | [官网](https://github.com/bytedance/deer-flow) · [GitHub](https://github.com/bytedance/deer-flow) |
 | [Paperclip](https://openfree.tools/zh/paperclip) | 管理AI代理团队，运营你的业务。 | 85.4K | MIT | [官网](https://paperclip.ing/) · [GitHub](https://github.com/paperclipai/paperclip) |
 | [Ruflo](https://openfree.tools/zh/ruflo) | 面向 Claude Code 和 Codex 的智能体元框架。 | 75.6K | MIT | [官网](https://github.com/ruvnet/ruflo) · [GitHub](https://github.com/ruvnet/ruflo) |
 | [Multica](https://openfree.tools/zh/multica) | 让智能体像队友一样出现在看板上。 | 51.4K | Other | [官网](https://multica.ai/) · [GitHub](https://github.com/multica-ai/multica) |
@@ -849,6 +856,7 @@
 | [Mem0](https://openfree.tools/zh/mem0) | 跨会话和智能体持久化的AI记忆 | 66.0K | Apache-2.0 | [官网](https://mem0.ai/) · [GitHub](https://github.com/mem0ai/mem0) |
 | [Hindsight](https://openfree.tools/zh/hindsight) | 会学习的智能体记忆系统 | 53.2K | MIT | [官网](https://hindsight.vectorize.io/) · [GitHub](https://github.com/vectorize-io/hindsight) |
 | [Context Mode](https://openfree.tools/zh/context-mode) | 连接编码智能体与模型的控制平面 | 30.2K | Other | [官网](https://github.com/mksglu/context-mode) · [GitHub](https://github.com/mksglu/context-mode) |
+| [Beads](https://openfree.tools/zh/beads) | 面向 AI 智能体的依赖感知、Dolt 驱动的问题跟踪器 | 27.5K | MIT | [官网](https://beads.gascity.com/) · [GitHub](https://github.com/gastownhall/beads) |
 | [ai-memory](https://openfree.tools/zh/ai-memory) | 面向 AI 编码代理的长期记忆 | 9.7K | MIT | [官网](https://github.com/akitaonrails/ai-memory) · [GitHub](https://github.com/akitaonrails/ai-memory) |
 | [Mercury Agent](https://openfree.tools/zh/mercury-agent) | 先询问再行动的 soul 驱动 AI 智能体 | 3.8K | MIT | [官网](https://mercuryagent.sh/) · [GitHub](https://github.com/cosmicstack-labs/mercury-agent) |
 | [Beacon](https://openfree.tools/zh/beacon) | 面向编程代理的自我改进记忆层 | 2.5K | MIT | [官网](https://beacon.sh/) · [GitHub](https://github.com/Asymptote-Labs/agent-beacon) |
@@ -906,7 +914,6 @@
 
 | 项目 | 简介 | Stars | 许可证 | 链接 |
 | --- | --- | ---: | --- | --- |
-| [Skills](https://openfree.tools/zh/skills-2) | 面向真实工程师的实用代理技能 | 295.7K | MIT | [官网](https://aihero.dev/skills) · [GitHub](https://github.com/mattpocock/skills) |
 | [Archify](https://openfree.tools/zh/archify) | 把系统、流程或计划变成可交互图解 | 81.9K | MIT | [官网](https://archify.si/) · [GitHub](https://github.com/tt-a1i/archify) |
 | [career-ops](https://openfree.tools/zh/career-ops) | 本地运行的 AI 求职搜索代理 | 75.7K | MIT | [官网](https://githubrepo.cloud/repo/career-ops-hq/career-ops?utm_source=x#badge) · [GitHub](https://github.com/career-ops-hq/career-ops) |
 | [HyperFrames](https://openfree.tools/zh/hyperframes) | 为智能体打造的视频编辑器：编写 HTML、渲染视频 | 59.2K | Apache-2.0 | [官网](https://hyperframes.dev/) · [GitHub](https://github.com/heygen-com/hyperframes) |
@@ -946,6 +953,7 @@
 | [nanochat](https://openfree.tools/zh/nanochat) | 单张 GPU 节点上端到端训练 LLM 的极简实验框架 | 60.1K | MIT | [官网](https://github.com/karpathy/nanochat) · [GitHub](https://github.com/karpathy/nanochat) |
 | [Heretic](https://openfree.tools/zh/heretic) | 无需训练的语言模型修改工具 | 38.2K | AGPL-3.0 | [官网](https://github.com/p-e-w/heretic) · [GitHub](https://github.com/p-e-w/heretic) |
 | [Laya](https://openfree.tools/zh/laya) | 单次前向完成类型化决策并给出校准概率 | 34.0K | Apache-2.0 | [官网](https://huggingface.co/convaiinnovations/laya) · [GitHub](https://github.com/NandhaKishorM/laya) |
+| [MiniCPM-o](https://openfree.tools/zh/minicpm-o) | 边看、边听、边说，同时思考与行动。 | 28.0K | Apache-2.0 | [官网](https://github.com/OpenBMB/MiniCPM-o) · [GitHub](https://github.com/OpenBMB/MiniCPM-o) |
 | [Qwen3](https://openfree.tools/zh/qwen3) | 阿里云 Qwen 团队开发的大型语言模型系列 | 27.7K | — | [官网](https://github.com/QwenLM/Qwen3) · [GitHub](https://github.com/QwenLM/Qwen3) |
 | [Qwen3-VL](https://openfree.tools/zh/qwen3-vl) | Qwen 团队开发的多模态大语言模型系列 | 20.0K | Apache-2.0 | [官网](https://github.com/QwenLM/Qwen3-VL) · [GitHub](https://github.com/QwenLM/Qwen3-VL) |
 | [Edge0](https://openfree.tools/zh/edge0) | 面向端侧 AI 的设备原生基础模型 | 11.0K | Apache-2.0 | [官网](https://edge0.ai/) · [GitHub](https://github.com/Edge0-AI/Edge0) |
@@ -1215,6 +1223,7 @@
 | --- | --- | ---: | --- | --- |
 | [py-spy](https://openfree.tools/zh/py-spy) | 低开销的 Python 程序采样分析器 | 15.7K | MIT | [官网](https://github.com/benfred/py-spy) · [GitHub](https://github.com/benfred/py-spy) |
 | [Checkmate](https://openfree.tools/zh/checkmate) | 开源自托管可用性与基础设施监控 | 11.1K | AGPL-3.0 | [官网](https://osp.fyi/checkmate) · [GitHub](https://github.com/bluewave-labs/Checkmate) |
+| [Hatchet](https://openfree.tools/zh/hatchet) | 后台任务、AI 代理与持久工作流编排引擎 | 8.8K | MIT | [官网](https://github.com/hatchet-dev/hatchet) · [GitHub](https://github.com/hatchet-dev/hatchet) |
 | [Homelable](https://openfree.tools/zh/homelable) | 自托管的家庭实验室可视化与实时监控 | 5.2K | MIT | [官网](https://osp.fyi/homelable) · [GitHub](https://github.com/Pouzor/homelable) |
 
 <a id="category-experiment-tracking-model-registry"></a>
